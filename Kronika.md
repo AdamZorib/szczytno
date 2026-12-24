@@ -26,7 +26,7 @@ Jezioro, wyspa, Stare i Nowe Szczytno, park, głębokie doły i miejsce młyna
 
 ### Trzej kasztelanowie
 
-Kasztelan rządził grodem i okolicą w imieniu księcia. Z dokumentów znamy trzech kasztelanów Szczytna: Racława z 1275 roku, Mikołaja z 1284 i Myślibora z 1291. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up) [5](https://archive.org/details/pommerellisches00gescgoog/page/n375/mode/1up) [6](https://archive.org/details/pommerellisches00gescgoog/page/n467/mode/1up)
+Kasztelan rządził grodem i okolicą w imieniu księcia. Z dokumentów znamy trzech kasztelanów Szczytna: Racława z 1275 roku, Mikołaja z 1284 i Myślibora z 1291. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up) [5](https://archive.org/details/pommerellisches00gescgoog/page/n375/mode/1up) [6](https://archive.org/details/pommerellisches00gescgoog/page/n467/mode/1up) W 1294 roku kasztelanem był znowu Mikołaj. Czy to ten sam człowiek, nie wiemy. [65](https://archive.org/details/pommerellisches00gescgoog/page/n487/mode/1up)
 
 O Racławie wiemy najwięcej. Książę Mściwoj darował ziemię zakonnikom ze Swornegaci. Racław wytyczył jej granicę, od mostu na rzece do jeziora i dalej, do „białej góry”. Pomagali mu dwaj ludzie z okolicy. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up)
 
@@ -657,6 +657,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+65. [M. Perlbach, Pommerellisches Urkundenbuch, 1882, nr 505](https://archive.org/details/pommerellisches00gescgoog/page/n487/mode/1up) · ŁAC  
+   S. 453: Słupsk, 18 stycznia 1294, świadek „Nicolaus castellanus in Stitna”. — Sprawdzono na skanie · XII 2026
 
 ## O opracowaniu
 
