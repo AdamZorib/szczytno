@@ -1,0 +1,663 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1312 · Gród na wyspie
+
+Szczytno leży nad Brdą, między jeziorami, około czterech kilometrów od [Przechlewa](https://adamzorib.github.io/przechlewo/). Do 1945 roku nazywało się Ziethen. W trzynastym wieku był tu gród, z którego rządzono całą okolicą. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+
+### Wyspa
+
+W południowej części jeziora leży mała wyspa. Niemiecka mapa podpisuje ją „Schloßwerder”, czyli wyspa zamkowa. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) W 1901 roku był tu historyk Konstanty Kościński. Usłyszał, że kilkadziesiąt lat wcześniej ludzie opowiadali o śladach fundamentów na wyspie. On sam widział już tylko zagłębienia w ziemi. Wyspa miała, jak zapisał, od trzech czwartych do jednej [morgi](https://adamzorib.github.io/czarne/slownik.html#morga). [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+![„Schloßwerder”, wyspa zamkowa](assets/wyspa1935.webp)
+
+Mapa 1∶25 000. Obok wyspy napis „Burgwall”, czyli wał grodowy. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Tu jeszcze nikt porządnie nie kopał
+
+W 1898 roku Hugo Conwentz z muzeum w Gdańsku zrobił na wyspie próbne wykopy. W 1900 roku oglądał ją Haas, może ten sam C. Haase, który gospodarował tu na majątku i wysyłał muzeum znaleziska. W 1965 roku były tu jeszcze jedne małe badania. [3](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=901) Atlas grodzisk opisuje dwie części wyspy z zagłębieniem między nimi. Na zachodniej stanął prawdopodobnie murowany budynek, a starszy gród wtedy zrównano z ziemią. [3](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=901)
+
+Prawdziwe wykopaliska trwały w latach 1969–1971, ale nie tutaj. [62](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=892) Gazeta napisała, że toruńscy archeolodzy odsłaniają „kasztelański gród” na wyspie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599) Pomyliła miejsce. Naukowcy kopali ponad dwa kilometry dalej, na [półwyspie pod Gwieździnem](https://adamzorib.github.io/gwiezdzin/). [62](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=892) Tam znaleźli domy z glinianą podłogą i pisankę z Rusi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599) Gród kasztelanów wciąż czeka na zbadanie.
+
+![Szczytno na mapce Kościńskiego](assets/mapka1909.webp)
+
+Jezioro, wyspa, Stare i Nowe Szczytno, park, głębokie doły i miejsce młyna. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Trzej kasztelanowie
+
+Kasztelan rządził grodem i okolicą w imieniu księcia. Z dokumentów znamy trzech kasztelanów Szczytna: Racława z 1275 roku, Mikołaja z 1284 i Myślibora z 1291. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up) [5](https://archive.org/details/pommerellisches00gescgoog/page/n375/mode/1up) [6](https://archive.org/details/pommerellisches00gescgoog/page/n467/mode/1up)
+
+O Racławie wiemy najwięcej. Książę Mściwoj darował ziemię zakonnikom ze Swornegaci. Racław wytyczył jej granicę, od mostu na rzece do jeziora i dalej, do „białej góry”. Pomagali mu dwaj ludzie z okolicy. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up)
+
+### Dar Łokietka
+
+24 czerwca 1299 roku Władysław Łokietek, późniejszy król Polski, oddał kasztelanię „in Scicen” Mikołajowi, wojewodzie kaliskiemu. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up) Około dziesięciu lat później Pomorze zajęli Krzyżacy. W 1312 roku kupili od rodu wojewody Człuchów i inne dobra. Przejęli też jego prawa do kasztelanii. Swojego komtura, czyli zarządcę okręgu, posadzili nie tu, lecz w Człuchowie. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno przestało rządzić.
+
+## 1312–1454 · Czasy zakonu krzyżackiego
+
+### Cztery łodzie
+
+22 listopada 1362 roku wielki mistrz Winrich von Kniprode oddał Szczytno trzem braciom: Gotslawowi, Wenczlowowi i Retzlowowi, oraz czwartemu panu, Otforsichtowi. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Bracia nosili najpewniej słowiańskie imiona. Kościński czytał je jako Godzisław, Wacław i Racław. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+Nowi panowie mieli stawać zbrojnie na wyprawy oraz dawać pieniądze i wosk. Dostali jeszcze jeden obowiązek: trzymać na jeziorze cztery łodzie ze swoimi chłopami, „gdy będziemy polowali”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
+
+![„Gut Cziten”, dobra Szczytno](assets/przywilej1362.webp)
+
+Początek przywileju wielkiego mistrza Winricha von Kniprode. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Młynarz Kulebabe
+
+Młyn zakon zostawił sobie. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1374 roku dostał go Heinrich Kulebabe. Mógł łowić ryby w Brdzie na własny stół i brać drewno na naprawy z lasów zakonu. Płacił sześć [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie, w czterech ratach. Żeby łatwiej mu było zapłacić, komtur kazał chłopom z Przechlewa mleć u niego „i nigdzie indziej”. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Obietnica bez papieru
+
+Nitzche ze Szczytna zamienił się z zakonem. Oddał łąki koło Przechlewa, a dostał trzynaście [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w innym miejscu. Pole mu wymierzono, ale nikt nie dał mu dokumentu. Nitzche poszedł z tym do wielkiego mistrza. Ten kazał rzecz spisać, lecz tylko ustnie. Dokument wystawił dopiero następny komtur, 8 maja 1391 roku. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Kobieta, która sprzedała młyn
+
+W 1434 roku młyn dostał Wirseband ze Szczytna, w nagrodę za wierną służbę. Komtur kupił go wcześniej od pewnej kobiety, ale zapłacić miał jej Wirseband: 51 grzywien. Dziesięć na początek, a resztę w trzy kolejne Wielkanoce. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Imienia tej kobiety nikt nie zapisał.
+
+![Młyn dla Wirsebanda](assets/mlyn1434.webp)
+
+Dokument wielkiego mistrza Pawła von Rusdorfa. W środku mowa o kobiecie, do której młyn należał. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+## 1454–1772 · Trzy części i jeden kościół
+
+### Pani Barbara
+
+W 1570 roku Szczytno było wsią z kościołem i miało trzech właścicieli. Największą część, dziesięć [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), trzymała „szlachetna i zacna” pani Barbara Wierszbandtsche. We wsi były dwie karczmy. [13](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf) Nazwisko Barbary brzmi podobnie jak imię Wirsebanda z 1434 roku. Może to ta sama rodzina, ale pewności nie mamy.
+
+### Nie odprawiać, gdy pada
+
+Kościół świętego Jakuba stał na pagórku nad rzeką. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) W szesnastym wieku należał do ewangelików. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Potem wrócili katolicy. Od 1617 roku proboszcz przyjeżdżał z Przechlewa, co trzecią albo czwartą niedzielę. W 1653 roku kościołem opiekowali się Bartłomiej Kawka i Urban Pich. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+W 1695 roku budynek był w tak złym stanie, że wysłannik biskupa „zakazał odprawiać nabożeństwa podczas deszczu i wichru”. Proboszcz miał się postarać o naprawę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Ubywało też gospodarzy. W Szczytnie, Lisewie i Płaszczycy było ich razem ośmiu, a dawniej czternastu. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
+
+### Dość sporów
+
+W 1749 roku dziedzic Dorpowski miał już dosyć kłótni o granice Płaszczycy. W lipcu sprzedał ją Piotrowi Tuchołce za siedem tysięcy złotych. Objechano granice razem z przyjaciółmi, a sąd kazał usypać na nich kopce. [2](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+
+## 1772–1871 · Dziedzic, deski i baron
+
+### Dziedzic ma trzynaście lat
+
+W 1772 roku okolicę zajęły Prusy. Dwa lata później urzędnicy zapisali, że dziedzicem Szczytna, Lisewa i Zawady jest trzynastoletni Feliks Ludwik Golański. Majątkiem zajmował się jego ojczym, czterdziestoczteroletni Jakub Lipiński. Mieszkali razem w Kamnitz, w sąsiednim powiecie. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+
+### Wielki handel deskami
+
+W sierpniu 1832 roku majątkiem rządziła kobieta. „J. v. Borck, właścicielka Szczytna”, szukała przez gazetę dzierżawcy młyna i tartaku na Brdzie. Zachwalała, że wody nigdy tu nie brakuje. Rzeką można spławiać do Bydgoszczy i prowadzić „wielki handel deskami”. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398) Około 1840 roku młyn rozebrano. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+![„Wielki handel deskami”](assets/deski1832.webp)
+
+Koniec ogłoszenia, podpisany: „J. v. Borck, Besitzerin von Ziethen”, właścicielka Szczytna. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398)
+
+### Brat szuka brata
+
+W 1846 roku w dzienniku urzędowym ukazały się trzy wiersze. „Ignatz v. Kwiatkowski, w wieku od 44 do 47 lat, urodzony w Ziethen koło Człuchowa, proszony jest, aby dał wiadomość swojemu bratu Kleophasowi w Kłajpedzie”. [18](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=774) Czy się odezwał, nie wiemy.
+
+![Brat szuka brata](assets/brat1846.webp)
+
+Ogłoszenie numer 45 w dzienniku urzędowym z Kwidzyna, wtedy Marienwerder. [18](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=774)
+
+### Trzy jarmarki
+
+Kalendarz na 1855 rok podaje trzy jarmarki w Szczytnie: 23 kwietnia, 12 lipca i 25 października. Handlowano końmi, bydłem i drobnym towarem. [19](https://www.digitale-sammlungen.de/de/view/bsb10130248?page=195) W 1858 roku jeden jarmark odwołano, a na jesiennym nie wolno było sprzedawać koni. [20](https://www.digitale-sammlungen.de/de/view/bsb10014930?page=118) Książka z tego samego roku twierdzi, że Szczytno było dawniej miastem. [21](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) Dowodu na to nie znaleźliśmy.
+
+### Baron, którego nie można było znaleźć
+
+Baron Hermann von Estorff miał Szczytno, Lisewo i Zawadę. [22](https://www.digitale-sammlungen.de/de/view/bsb10428748?page=223) W 1859 roku zasiadał w pruskim sejmie w Berlinie. [23](https://www.digitale-sammlungen.de/de/view/bsb10799169?page=454) Trzy lata później ten sam Berlin szukał go przez gazetę. Chodziło o weksel, czyli pismo z obietnicą zapłaty, na dwa tysiące [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). Zapłacić miał ktoś inny, ale baron też się na nim podpisał, więc odpowiadał za dług. Termin minął i kupiec z Poznania chciał pieniędzy. „Obecne miejsce pobytu pozwanego jest nieznane”, ogłosił sąd. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711)
+
+![„Publiczne wezwanie”](assets/baron1862.webp)
+
+Sąd w Berlinie wzywa barona von Estorffa na 2 lutego 1863 roku, na dziesiątą rano. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711)
+
+Zgłosili się też inni. Rymarz z Berlina chciał 1200 talarów, kupiec z Bydgoszczy tysiąca. [25](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=913) [26](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=1070) W sierpniu 1863 roku sąd w Człuchowie wystawił dobra na licytację. Wyceniono je na 48 311 talarów. Adresu barona nadal nikt nie znał. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
+
+Folwark nad jeziorem sąd wystawił na licytację osobno. Już w 1863 roku nazywał go Sorge, czyli „troska”. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) W 1864 roku kupił go hrabia von Kleist-Nollendorf. Właściciele zmieniali się tak często, że żartowano, iż nazwa pasuje. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+## 1871–1945 · Żetony, łopaty i dzwony
+
+### Fabryka szkła
+
+Spis z 1871 roku wymienia przy Szczytnie osadę Ottilienhütte. W nawiasie stoi jedno słowo: „Glasfabrik”, fabryka szkła. Były tam trzy domy i 38 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) Kto ją założył, gdzie dokładnie stała i kiedy zgasł piec, nie wiemy.
+
+### Godzina czekania
+
+W październiku 1876 roku w Szczytnie wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów do pruskiego sejmu. Wyborcy z Eisenhammer, dzisiejszych Rudnik, [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) mieli siedem kilometrów drogi. Przyszli licznie i na czas. Komisja przesunęła jednak początek o godzinę, żeby skrzyknąć ludzi z dworu, którzy głosowali inaczej. Tak twierdziła skarga. W marcu 1878 roku komisja sejmowa w Berlinie jej nie uznała. Napisała, że godzina opóźnienia nie unieważnia głosowania. Wszystkich pięciu elektorów stąd głosowało potem na kandydatów drugiej strony. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
+
+### Trzysta osób na majątku
+
+W 1878 roku dobra znów poszły na licytację. Kupiła je firma z Bydgoszczy i zaraz odsprzedała panu Leonhardtowi. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) W 1885 roku żyło tu trzysta osób: 136 w Starym Szczytnie, 86 w Nowym, a reszta na dwóch folwarkach. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) W 1887 roku do szkoły chodziło 116 uczniów, najpewniej także z sąsiednich majątków. Uczył ich jeden człowiek, Otto Neils. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+### Święto po marszu
+
+We wrześniu 1892 roku szkoły świętowały rocznicę bitwy pod Sedanem. Katolickie dzieci, które przygotowywały się do komunii, musiały jednak iść najpierw na lekcję do Przechlewa i z powrotem. Szkolna uroczystość zaczęła się dopiero o pierwszej, a dzieci były zmęczone marszem. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_208_245963)
+
+### Wiadro
+
+W listopadzie 1892 roku przy szosie z Przechlewa do Człuchowa znaleziono nieprzytomnego Marquardta, który karmił w Szczytnie krowy. Leżał w rowie, a na drodze była wielka kałuża krwi. Myślano, że ktoś go zamordował. Śledztwo pokazało co innego. Marquardt wypił dużo wódki na jarmarku. Po drodze upadł twarzą na wiadro na mleko, które niósł na ręku. Przechodnie tylko odciągnęli go do rowu. Tam umarł. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_275_246034/page/n2/mode/1up)
+
+![To nie było morderstwo](assets/marquardt1892.webp)
+
+Gazeta z Grudziądza o śmierci Marquardta. Na końcu wiadomość o rybaku Raddatzu. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_275_246034/page/n2/mode/1up)
+
+W tych samych dniach na środku jeziora utonął rybak Raddatz z Przechlewa. Inni rybacy byli blisko, ale nie zdołali go wyciągnąć. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_275_246034/page/n2/mode/1up)
+
+### Trzy żetony za krowę
+
+Latem 1894 roku robotnik Sänger ze Szczytna sprzedał krowę na targu w Czarnem. Zapłatę dostał w złotych dwudziestomarkówkach. Gdy je przeliczył, zobaczył, że trzy z nich to żetony do gry. W poniedziałek Sänger pojechał na jarmark do [Koczały](https://adamzorib.github.io/koczala/), znalazł handlarza i przyparł go do muru w obecności żandarma. Handlarz powiedział, że to był tylko „żart”, i dał prawdziwe monety. [36](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307)
+
+Antysemicka gazeta dopisała, że handlarz „jak wszyscy w okolicy” był Żydem. Związek, który walczył z takimi kłamstwami, wypytał świadków. Handlarz nazywał się Groschke, pochodził z Wołczy Małej koło Miastka i był chrześcijaninem. Sam zaprzeczał, że dał za krowę żetony. [36](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307)
+
+![Żart, kłamstwo i sprostowanie](assets/saenger1894.webp)
+
+U góry notatka antysemickiej gazety. Niżej odpowiedź związku, który sprawdził, jak było. [36](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307)
+
+### Pan Haase
+
+Majątkiem zarządzał wtedy C. Haase. Interesował się zdrowiem i starożytnościami. W 1888 roku czasopismo o zdrowiu wydrukowało jego list. Haase był przekonany, że stu lat dożywa się najczęściej na Kaszubach i w polskich powiatach Poznańskiego. Pisał z góry o ludności „najmniej ucywilizowanej”. W Poznańskiem miała żyć samym mlekiem, chlebem i ziemniakami z kapustą, a na Kaszubach mieszkać w jednej izbie ze świniami. Zarazem podziwiał jej świeże powietrze i zdrowe zęby. [33](https://www.digitale-sammlungen.de/de/view/bsb11883808?page=91) W 1897 roku szukał przez tygodnik wychowawczyni dla dwóch trzynastolatek, za czterysta marek. [37](https://www.digitale-sammlungen.de/de/view/bsb11787641?page=1066) W 1900 roku wysłał do muzeum w Gdańsku części dwóch bogato zdobionych urn z grobu w Szczytnie. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428)
+
+### Bójka na łopaty
+
+Jesienią 1901 roku, w niedzielę, miejscowi robotnicy pobili się na majątku z robotnikami z Rosji. Bili się łopatami i motykami. Jeden z rannych umarł. Zostawił kilkoro dzieci, których nie miał kto utrzymać. Dwaj robotnicy z Rosji leżeli ciężko ranni. Ośmiu ludzi zabrano do aresztu w Człuchowie. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72341496) O co poszło, gazeta nie napisała.
+
+![„Krwawa bójka”](assets/bojka1901.webp)
+
+Toruńska gazeta z 5 listopada 1901 roku. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72341496)
+
+### Przechlewo numer jeden
+
+W 1903 roku dobra miały 1239 hektarów. Piątą część zajmowała woda. Dwór miał gorzelnię parową i telefon: „Prechlau No. 1”, czyli pierwszy numer w Przechlewie. Właściciel, August Leonhardt, mieszkał daleko, w Poznańskiem. Na miejscu gospodarzył dzierżawca Wilhelm Prass. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
+
+### Dzwony zostają
+
+Po kościele zostały ślady fundamentów na cmentarzu. Zachowała się dzwonnica, a w niej trzy stare dzwony. Pewnego razu z Przechlewa przyszła po nie procesja. „Ludność szczycieńska nie dopuściła do ich zabrania”, zapisał Kościński. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+![„Ludność szczycieńska nie dopuściła”](assets/dzwony1909.webp)
+
+Strona o kościele i dzwonach z książki Konstantego Kościńskiego. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+W Przechlewie jest jednak dzwon ze Szczytna, odlany w 1500 roku. Tak pisała gazeta w 1972 roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Kiedy i jak tam trafił, nie wiemy.
+
+### Dwór George’a
+
+W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) O wojnie i o wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
+
+![Dwór między wodami](assets/wies1935.webp)
+
+Mapa 1∶25 000. Po prawej dwór Ziethen, po lewej, za Brdą, dwór Zawada. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+## Od 1945 · PGR nad jeziorem
+
+### Szkoła i kino na miejscu
+
+Po wojnie z majątku powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W kwietniu 1966 roku szukał przez gazetę dwunastu pracowników, najchętniej po dwóch z jednej rodziny. Zachęcał: „szkoła podstawowa i kino stałe na miejscu”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126) Pięć lat później kusił mieszkaniem „w nowym budownictwie”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71401)
+
+### Trzy jałówki
+
+W czerwcu 1968 roku dyrekcja ogłosiła w gazecie, że zginęły jej trzy dwuletnie jałówki, czarno-białe, z kolczykami w obu uszach. Kto je zobaczy, niech zawiadomi PGR albo milicję. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859)
+
+### Kormorany i krab
+
+W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już tylko na Mazurach i na Pomorzu Zachodnim, między innymi nad jeziorem Szczytno. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) Ptaki miały tu swój rezerwat, w starym lesie między Pakotulskiem a Zawadą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Cztery lata później w jeziorze trafił się krab wełnistoręki. To gatunek z wybrzeży Chin, a rozmnaża się tylko w morzu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511)
+
+### Baszta w parku
+
+Na początku lat siedemdziesiątych przy dworze był wielki, „bardzo zaniedbany” park. Rosły w nim dęby, lipy, modrzewie i cypryśniki. Stał tam grobowiec i „romantyczna baszta”. Na pagórku po kościele zostały trzy stare lipy. Biwakowali pod nimi kajakarze płynący Brdą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
+
+### Puchar wójta
+
+Szkołę zamknięto przed 2001 rokiem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) W lipcu 2001 roku drużyna Victoria Szczytno wygrała na swoim boisku turniej o puchar wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) Nad Brdą co krok widać było drzewa podcięte przez bobry. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+
+W 2021 roku w Szczytnie mieszkały 384 osoby. [61](https://pl.wikipedia.org/wiki/Szczytno_(wojew%C3%B3dztwo_pomorskie))
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1275** — Kasztelan Racław wytycza granicę dla zakonników. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up)
+
+**13 IX 1284** — Kasztelan Mikołaj. [5](https://archive.org/details/pommerellisches00gescgoog/page/n375/mode/1up)
+
+**1291** — Kasztelan Myślibor i podstoli Arnold. [6](https://archive.org/details/pommerellisches00gescgoog/page/n467/mode/1up)
+
+**24 VI 1299** — Łokietek oddaje kasztelanię wojewodzie Mikołajowi. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up)
+
+**1312** — Zakon krzyżacki kupuje Człuchów i przejmuje prawa do kasztelanii. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+
+**22 XI 1362** — Szczytno dla trzech braci i Otforsichta. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**25 IX 1374** — Młyn dostaje Heinrich Kulebabe. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**8 V 1391** — Nitzche ze Szczytna dostaje dokument, na który długo czekał. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**4 IV 1434** — Młyn dla Wirsebanda, 51 grzywien dla kobiety. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1570** — Trzy części wsi, największa pani Barbary. [13](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
+
+**1617** — Proboszcz zaczyna dojeżdżać z Przechlewa. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1695** — Zakaz nabożeństw podczas deszczu i wichru. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**VII 1749** — Dorpowski sprzedaje Płaszczycę, sąd każe sypać kopce. [2](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+
+**1774** — Dziedzicem jest trzynastoletni Golański. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27)
+
+**13 VIII 1832** — Właścicielka szuka dzierżawcy młyna i tartaku. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398)
+
+**1840** — Mniej więcej w tym czasie rozebrano młyn. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1846** — Kleophas v. Kwiatkowski szuka brata. [18](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=774)
+
+**1855** — Trzy jarmarki w roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10130248?page=195)
+
+**1862** — Sąd w Berlinie wzywa barona von Estorffa. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711)
+
+**17 VIII 1863** — Majątek trafia na licytację. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
+
+**1 XII 1871** — Fabryka szkła Ottilienhütte: trzy domy, 38 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
+
+**X 1876** — Godzina czekania na głosowanie. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
+
+**15 III 1878** — Komisja w Berlinie nie uznaje skargi. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
+
+**X 1878** — Majątek kupuje Leonhardt. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290)
+
+**1885** — Trzysta osób na majątku. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
+
+**1887** — Jeden nauczyciel i 116 uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+**2 IX 1892** — Szkolne święto po długim marszu. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_208_245963)
+
+**XI 1892** — Umiera Marquardt, tonie rybak Raddatz. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_275_246034/page/n2/mode/1up)
+
+**VIII 1894** — Robotnik Sänger i trzy żetony. [36](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307)
+
+**1900** — Muzeum w Gdańsku dostaje urny ze Szczytna. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428)
+
+**XI 1901** — Gazeta pisze o bójce na łopaty. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72341496)
+
+**1903** — Gorzelnia i telefon numer jeden. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
+
+**1909** — Kościński opisuje dzwony, których wieś nie oddała. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1912** — Majątek ma Otto George. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+
+**1 V 1927** — W szkole jest 49 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
+
+**IV 1966** — PGR szuka dwunastu pracowników. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126)
+
+**28 VI 1966** — Gazeta pisze o stadach kormoranów. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279)
+
+**VI 1968** — Giną trzy jałówki. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859)
+
+**VI 1970** — Krab wełnistoręki w jeziorze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511)
+
+**IX 1970** — Gazeta myli wyspę z półwyspem pod Gwieździnem. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599)
+
+**1971** — Dwór, zaniedbany park i baszta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+
+**VII 2001** — Victoria Szczytno wygrywa turniej wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Szczytnie?
+
+*Do końca lat dwudziestych majątek ziemski*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1818 | 130 | 17 domów. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=355) |
+| 1858 | 154 | Rok wydania książki. [21](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) |
+| 1871 | 228 | 19 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1885 | 300 | 20 domów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
+| 1890 | 315 | 174 ewangelików i 141 katolików. [42](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1905 | 324 | 18 domów. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
+| 1910 | 272 | 17 domów. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) |
+| 1927 | 300 | Kalendarz powiatowy. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) |
+| 2021 | 384 | Spis powszechny. [61](https://pl.wikipedia.org/wiki/Szczytno_(wojew%C3%B3dztwo_pomorskie)) |
+
+### Imiona i nazwiska
+
+**Racław, Mikołaj, Myślibor** — kasztelanowie Szczytna, trzynasty wiek
+
+**Mikołaj** — wojewoda kaliski, dostał kasztelanię w 1299 roku
+
+**Gotslaw, Wenczlow i Retzlow** — bracia, panowie Szczytna od 1362 roku
+
+**Heinrich Kulebabe** — młynarz, 1374 rok
+
+**Nitzche** — oddał zakonowi łąki, 1391 rok
+
+**Wirseband** — dostał młyn w 1434 roku
+
+**Barbara Wierszbandtsche** — właścicielka dziesięciu włók, 1570 rok
+
+**Bartłomiej Kawka i Urban Pich** — opiekunowie kościoła, 1653 rok
+
+**Dorpowski i Piotr Tuchołka** — sprzedali i kupili Płaszczycę w 1749 roku
+
+**Feliks Ludwik Golański** — trzynastoletni dziedzic, 1774 rok
+
+**J. v. Borck** — właścicielka majątku, 1832 rok
+
+**Ignatz i Kleophas v. Kwiatkowscy** — bracia, którzy stracili ze sobą kontakt
+
+**Hermann von Estorff** — baron i poseł, szukany przez sądy
+
+**Otto Neils** — nauczyciel, 1887 rok
+
+**Marquardt** — karmił krowy na majątku, zmarł w 1892 roku
+
+**Raddatz** — rybak z Przechlewa, utonął w 1892 roku
+
+**Sänger** — robotnik, sprzedał krowę w 1894 roku
+
+**C. Haase** — zarządca majątku do 1901 roku
+
+**August Leonhardt i Wilhelm Prass** — właściciel i dzierżawca, 1903 rok
+
+**Konstanty Kościński** — historyk, był tu w 1901 roku
+
+**Otto George** — właściciel majątku, 1912 i 1922 rok
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj zestawu *Ziethen, Kreis Schlochau*. Miejscowości o nazwie Ziethen było w Niemczech kilka, a drugie Szczytno, po niemiecku Ortelsburg, leży na Mazurach. Dawne dokumenty piszą też *Cziten* i *Czitno*. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [13](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
+
+Urząd stanu cywilnego był w Lissau, czyli w Lisewie. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Katolicy należeli do parafii w Przechlewie. Ewangelicy chodzili do Człuchowa, a od 1892 roku do Przechlewa. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [34](https://archive.org/details/pbc.gda.pl.Nr_002_76086) Najwięcej może wnieść rozdział E. Kloskowskiego „Szczytno” w książce *Dzieje ziemi człuchowskiej* z 1975 roku. Nie udało nam się go przeczytać.
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html), [strona o kasztelanii szczycieńskiej](https://adamzorib.github.io/czarne/kasztelania.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia dworu, baszty i grobowca. Zdjęcia z wyspy. Fotografie ze szkoły, z kina i z PGR.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek ze Szczytnem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Szczytno (Ziethen)
+
+W trzynastym wieku stolica okolicy, potem majątek między wodami. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Wyspa (Schloßwerder)
+
+Tu stał najpewniej gród kasztelanów. Archeolodzy zrobili na wyspie tylko małe, próbne wykopy. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [3](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=901)
+
+### Zawada (Zawadda)
+
+Dwór po drugiej stronie Brdy. Przez długi czas należał, w części albo w całości, do właścicieli Szczytna. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Przechlewo (Prechlau)
+
+Stąd przyjeżdżał proboszcz i stąd przyszła procesja po dzwony. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Lisewo (Lissau)
+
+Majątek tych samych dziedziców. Był tu urząd stanu cywilnego. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
+
+### Jeziorna (Sorge, Seehof)
+
+Folwark wydzielony ze Szczytna. Nazwa Sorge znaczy „troska”. Osobnego właściciela dostał w 1864 roku. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+### Pawłówko (Pagelkau)
+
+Wieś należała do kościoła w Szczytnie. W 1695 roku tutejsi chałupnicy dawali proboszczowi owies zamiast kolędy. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
+
+### Gwieździn (Förstenau)
+
+Na półwyspie pod tą wsią archeolodzy odkopali w latach 1969–1971 inny gród. [62](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=892) Proboszcz stamtąd mógł łowić w jeziorze na własny stół. W 1900 roku rząd chciał to prawo wykupić. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_246_260925)
+
+### Pakotulsko (Pagdanzig)
+
+Tu Brda wpływa do jeziora. W pobliżu był rezerwat kormoranów. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+
+### Rudniki (Eisenhammer)
+
+Kościński nazywał tę wieś Zielonym Mostem. Wyborcy mieli stąd do Szczytna siedem kilometrów. Potem, jak pisali w skardze, czekali godzinę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970) [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+**Kroniki okolicy** [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer między wodami
+
+Mapa z 1935 roku. Idziemy z parku przez dwór i pagórek nad Brdę, a potem na południe, do starego cmentarza. Część terenu może być dziś prywatna.
+
+### Park i doły (Schönbruch)
+
+W tym lasku były głębokie doły. Właściciel mówił, że to pułapki na wilki. Ludzie ze wsi mówili, że kopano tu bursztyn. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Kąpielisko (Badeanstalt)
+
+W 1935 roku było tu miejsce do kąpieli. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+### Dwór (Gut)
+
+Budynki majątku wokół podwórza i ogród. W 1901 roku między starymi lipami trafiano na stare fundamenty. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Pagórek (Hügel)
+
+Tu, nad rzeką, stał kościół świętego Jakuba. W 1972 roku rosły na pagórku trzy stare lipy. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
+
+### Most i młyn (Mühle)
+
+Koło przejścia do Zawady Kościński zaznaczył miejsce młyna, rozebranego około 1840 roku. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Nowe Szczytno (Neu Ziethen)
+
+Rząd domów przy drodze. W 1885 roku mieszkało tu 86 osób. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+### Cmentarz (Friedhof)
+
+Cmentarz ewangelicki z początku dwudziestego wieku. W 1992 roku naliczono dziewięć mogił. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+
+## Ziethen im Kreis Schlochau
+
+Szczytno, bis 1945 Ziethen, war im 13. Jahrhundert Sitz einer Kastellanei. Die Burg stand auf einer kleinen Insel im See, dem „Schloßwerder“. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) 1362 verlieh Hochmeister Winrich von Kniprode das Gut drei Brüdern und einem vierten Mann, Otforsicht. Sie mussten vier Kähne mit ihren Bauern für seine Jagden bereithalten. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+1862 suchte das Stadtgericht Berlin den Besitzer, Baron Hermann von Estorff, durch die Zeitung. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711) 1863 wurde das Gut zur Versteigerung ausgeschrieben. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) Seit 1878 gehörte es der Familie Leonhardt, 1912 und 1922 Otto George. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+
+Einwohner: 228 im Jahr 1871, 300 im Jahr 1885, 324 im Jahr 1905, 272 im Jahr 1910. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+
+Zur Familienforschung: Standesamt Lissau, evangelische Kirche erst Schlochau, seit 1892 Prechlau, katholische Kirche Prechlau. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [34](https://archive.org/details/pbc.gda.pl.Nr_002_76086) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [K. Kościński, Przechlewo i okolica (Roczniki TNT 16), 1909](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) · PL  
+   S. 60–66, 79–80: monografia Szczytna: wyspa grodowa, kasztelanowie, właściciele, kościół, dzwony, folwark Sorge — Odczyt ze skanu · XII 2026
+
+2. [K. Kościński, monografia okolicy (Roczniki TNT), 1906](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+   S. 129: sprzedaż Płaszczycy w lipcu 1749 z powodu sporu o granice, objazd i kopce — Tekst rozpoznany maszynowo · XII 2026
+
+3. [Atlas grodzisk wczesnośredniowiecznych z obszaru Polski](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=901) · PL  
+   Karta grodziska na wyspie w Szczytnie — Opracowanie wtórne · odczyt XII 2026
+
+4. [M. Perlbach, Pommerellisches Urkundenbuch, 1882, nr 275–276](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up) · ŁAC  
+   S. 232–234: 1275, kasztelan Racław — Tekst rozpoznany maszynowo · XII 2026
+
+5. [Pommerellisches Urkundenbuch, nr 375](https://archive.org/details/pommerellisches00gescgoog/page/n375/mode/1up) · ŁAC  
+   S. 341: 13 IX 1284, kasztelan Mikołaj — Tekst rozpoznany maszynowo · XII 2026
+
+6. [Pommerellisches Urkundenbuch, nr 483](https://archive.org/details/pommerellisches00gescgoog/page/n467/mode/1up) · ŁAC  
+   S. 433: 1291, Myślibor kasztelan i Arnold podstoli — Tekst rozpoznany maszynowo · XII 2026
+
+7. [Pommerellisches Urkundenbuch, nr 578](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up) · ŁAC  
+   S. 517–518: 24 VI 1299, Łokietek nadaje „Castellaniam vero in Scicen cum dominio” — Tekst rozpoznany maszynowo · XII 2026
+
+8. [K. Kasiske, Die Ordenskomturei Schlochau, 1937](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   S. 3–12, 20–29: kasztelania Ziethen jako poprzedniczka komturstwa człuchowskiego — Tekst rozpoznany maszynowo · XII 2026
+
+9. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 80](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 93–94: przywilej z 22 XI 1362 dla trzech braci i Otforsichta; cztery łodzie z chłopami na polowania zakonu — Odczyt ze skanu · XII 2026
+
+10. [P. Panske, Handfesten…, nr 101](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 116: 25 IX 1374, młyn zbożowy dla Heynricha Kulebabego, przymus mielenia dla Przechlewa — Tekst rozpoznany maszynowo · XII 2026
+
+11. [P. Panske, Handfesten…, dokument z 8 V 1391](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Nr 149, s. 155–156: Nitzche von Cziten zamienił łąki przy folwarku Przechlewo na 13 włók. — Tekst rozpoznany maszynowo · XII 2026
+
+12. [P. Panske, Handfesten…, nr 175](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 184 (obraz 206): 4 IV 1434, „Czytenische mole” dla Wirsebanda; 51 grzywien dla kobiety, do której młyn należał — Odczyt ze skanu · XII 2026
+
+13. [Rejestr poborowy 1570, wyd. M. Baranowski (Źródła dziejowe XXIII), 1911](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf) · ŁAC  
+   S. 239: „Czitno villa in qua templum”: Michał z Czechaławy, Bartłomiej Doręgowski, Barbara Wierszbandtsche — Tekst rozpoznany maszynowo · XII 2026
+
+14. [Słownik geograficzny Królestwa Polskiego, t. XI, Warszawa 1890, hasła Szczytno](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) · PL  
+   S. 881–882 (obrazy 885–886): dawne nazwy, części majątku w 1885 r., polskie streszczenie przywilejów z 1362, 1374 i 1391, kościół, gburowie i mesne w 1695 r. — Odczyt ze skanu · XII 2026
+
+15. [M. Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preußen, 1911](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) · DE  
+   Nr 371 (s. 16) i nr 1384 (s. 133–134): 13-letni dziedzic Feliks Ludwik Golański i ojczym-dzierżawca Lipiński — Tekst rozpoznany maszynowo · XII 2026
+
+16. [Mützell, Krug, Topographisch-statistisches Wörterbuch, 1822–1823](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=355) · DE  
+   Ziethen: dobra i młyn w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+17. [Amts-Blatt der Regierung zu Köslin, 1832](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398) · DE  
+   S. 2 dodatku: J. v. Borck, „Besitzerin von Ziethen”, 13 VIII 1832 ogłasza dzierżawę młyna wodnego, tartaku i folwarku; spław desek do Bydgoszczy — Odczyt ze skanu · XII 2026
+
+18. [Amtsblatt Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=774) · DE  
+   Poszukiwanie Ignacego v. Kwiatkowskiego, urodzonego w Szczytnie; szuka go brat Kleofas z Kłajpedy — Tekst rozpoznany maszynowo · XII 2026
+
+19. [Kalendarz z wykazem jarmarków, 1855](https://www.digitale-sammlungen.de/de/view/bsb10130248?page=195) · DE  
+   Trzy jarmarki rocznie w Szczytnie — Tekst rozpoznany maszynowo · XII 2026
+
+20. [Amtsblatt Marienwerder, 1858](https://www.digitale-sammlungen.de/de/view/bsb10014930?page=118) · DE  
+   Jeden jarmark odwołany, jesienny bez koni — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Opis powiatu człuchowskiego, 1858](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) · DE  
+   „war damals eine Stadt”; prawo targowe; 154 mieszkańców — Tekst rozpoznany maszynowo · XII 2026
+
+22. [L. v. Ledebur, Adelslexicon, t. 3](https://www.digitale-sammlungen.de/de/view/bsb10428748?page=223) · DE  
+   Von Estorff: Lisowo, Zawada i Szczytno, 1854 — Tekst rozpoznany maszynowo · XII 2026
+
+23. [Haus der Abgeordneten, 1859](https://www.digitale-sammlungen.de/de/view/bsb10799169?page=454) · DE  
+   Baron v. Estorff na Szczytnie posłem do pruskiej Izby Poselskiej — Tekst rozpoznany maszynowo · XII 2026
+
+24. [Königlich Preußischer Staats-Anzeiger, 1862](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711) · DE  
+   Weksel na 2000 talarów kupca Gottheimera z Poznania; miejsce pobytu barona nieznane — Odczyt ze skanu · XII 2026
+
+25. [Staats-Anzeiger, 1862](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=913) · DE  
+   Pozew berlińskiego rymarza C. Lüscha na 1200 talarów — Tekst rozpoznany maszynowo · XII 2026
+
+26. [Staats-Anzeiger, 1862](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=1070) · DE  
+   Pozew kupca E. Koppla z Bydgoszczy na 1000 talarów — Tekst rozpoznany maszynowo · XII 2026
+
+27. [Öffentlicher Anzeiger, Marienwerder, nr 44 i 45, 4 i 11 XI 1863](https://archive.org/details/pbc.gda.pl.Nr_44_1) · DE  
+   Nr 44: przymusowa sprzedaż dóbr Ziethen, termin 10 III 1864. Nr 45: wydzielony z nich folwark Sorge, wart 16 040 talarów, termin 25 IV 1864. — Odczyt ze skanu · XII 2026
+
+28. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
+   S. 490–491, nr 181: dwór Ziethen, 19 domów, 228 osób, w 1867 r. 345 osób; za wspólnym odczytem powiatu — Sprawdzono ze źródłem · XII 2026
+
+29. [Pruska Izba Poselska, druk nr 283 z 15 III 1878](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970) · DE  
+   S. 970: skarga na opóźnienie głosowania w Szczytnie o godzinę. S. 985: komisja nie uznała skargi. — Tekst rozpoznany maszynowo · XII 2026
+
+30. [Strasburger Zeitung, 29 X 1878](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) · DE  
+   Dobra Semlera kupione na licytacji przez Gebr. Friedländer za 277 000 marek i odsprzedane Leonhardtowi — Tekst rozpoznany maszynowo · XII 2026
+
+31. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
+   S. 164–165, nr 143: 1517 ha, 20 domów, 46 gospodarstw, 300 osób (222 ewangelików, 78 katolików) — Odczyt ze skanu · XII 2026
+
+32. [Wykaz szkół ludowych, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) · DE  
+   Jednoklasowa szkoła ewangelicka, 116 uczniów, nauczyciel Otto Neils, patron „Leonhardsche Erben” — Tekst rozpoznany maszynowo · XII 2026
+
+33. [Hygieia, 1888](https://www.digitale-sammlungen.de/de/view/bsb11883808?page=91) · DE  
+   List C. Haasego ze Szczytna o stulatkach i kaszubskich chatach — Odczyt ze skanu · XII 2026
+
+34. [Amtsblatt Marienwerder, 1892](https://archive.org/details/pbc.gda.pl.Nr_002_76086) · DE  
+   Utworzenie ewangelickiej parafii Przechlewo — Tekst rozpoznany maszynowo · XII 2026
+
+35. [Der Gesellige, 1892, nr 208](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_208_245963) · DE  
+   Katolickie dzieci w dzień Sedanu na lekcji w Przechlewie, uroczystość dopiero o 13 — Tekst rozpoznany maszynowo · XII 2026
+
+36. [Mittheilungen aus dem Verein zur Abwehr des Antisemitismus, 1894](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307) · DE  
+   S. 298–299: robotnik Sänger, krowa sprzedana w Czarnem i trzy żetony; sprostowanie antysemickiej wersji — Odczyt ze skanu · XII 2026
+
+37. [Daheim, 1897](https://www.digitale-sammlungen.de/de/view/bsb11787641?page=1066) · DE  
+   Haase szuka wychowawczyni dla dwóch 13-letnich dziewcząt, 400 marek rocznie — Tekst rozpoznany maszynowo · XII 2026
+
+38. [XXI. Amtlicher Bericht des Westpreussischen Provinzial-Museums, za rok 1900](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428) · DE  
+   Haase przysłał części dwóch zdobionych urn z grobu skrzynkowego — Odczyt ze skanu · XII 2026
+
+39. [Der Gesellige, 1900, nr 246](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_246_260925) · DE  
+   Dr Seligo bada jezioro; dawny przywilej połowu właścicieli nadbrzeżnych i proboszcza — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Thorner Ostdeutsche Zeitung, 5 XI 1901](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72341496) · DE  
+   Bójka na łopaty i motyki w majątku: jeden zabity, dwóch ciężko rannych, ośmiu aresztowanych — Odczyt ze skanu · XII 2026
+
+41. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) · DE  
+   S. 148–149 (n183–n184): 1239 ha, gorzelnia parowa, telefon; właściciel August Leonhardt w Rucewku, dzierżawca Wilhelm Prass; na n181–n182 folwark Seehof, Ferdinand Kuhlow — Odczyt ze skanu · XII 2026
+
+42. [S. Ramułt, Statystyka ludności kaszubskiej, 1899](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   S. 183: 315 mieszkańców w 1890 r.; 174 ewangelików i 141 katolików — Tekst rozpoznany maszynowo · XII 2026
+
+43. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
+   S. 116–117, nr 145: 18 domów, 324 osoby, 151 ewangelików i 173 katolików, język — Odczyt ze skanu · XII 2026
+
+44. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) · DE  
+   Nr 144 (n65–n66): 17 domów, 272 osoby, język i wyznanie — Odczyt ze skanu · XII 2026
+
+45. [Der Gesellige, 23 XI 1892, nr 275](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_275_246034/page/n2/mode/1up) · DE  
+   Śmierć oborowego Marquardta po jarmarku; rybak Raddatz utonął na jeziorze — Odczyt ze skanu · XII 2026
+
+46. [Statystyka szkół ludowych, stan z 1 V 1927, rejencja Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) · DE  
+   Nr 469: Ziethen, szkoła ewangelicka, 1 klasa, 1 nauczyciel, 49 dzieci (30 chłopców, 19 dziewcząt) — Odczyt ze skanu · XII 2026
+
+47. [Heimat- und Kreiskalender für den Kreis Schlochau, 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) · DE  
+   Obraz 140, nr 55: obszar dworski Ziethen, 300 osób, naczelnik George, własny okręg szkolny; obraz 157 (OCR): posterunek Prechlau I, „Ziethen m. Waldkater” — Odczyt ze skanu · XII 2026
+
+48. [Meßtischblatt 1:25 000, ark. 2269 (880) Förstenau, zdjęcie 1921, wydanie 1926, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
+   Dwory Ziethen i Zawadda, park Schönbruch, wyspa „Schloßwerder” z podpisem „N.D. Burgwall”, wzgórze „Galgen B.” 140,8 m — Odczyt ze skanu · XII 2026
+
+49. [Po ewangelicku, przewodnik: Szczytno, cmentarz](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) · PL  
+   Dzieje wsi i cmentarza ewangelickiego; karta z 1992 r. — Opracowanie wtórne · odczyt XII 2026
+
+50. [Głos Koszaliński, 1 IV 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126) · PL  
+   PGR Szczytno przyjmie 12 pracowników; szkoła i kino na miejscu — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Głos Koszaliński, 14 VI 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859) · PL  
+   Zaginęły trzy dwuletnie jałówki PGR z kolczykami w uszach — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Głos Słupski, 28 VI 1966, nr 153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) · PL  
+   Rezerwat „Osiedle Kormoranów” — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Głos Koszaliński, 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511) · PL  
+   Krab wełnistoręki w jeziorze — Tekst rozpoznany maszynowo · XII 2026
+
+54. [W. Trzcińska, W kasztelańskim grodzie, Głos Koszaliński, 19 IX 1970, nr 261](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599) · PL  
+   Wykopaliska dr. Gerarda Wilkego z Torunia. Gazeta umieściła je na wyspie, a były na półwyspie pod Gwieździnem — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Głos Koszaliński, 29 VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
+   Dwór, zaniedbany park, grobowiec i murowana baszta — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Głos Słupski, 17 XI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71401) · PL  
+   PGR zatrudni dwie rodziny do obory i jedną do pola — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Głos Słupski, 4 IX 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) · PL  
+   Dwór, park z basztą, trzy stare lipy nad rzeką i kajakarze — Tekst rozpoznany maszynowo · XII 2026
+
+58. [Dziennik Człuchowski, 20 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) · PL  
+   Viktoria Szczytno wygrywa turniej wójta — Tekst rozpoznany maszynowo · XII 2026
+
+59. [Dziennik Człuchowski, 17 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605) · PL  
+   Bobry i bieliki nad Brdą koło Szczytna — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Dziennik Człuchowski, 12 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
+   Budynek po zlikwidowanej szkole — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Wikipedia: Szczytno (województwo pomorskie)](https://pl.wikipedia.org/wiki/Szczytno_(wojew%C3%B3dztwo_pomorskie)) · PL  
+   Ludność w 2021 r. (384), sołectwo, położenie — Opracowanie wtórne · odczyt XII 2026
+
+62. [Atlas grodzisk wczesnośredniowiecznych z obszaru Polski: Gwieździn](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=892) · PL  
+   Gród na półwyspie, wykopaliska z lat 1969–1971. Opis za katalogiem Gerarda Wilkego z 1978 roku. — Sprawdzono ze źródłem · XII 2026
+
+63. [Szczeciński Dziennik Wojewódzki nr 13 z 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   S. 183: „Rudniki – wieś – Eisenhammer”, „Jeziorna – majątek – Seehof”. — Odczyt ze skanu · XII 2026
+
+64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1918–1965 wiemy bardzo mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
