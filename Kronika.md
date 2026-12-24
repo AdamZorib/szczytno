@@ -418,7 +418,7 @@ Tu Brda wpływa do jeziora. W pobliżu był rezerwat kormoranów. [48](http://m
 
 Kościński nazywał tę wieś Zielonym Mostem. Wyborcy mieli stąd do Szczytna siedem kilometrów. Potem, jak pisali w skardze, czekali godzinę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970) [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
-**Kroniki okolicy** [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer między wodami
 
