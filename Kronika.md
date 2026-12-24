@@ -200,7 +200,7 @@ W czerwcu 1968 roku dyrekcja ogłosiła w gazecie, że zginęły jej trzy dwu
 
 ### Kormorany i krab
 
-W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już tylko na Mazurach i na Pomorzu Zachodnim, między innymi nad jeziorem Szczytno. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) Ptaki miały tu swój rezerwat, w starym lesie między Pakotulskiem a Zawadą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Cztery lata później w jeziorze trafił się krab wełnistoręki. To gatunek z wybrzeży Chin, a rozmnaża się tylko w morzu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511)
+W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już tylko na Mazurach i na Pomorzu Zachodnim, między innymi nad jeziorem Szczytno. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) Ptaki miały tu swój rezerwat, w starym lesie między [Pakotulskiem](https://adamzorib.github.io/pakotulsko/) a Zawadą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Cztery lata później w jeziorze trafił się krab wełnistoręki. To gatunek z wybrzeży Chin, a rozmnaża się tylko w morzu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511)
 
 ### Baszta w parku
 
@@ -418,7 +418,7 @@ Tu Brda wpływa do jeziora. W pobliżu był rezerwat kormoranów. [48](http://m
 
 Kościński nazywał tę wieś Zielonym Mostem. Wyborcy mieli stąd do Szczytna siedem kilometrów. Potem, jak pisali w skardze, czekali godzinę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970) [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
-**Kroniki okolicy** [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer między wodami
 
