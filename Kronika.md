@@ -216,7 +216,7 @@ U góry notatka antysemickiej gazety. Niżej odpowiedź związku, który sprawd
 
 ### Pan Haase
 
-Pod koniec dziewiętnastego wieku majątkiem zarządzał C. Haase. Interesował się zdrowiem i starożytnościami. W 1888 roku czasopismo o zdrowiu wydrukowało jego list. Haase był przekonany, że stu lat dożywa się najczęściej na Kaszubach i w polskich powiatach Poznańskiego. Pisał z góry o ludności „najmniej ucywilizowanej”. W Poznańskiem miała żyć samym mlekiem, chlebem i ziemniakami z kapustą, a na Kaszubach mieszkać w jednej izbie ze świniami. Zarazem podziwiał jej świeże powietrze i zdrowe zęby. [33](https://www.digitale-sammlungen.de/de/view/bsb11883808?page=91) Rok później napisał, że próbuje leczyć swoje bydło bez lekarstw i ma „dobre wyniki”. Żadna gazeta rolnicza nie chciała tego wydrukować. [70](https://www.digitale-sammlungen.de/de/view/bsb11883809?page=396) W 1897 roku szukał przez tygodnik wychowawczyni dla dwóch trzynastolatek, za czterysta marek. [37](https://www.digitale-sammlungen.de/de/view/bsb11787641?page=1066) W 1900 roku wysłał do muzeum w Gdańsku części dwóch bogato zdobionych urn z grobu w Szczytnie. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428) Razem z córkami przysłał też skorupy, kawałki żelaza i obrobioną kość z grodziska na wyspie. [71](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47)
+Pod koniec dziewiętnastego wieku majątkiem zarządzał C. Haase. Interesował się zdrowiem i starożytnościami. W 1888 roku czasopismo o zdrowiu wydrukowało jego list. Haase był przekonany, że stu lat dożywa się najczęściej na Kaszubach i w polskich powiatach Poznańskiego. Pisał z góry o ludności „najmniej ucywilizowanej”. W Poznańskiem miała żyć samym mlekiem, chlebem i ziemniakami z kapustą, a na Kaszubach mieszkać w jednej izbie ze świniami. Zarazem podziwiał jej świeże powietrze i zdrowe zęby. [33](https://www.digitale-sammlungen.de/de/view/bsb11883808?page=91) Rok później napisał, że próbuje leczyć swoje bydło bez lekarstw i ma „dobre wyniki”. Żadna gazeta rolnicza nie chciała tego wydrukować. [70](https://www.digitale-sammlungen.de/de/view/bsb11883809?page=396) W 1896 roku przez wściekliznę stracił siedem sztuk bydła. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) W 1897 roku szukał przez tygodnik wychowawczyni dla dwóch trzynastolatek, za czterysta marek. [37](https://www.digitale-sammlungen.de/de/view/bsb11787641?page=1066) W 1900 roku wysłał do muzeum w Gdańsku części dwóch bogato zdobionych urn z grobu w Szczytnie. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428) Razem z córkami przysłał też skorupy, kawałki żelaza i obrobioną kość z grodziska na wyspie. [71](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47)
 
 ### Bójka na łopaty
 
@@ -799,6 +799,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    S. XXXI: „Die Dorfschule zu Ziethen”. — Odczyt ze skanu · XII 2026
+
+83. [Der Gesellige (Grudziądz), nr 286, 5 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) · DE  
+   Zebranie rolników z powiatu: straty przez wściekliznę u Haasego ze Szczytna i Wendta z Przechlewa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
