@@ -100,6 +100,12 @@ W 1772 roku okolicę zajęły Prusy. Dwa lata później urzędnicy zapisali, �
 
 Majątek dzierżawił mniej więcej w tym czasie Piotr Nehring. W 1779 roku kupił go na własność. Niedługo potem dobra przeszły w niemieckie ręce. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Ziethen”, czyli szkoła wiejska w Szczytnie. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) To najstarszy ślad szkoły we wsi, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Wielki handel deskami
 
 W sierpniu 1832 roku majątkiem rządziła kobieta. „J. v. Borck, właścicielka Szczytna”, szukała przez gazetę dzierżawcy młyna i tartaku na Brdzie. Zachwalała, że wody nigdy tu nie brakuje. Rzeką można spławiać do Bydgoszczy i prowadzić „wielki handel deskami”. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398) Około 1840 roku młyn rozebrano. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -148,9 +154,21 @@ Wpis numer 232 w wykazie hut szkła: Ottilienhütte, firma Bunrich. [67](https:
 
 Nazwa żyła dłużej niż piec. Jeszcze w 1883 roku słownik geograficzny pisał, że do Szczytna należy fabryka szkła Ottilienhütte. [69](https://www.digitale-sammlungen.de/de/view/bsb11609055?page=821) Kto ją założył, dlaczego się zawaliła i gdzie dokładnie stała, nie wiemy.
 
+### Trzynasty głos
+
+28 października 1873 roku w okręgu Szczytno wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów do pruskiego sejmu. W drugiej klasie podatników oddano 25 głosów. Właściciele majątków Reichenau i Pyritz dostali po trzynaście, gospodarze Ziegenhagen i Komischke po dwanaście. Wygrali więc jednym głosem. [80](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+
+Potem sprawdzono papiery. Ten jeden głos należał do gospodyni Antonie Daemicke. Kobiety nie miały wtedy prawa głosu, ale ktoś wpisał ją na listę wyborców. W Lisewie poświadczono jej pełnomocnictwo i zagłosował za nią brat, Gustav Butzke. [80](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+
+![Głos, który przeważył](assets/glos-gospodyni-1874.webp)
+
+Druk pruskiego sejmu. Rozstrzelonym drukiem nazwiska, między nimi Antonie Daemicke i jej brat Gustav Butzke. [80](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
+
+Zebranie elektorów wybór unieważniło. W lutym 1874 roku mówiono o tym w sejmie w Berlinie. Poseł von der Goltz mówił wtedy, że cała lista była źle ułożona. Według niego do drugiej klasy wpisano o dwadzieścia jeden osób za dużo. [81](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286) Co powiedziała na to sama Antonie Daemicke, nie wiemy.
+
 ### Godzina czekania
 
-W październiku 1876 roku w Szczytnie wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów do pruskiego sejmu. Wyborcy z Eisenhammer, dzisiejszych [Rudnik](https://adamzorib.github.io/rudniki/), [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) mieli siedem kilometrów drogi. Przyszli licznie i na czas. Komisja przesunęła jednak początek o godzinę, żeby skrzyknąć ludzi z dworu, którzy głosowali inaczej. Tak twierdziła skarga. W marcu 1878 roku komisja sejmowa w Berlinie jej nie uznała. Napisała, że godzina opóźnienia nie unieważnia głosowania. Wszystkich pięciu elektorów stąd głosowało potem na kandydatów drugiej strony. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
+W październiku 1876 roku wybierano w Szczytnie nowych elektorów. Wyborcy z Eisenhammer, dzisiejszych [Rudnik](https://adamzorib.github.io/rudniki/), [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) mieli siedem kilometrów drogi. Przyszli licznie i na czas. Komisja przesunęła jednak początek o godzinę, żeby skrzyknąć ludzi z dworu, którzy głosowali inaczej. Tak twierdziła skarga. W marcu 1878 roku komisja sejmowa w Berlinie jej nie uznała. Napisała, że godzina opóźnienia nie unieważnia głosowania. Wszystkich pięciu elektorów stąd głosowało potem na kandydatów drugiej strony. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
 W 1893 roku przyszła następna skarga. Okręg Szczytno miał być wytyczony ze szkodą dla polskich katolików. Komisja odpowiedziała, że interes „tej czy innej partii” nie ma znaczenia. [73](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=774)
 
@@ -298,6 +316,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1779** — Dzierżawca Piotr Nehring kupuje majątek. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+**1823** — Szkoła w Szczytnie zamawia kronikę wydaną w Królewcu. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
+
 **13 VIII 1832** — Właścicielka szuka dzierżawcy młyna i tartaku. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398)
 
 **1840** — Mniej więcej w tym czasie rozebrano młyn. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -313,6 +333,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1869** — Najpewniej wtedy zawalają się obie huty szkła. [67](https://www.digitale-sammlungen.de/de/view/bsb11774365?page=277)
 
 **1 XII 1871** — Fabryka szkła Ottilienhütte: trzy domy, 38 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
+
+**28 X 1873** — Głos Antonie Daemicke rozstrzyga wybory. [80](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424)
 
 **X 1876** — Godzina czekania na głosowanie. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
@@ -405,6 +427,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Ignatz i Kleophas v. Kwiatkowscy** — bracia, którzy stracili ze sobą kontakt
 
 **Hermann von Estorff** — baron i poseł, szukany przez sądy
+
+**Antonie Daemicke i Gustav Butzke** — gospodyni i jej brat, wybory w 1873 roku
+
+**Reichenau, Pyritz, Ziegenhagen i Komischke** — kandydaci w wyborach w 1873 roku
 
 **Otto Neils** — nauczyciel, 1887 rok
 
@@ -764,6 +790,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [F. Römer, Bericht über floristische Untersuchungen im Kreise Schlochau im Juli 1907, w: Jahres-Bericht des Preußischen Botanischen Vereins](https://archive.org/details/jahresbericht00veregoog/page/n140) · DE  
    S. 57–58: 20 lipca 1907 roku, brzegi Brdy na północ od Groß-Ziethener-See. — Odczyt ze skanu · XII 2026
+
+80. [Verhandlungen des Hauses der Abgeordneten, sesja 1873–1874, druk nr 220 (23 I 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424) · DE  
+   S. 2–3: wybory w okręgu Ziethen. Druk przypisał go przez pomyłkę do powiatu chojnickiego. — Odczyt ze skanu · XII 2026
+
+81. [Stenographische Berichte des Hauses der Abgeordneten, posiedzenie z 11 II 1874](https://www.digitale-sammlungen.de/de/view/bsb11177517?page=286) · DE  
+   S. 1231–1232: poseł von der Goltz poprawia powiat i wylicza błędy w liście wyborców okręgu Ziethen. — Tekst rozpoznany maszynowo · XII 2026
+
+82. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+   S. XXXI: „Die Dorfschule zu Ziethen”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
