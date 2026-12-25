@@ -64,13 +64,23 @@ Dokument wielkiego mistrza Pawła von Rusdorfa. W środku mowa o kobiecie, do 
 
 ## 1454–1772 · Trzy części i jeden kościół
 
+### Dla biednych jak dla bogatych
+
+W Szczytnie był dzwon z 1545 roku. Miał napis po dolnoniemiecku: „gades frede si mit iv alle, gades Wort blift evich, den armen als den riken”. [66](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Po polsku brzmi to mniej więcej tak: „Pokój Boży niech będzie z wami wszystkimi. Słowo Boże trwa wiecznie, dla biednych tak samo jak dla bogatych”.
+
+![Napis z dzwonu](assets/dzwon1545.webp)
+
+Napis z dzwonu ze Szczytna, przepisany w książce z 1938 roku. Obok dzwony z Dębnicy i Uniechowa. [66](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030)
+
+Czy to jeden z trzech starych dzwonów, których wieś nie oddała potem Przechlewu, nie wiemy.
+
 ### Pani Barbara
 
 W 1570 roku Szczytno było wsią z kościołem i miało trzech właścicieli. Największą część, dziesięć [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), trzymała „szlachetna i zacna” pani Barbara Wierszbandtsche. We wsi były dwie karczmy. [13](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf) Nazwisko Barbary brzmi podobnie jak imię Wirsebanda z 1434 roku. Może to ta sama rodzina, ale pewności nie mamy.
 
 ### Nie odprawiać, gdy pada
 
-Kościół świętego Jakuba stał na pagórku nad rzeką. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) W szesnastym wieku należał do ewangelików. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Potem wrócili katolicy. Od 1617 roku proboszcz przyjeżdżał z Przechlewa, co trzecią albo czwartą niedzielę. W 1653 roku kościołem opiekowali się Bartłomiej Kawka i Urban Pich. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Kościół świętego Jakuba stał na pagórku nad rzeką. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) W szesnastym wieku należał do ewangelików. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Potem wrócili katolicy. Od 1617 roku proboszcz przyjeżdżał z Przechlewa, co trzecią albo czwartą niedzielę. W 1653 roku kościołem opiekowali się Bartłomiej Kawka i Urban Pich. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno należało wtedy do Michała Borny i Elżbiety Jeżewskiej, wdowy po Wojciechu Stolińskim. Borna był winien kościołowi sześć złotych. Władysław Wąglikowski był winien dużo więcej, trzysta. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 W 1695 roku budynek był w tak złym stanie, że wysłannik biskupa „zakazał odprawiać nabożeństwa podczas deszczu i wichru”. Proboszcz miał się postarać o naprawę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Ubywało też gospodarzy. W Szczytnie, Lisewie i Płaszczycy było ich razem ośmiu, a dawniej czternastu. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
 
@@ -78,11 +88,15 @@ W 1695 roku budynek był w tak złym stanie, że wysłannik biskupa „zakaza
 
 W 1749 roku dziedzic Dorpowski miał już dosyć kłótni o granice Płaszczycy. W lipcu sprzedał ją Piotrowi Tuchołce za siedem tysięcy złotych. Objechano granice razem z przyjaciółmi, a sąd kazał usypać na nich kopce. [2](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
+Dziesięć lat później bracia Dorpowscy sprzedali też Szczytno, Lisewo i część Zawady. W 1759 roku kupił to wszystko Łukasz Golański za 20 500 złotych. Chciał też mieć patronat nad kościołem, czyli wpływ na wybór księdza. Starał się o to w 1760 roku, ale bez skutku. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
 ## 1772–1871 · Dziedzic, deski i baron
 
 ### Dziedzic ma trzynaście lat
 
 W 1772 roku okolicę zajęły Prusy. Dwa lata później urzędnicy zapisali, że dziedzicem Szczytna, Lisewa i Zawady jest trzynastoletni Feliks Ludwik Golański. Majątkiem zajmował się jego ojczym, czterdziestoczteroletni Jakub Lipiński. Mieszkali razem w Kamnitz, w sąsiednim powiecie. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+
+Majątek dzierżawił mniej więcej w tym czasie Piotr Nehring. W 1779 roku kupił go na własność. Niedługo potem dobra przeszły w niemieckie ręce. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ### Wielki handel deskami
 
@@ -120,15 +134,35 @@ Folwark nad jeziorem sąd wystawił na licytację osobno. Już w 1863 roku naz
 
 ### Fabryka szkła
 
-Spis z 1871 roku wymienia przy Szczytnie osadę Ottilienhütte. W nawiasie stoi jedno słowo: „Glasfabrik”, fabryka szkła. Były tam trzy domy i 38 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) Kto ją założył, gdzie dokładnie stała i kiedy zgasł piec, nie wiemy.
+Spis z 1871 roku wymienia przy Szczytnie osadę Ottilienhütte. W nawiasie stoi jedno słowo: „Glasfabrik”, fabryka szkła. Były tam trzy domy i 38 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
+
+Piec najpewniej już wtedy nie działał. Wykaz hut szkła z 1874 roku podaje przy Ottilienhütte firmę Bunrich i jedno zdanie: „Wskutek zawalenia się obu hut od 1869 roku nieczynna”. [67](https://www.digitale-sammlungen.de/de/view/bsb11774365?page=277) W którym powiecie leżała, wykaz nie mówi. Urzędowy spis z 1885 roku zna jednak tylko jedną hutę szkła o tej nazwie, tę przy Szczytnie. [68](https://www.digitale-sammlungen.de/de/view/bsb11485930?page=804)
+
+![Obie huty zawalone](assets/huta1869.webp)
+
+Wpis numer 232 w wykazie hut szkła: Ottilienhütte, firma Bunrich. [67](https://www.digitale-sammlungen.de/de/view/bsb11774365?page=277)
+
+Nazwa żyła dłużej niż piec. Jeszcze w 1883 roku słownik geograficzny pisał, że do Szczytna należy fabryka szkła Ottilienhütte. [69](https://www.digitale-sammlungen.de/de/view/bsb11609055?page=821) Kto ją założył, dlaczego się zawaliła i gdzie dokładnie stała, nie wiemy.
 
 ### Godzina czekania
 
 W październiku 1876 roku w Szczytnie wybierano elektorów, czyli ludzi, którzy mieli potem wybrać posłów do pruskiego sejmu. Wyborcy z Eisenhammer, dzisiejszych [Rudnik](https://adamzorib.github.io/rudniki/), [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) mieli siedem kilometrów drogi. Przyszli licznie i na czas. Komisja przesunęła jednak początek o godzinę, żeby skrzyknąć ludzi z dworu, którzy głosowali inaczej. Tak twierdziła skarga. W marcu 1878 roku komisja sejmowa w Berlinie jej nie uznała. Napisała, że godzina opóźnienia nie unieważnia głosowania. Wszystkich pięciu elektorów stąd głosowało potem na kandydatów drugiej strony. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
+W 1893 roku przyszła następna skarga. Okręg Szczytno miał być wytyczony ze szkodą dla polskich katolików. Komisja odpowiedziała, że interes „tej czy innej partii” nie ma znaczenia. [73](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=774)
+
 ### Trzysta osób na majątku
 
 W 1878 roku dobra znów poszły na licytację. Kupiła je firma z Bydgoszczy i zaraz odsprzedała panu Leonhardtowi. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) W 1885 roku żyło tu trzysta osób: 136 w Starym Szczytnie, 86 w Nowym, a reszta na dwóch folwarkach. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) W 1887 roku do szkoły chodziło 116 uczniów, najpewniej także z sąsiednich majątków. Uczył ich jeden człowiek, Otto Neils. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+### Kamień
+
+W maju 1891 roku gazeta z Elbląga napisała o uczniu ze Szczytna. Podała tylko pierwszą literę nazwiska, B. Nauczyciel bił go już za różne wybryki. „Niewiele go to poprawiło”, dodała gazeta. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.112.11159949/page/n1)
+
+Chłopiec pokłócił się z innym uczniem. W złości trafił go w skroń ostrym kamieniem. Po kilku godzinach tamten umarł. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.112.11159949/page/n1) Jak się nazywał i co było potem z B., nie wiemy.
+
+![Uczeń B. ze Szczytna](assets/kamien1891.webp)
+
+Wiadomość w gazecie z Elbląga, maj 1891. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.112.11159949/page/n1)
 
 ### Święto po marszu
 
@@ -156,7 +190,7 @@ U góry notatka antysemickiej gazety. Niżej odpowiedź związku, który sprawd
 
 ### Pan Haase
 
-Pod koniec dziewiętnastego wieku majątkiem zarządzał C. Haase. Interesował się zdrowiem i starożytnościami. W 1888 roku czasopismo o zdrowiu wydrukowało jego list. Haase był przekonany, że stu lat dożywa się najczęściej na Kaszubach i w polskich powiatach Poznańskiego. Pisał z góry o ludności „najmniej ucywilizowanej”. W Poznańskiem miała żyć samym mlekiem, chlebem i ziemniakami z kapustą, a na Kaszubach mieszkać w jednej izbie ze świniami. Zarazem podziwiał jej świeże powietrze i zdrowe zęby. [33](https://www.digitale-sammlungen.de/de/view/bsb11883808?page=91) W 1897 roku szukał przez tygodnik wychowawczyni dla dwóch trzynastolatek, za czterysta marek. [37](https://www.digitale-sammlungen.de/de/view/bsb11787641?page=1066) W 1900 roku wysłał do muzeum w Gdańsku części dwóch bogato zdobionych urn z grobu w Szczytnie. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428)
+Pod koniec dziewiętnastego wieku majątkiem zarządzał C. Haase. Interesował się zdrowiem i starożytnościami. W 1888 roku czasopismo o zdrowiu wydrukowało jego list. Haase był przekonany, że stu lat dożywa się najczęściej na Kaszubach i w polskich powiatach Poznańskiego. Pisał z góry o ludności „najmniej ucywilizowanej”. W Poznańskiem miała żyć samym mlekiem, chlebem i ziemniakami z kapustą, a na Kaszubach mieszkać w jednej izbie ze świniami. Zarazem podziwiał jej świeże powietrze i zdrowe zęby. [33](https://www.digitale-sammlungen.de/de/view/bsb11883808?page=91) Rok później napisał, że próbuje leczyć swoje bydło bez lekarstw i ma „dobre wyniki”. Żadna gazeta rolnicza nie chciała tego wydrukować. [70](https://www.digitale-sammlungen.de/de/view/bsb11883809?page=396) W 1897 roku szukał przez tygodnik wychowawczyni dla dwóch trzynastolatek, za czterysta marek. [37](https://www.digitale-sammlungen.de/de/view/bsb11787641?page=1066) W 1900 roku wysłał do muzeum w Gdańsku części dwóch bogato zdobionych urn z grobu w Szczytnie. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428) Razem z córkami przysłał też skorupy, kawałki żelaza i obrobioną kość z grodziska na wyspie. [71](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47)
 
 ### Bójka na łopaty
 
@@ -170,6 +204,8 @@ Toruńska gazeta z 5 listopada 1901 roku. [40](https://archive.org/details/jbc
 
 W 1903 roku dobra miały 1239 hektarów. Piątą część zajmowała woda. Dwór miał gorzelnię parową i telefon: „Prechlau No. 1”, czyli pierwszy numer w Przechlewie. Właściciel, August Leonhardt, mieszkał daleko, w Poznańskiem. Na miejscu gospodarzył dzierżawca Wilhelm Prass. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
 
+Z pierwszej wojny światowej znamy jedno nazwisko. Pod koniec 1915 roku podoficer Arndt ze Szczytna dostał Żelazny Krzyż drugiej klasy. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.303.20664961/page/n2)
+
 ### Dzwony zostają
 
 Po kościele zostały ślady fundamentów na cmentarzu. Zachowała się dzwonnica, a w niej trzy stare dzwony. Pewnego razu z Przechlewa przyszła po nie procesja. „Ludność szczycieńska nie dopuściła do ich zabrania”, zapisał Kościński. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -182,7 +218,7 @@ W Przechlewie jest jednak dzwon ze Szczytna, odlany w 1500 roku. Tak pisała 
 
 ### Dwór George’a
 
-W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) O wojnie i o wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
+W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy następnej wojny też znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
 
 ![Dwór między wodami](assets/wies1935.webp)
 
@@ -234,6 +270,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 IV 1434** — Młyn dla Wirsebanda, 51 grzywien dla kobiety. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**1545** — Dzwon z dolnoniemieckim napisem. [66](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030)
+
 **1570** — Trzy części wsi, największa pani Barbary. [13](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
 
 **1617** — Proboszcz zaczyna dojeżdżać z Przechlewa. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -242,7 +280,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1749** — Dorpowski sprzedaje Płaszczycę, sąd każe sypać kopce. [2](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
+**1759** — Szczytno kupuje Łukasz Golański. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
 **1774** — Dziedzicem jest trzynastoletni Golański. [15](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27)
+
+**1779** — Dzierżawca Piotr Nehring kupuje majątek. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **13 VIII 1832** — Właścicielka szuka dzierżawcy młyna i tartaku. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398)
 
@@ -256,6 +298,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VIII 1863** — Majątek trafia na licytację. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
 
+**1869** — Najpewniej wtedy zawalają się obie huty szkła. [67](https://www.digitale-sammlungen.de/de/view/bsb11774365?page=277)
+
 **1 XII 1871** — Fabryka szkła Ottilienhütte: trzy domy, 38 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
 
 **X 1876** — Godzina czekania na głosowanie. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
@@ -267,6 +311,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1885** — Trzysta osób na majątku. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
 
 **1887** — Jeden nauczyciel i 116 uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+**V 1891** — Uczeń umiera po uderzeniu kamieniem. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.112.11159949/page/n1)
 
 **2 IX 1892** — Szkolne święto po długim marszu. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_208_245963)
 
@@ -660,6 +706,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 65. [M. Perlbach, Pommerellisches Urkundenbuch, 1882, nr 505](https://archive.org/details/pommerellisches00gescgoog/page/n487/mode/1up) · ŁAC  
    S. 453: Słupsk, 18 stycznia 1294, świadek „Nicolaus castellanus in Stitna”. Przypis wydawcy: Mikołaj był kasztelanem od 1284 do kwietnia 1287 roku, w 1294 roku już wojewodą w Tczewie. — Sprawdzono na skanie · XII 2026
+
+66. [Das Bauernhaus der nördlichen Grenzmark, 1938](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) · DE  
+   S. 5: napisy na dzwonach w powiecie człuchowskim, między innymi „in Ziethen 1545”. — Odczyt ze skanu · XII 2026
+
+67. [Die Glasindustrie, ihre Geschichte, gegenwärtige Entwicklung und Statistik, 1874](https://www.digitale-sammlungen.de/de/view/bsb11774365?page=277) · DE  
+   S. 263, nr 232: Ottilienhütte, firma Bunrich, od 1869 roku nieczynna, bo zawaliły się obie huty. Powiatu nie podano. — Odczyt ze skanu · XII 2026
+
+68. [Spis miejscowości pruskich według spisu ludności z 1885 roku](https://www.digitale-sammlungen.de/de/view/bsb11485930?page=804) · DE  
+   Dwie osady Ottilienhütte: śląska przy Kittlitztreben i huta szkła przy Ziethen. — Sprawdzono ze źródłem · XII 2026
+
+69. [Neumann, Geographisches Lexikon des Deutschen Reichs, 1883](https://www.digitale-sammlungen.de/de/view/bsb11609055?page=821) · DE  
+   S. 1403, hasło Ziethen: „dazu Glasfabr. Ottilienhütte”. — Sprawdzono ze źródłem · XII 2026
+
+70. [Hygieia, 1889](https://www.digitale-sammlungen.de/de/view/bsb11883809?page=396) · DE  
+   S. 340–341: K. Haasse z Ziethen o leczeniu koni i bydła bez lekarstw. — Sprawdzono ze źródłem · XII 2026
+
+71. [XXI. sprawozdanie Zachodniopruskiego Muzeum Prowincjonalnego w Gdańsku za 1900 rok](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47) · DE  
+   Obraz 50: Haase z córkami przysyła znaleziska z grodziska na wyspie Schlosswerder. — Odczyt ze skanu · XII 2026
+
+72. [Altpreußische Zeitung nr 112, 16 V 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.112.11159949/page/n1) · DE  
+   Wiadomość z 12 V: uczeń B. z Ziethen trafił kolegę kamieniem w skroń, chłopiec zmarł. — Odczyt ze skanu · XII 2026
+
+73. [Druki pruskiej Izby Posłów, 1893/94](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=774) · DE  
+   Skarga 9: okręg prawyborczy Ziethen (Schlochau nr 27) i odpowiedź komisji. — Sprawdzono ze źródłem · XII 2026
+
+74. [Der Gesellige nr 303, 28 XII 1915](https://archive.org/details/dlibra.bibliotekaelblaska.pl.303.20664961/page/n2) · DE  
+   Odznaczeni Żelaznym Krzyżem drugiej klasy: Arndt z Ziethen, Fahr z Seehof koło Prechlau. — Odczyt ze skanu · XII 2026
+
+75. [Lista zaginionych z Volkssturmu (tom VC), spis nazwisk](https://archive.org/details/vc-vermiss/page/n3) · DE  
+   VC 19, Volkssturm powiatu Schlochau: owczarz Richard Batzer z Ziethen, luty 1945, Lauenburg. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
