@@ -32,7 +32,7 @@ O Racławie wiemy najwięcej. Książę Mściwoj darował ziemię zakonnikom ze
 
 ### Dar Łokietka
 
-24 czerwca 1299 roku Władysław Łokietek, późniejszy król Polski, oddał kasztelanię „in Scicen” Mikołajowi, wojewodzie kaliskiemu. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up) Około dziesięciu lat później Pomorze zajęli Krzyżacy. W 1312 roku kupili od rodu wojewody Człuchów i inne dobra. Przejęli też jego prawa do kasztelanii. Swojego komtura, czyli zarządcę okręgu, posadzili nie tu, lecz w Człuchowie. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno przestało rządzić.
+24 czerwca 1299 roku Władysław Łokietek, późniejszy król Polski, oddał kasztelanię „in Scicen” Mikołajowi, wojewodzie kaliskiemu. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up) Około dziesięciu lat później Pomorze zajęli Krzyżacy. W 1312 roku kupili od rodu wojewody [Człuchów](https://adamzorib.github.io/czluchow/) i inne dobra. Przejęli też jego prawa do kasztelanii. Swojego komtura, czyli zarządcę okręgu, posadzili nie tu, lecz w Człuchowie. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno przestało rządzić.
 
 ## 1312–1454 · Czasy zakonu krzyżackiego
 
