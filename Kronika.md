@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1312 · Gród na wyspie
 
-Szczytno leży nad Brdą, między jeziorami, około czterech kilometrów od [Przechlewa](https://adamzorib.github.io/przechlewo/). Do 1945 roku nazywało się Ziethen. W trzynastym wieku był tu gród, z którego rządzono całą okolicą. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+Szczytno leży nad Brdą, między jeziorami, około czterech kilometrów od Przechlewa. Do 1945 roku nazywało się Ziethen. W trzynastym wieku był tu gród, z którego rządzono całą okolicą. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
 ### Wyspa
 
@@ -29,6 +29,8 @@ Jezioro, wyspa, Stare i Nowe Szczytno, park, głębokie doły i miejsce młyna
 Kasztelan rządził grodem i okolicą w imieniu księcia. Z dokumentów znamy trzech kasztelanów Szczytna: Racława z 1275 roku, Mikołaja z 1284 i Myślibora z 1291. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up) [5](https://archive.org/details/pommerellisches00gescgoog/page/n375/mode/1up) [6](https://archive.org/details/pommerellisches00gescgoog/page/n467/mode/1up) Dokument z 1294 roku też nazywa Mikołaja kasztelanem. Wydawca uważa, że wpisano mu dawny urząd, bo był już wtedy wojewodą w Tczewie. [65](https://archive.org/details/pommerellisches00gescgoog/page/n487/mode/1up)
 
 O Racławie wiemy najwięcej. Książę Mściwoj darował ziemię zakonnikom ze Swornegaci. Racław wytyczył jej granicę, od mostu na rzece do jeziora i dalej, do „białej góry”. Pomagali mu dwaj ludzie z okolicy. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up)
+
+Szczytno pomylono kiedyś ze Szczecinkiem. Dawny kronikarz Kantzow znalazł w dokumencie z końca XIII wieku nazwę „Stitna” i dopisał, że to Szczecinek. Potem sam zauważył błąd. [77](https://archive.org/details/kpbc.umk.pl.1690_Neustettin_programm_1906_001_235437/page/n24)
 
 ### Dar Łokietka
 
@@ -128,6 +130,8 @@ Sąd w Berlinie wzywa barona von Estorffa na 2 lutego 1863 roku, na dziesiąt�
 
 Zgłosili się też inni. Rymarz z Berlina chciał 1200 talarów, kupiec z Bydgoszczy tysiąca. [25](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=913) [26](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=1070) W sierpniu 1863 roku sąd w Człuchowie wystawił dobra na licytację. Wyceniono je na 48 311 talarów. Adresu barona nadal nikt nie znał. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
 
+Syn barona zaszedł daleko. Ludolf von Estorff urodził się w Berlinie w 1838 roku, a maturę zdał w Szczecinku. Potem kierował całą rejencją, czyli dużym okręgiem, w Aurich, niedaleko Morza Północnego. [76](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n35)
+
 Folwark nad jeziorem sąd wystawił na licytację osobno. Już w 1863 roku nazywał go Sorge, czyli „troska”. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) W 1864 roku kupił go hrabia von Kleist-Nollendorf. Właściciele zmieniali się tak często, że żartowano, iż nazwa pasuje. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ## 1871–1945 · Żetony, łopaty i dzwony
@@ -153,6 +157,10 @@ W 1893 roku przyszła następna skarga. Okręg Szczytno miał być wytyczony z
 ### Trzysta osób na majątku
 
 W 1878 roku dobra znów poszły na licytację. Kupiła je firma z Bydgoszczy i zaraz odsprzedała panu Leonhardtowi. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) W 1885 roku żyło tu trzysta osób: 136 w Starym Szczytnie, 86 w Nowym, a reszta na dwóch folwarkach. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) W 1887 roku do szkoły chodziło 116 uczniów, najpewniej także z sąsiednich majątków. Uczył ich jeden człowiek, Otto Neils. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+### Trawa, która rośnie w wodzie
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 26 sierpnia był na mniejszym z jezior przy Szczytnie, w towarzystwie aptekarza Boiego z [Przechlewa](https://adamzorib.github.io/przechlewo/#caspary1887). Znalazł rzadką trawę, która rośnie w wodzie, najpierw na głębokości pięciu stóp, a potem w większym jeziorze, przy małej wyspie koło miejsca, gdzie wypływa z niego Brda. Następnego dnia zobaczył ją całymi łanami w samej rzece. Tam i przy wyspie nie kwitła. [78](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
 
 ### Kamień
 
@@ -205,6 +213,10 @@ Toruńska gazeta z 5 listopada 1901 roku. [40](https://archive.org/details/jbc
 W 1903 roku dobra miały 1239 hektarów. Piątą część zajmowała woda. Dwór miał gorzelnię parową i telefon: „Prechlau No. 1”, czyli pierwszy numer w Przechlewie. Właściciel, August Leonhardt, mieszkał daleko, w Poznańskiem. Na miejscu gospodarzył dzierżawca Wilhelm Prass. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
 
 Z pierwszej wojny światowej znamy jedno nazwisko. Pod koniec 1915 roku podoficer Arndt ze Szczytna dostał Żelazny Krzyż drugiej klasy. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.303.20664961/page/n2)
+
+### Strome brzegi
+
+20 lipca 1907 roku brzegi Brdy oglądał Fritz Römer, nauczyciel z Połczyna, który spisywał rośliny powiatu. Były bardzo strome. Porastały je sosny, a między nimi buki, brzozy, dęby, jarzębiny i osiki. Na stromym, sosnowym stoku nad jeziorem Szczytno Wielkie znalazł rozchodnik, którego w tych stronach jeszcze nie widział. Nad Brdą okazał się częsty. [79](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
 ### Dzwony zostają
 
@@ -326,6 +338,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1903** — Gorzelnia i telefon numer jeden. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
 
+**20 VII 1907** — Fritz Römer ogląda brzegi Brdy. [79](https://archive.org/details/jahresbericht00veregoog/page/n140)
+
 **1909** — Kościński opisuje dzwony, których wieś nie oddała. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1912** — Majątek ma Otto George. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
@@ -403,6 +417,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **C. Haase** — zarządca majątku do 1901 roku
 
 **August Leonhardt i Wilhelm Prass** — właściciel i dzierżawca, 1903 rok
+
+**Fritz Römer** — nauczyciel i botanik, 1907 rok
 
 **Konstanty Kościński** — historyk, był tu w 1901 roku
 
@@ -736,6 +752,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 75. [Lista zaginionych z Volkssturmu (tom VC), spis nazwisk](https://archive.org/details/vc-vermiss/page/n3) · DE  
    VC 19, Volkssturm powiatu Schlochau: owczarz Richard Batzer z Ziethen, luty 1945, Lauenburg. — Sprawdzono ze źródłem · XII 2026
+
+76. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n35) · DE  
+   S. 34: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+77. [Program gimnazjum w Szczecinku (Neustettin), 1906](https://archive.org/details/kpbc.umk.pl.1690_Neustettin_programm_1906_001_235437/page/n24) · DE  
+   S. 21 i 22: rozprawa o początkach Szczecinka: „Stitna” to Ziethen, Kantzow sam poprawił swój błąd. — Odczyt ze skanu · XII 2026
+
+78. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
+   S. 90: 26 i 27 VIII 1887: Kl. Ziethener See, mała wyspa przy wypływie Brdy z Gr. Ziethener See, Konzugsee, Brda. — Odczyt ze skanu · XII 2026
+
+79. [F. Römer, Bericht über floristische Untersuchungen im Kreise Schlochau im Juli 1907, w: Jahres-Bericht des Preußischen Botanischen Vereins](https://archive.org/details/jahresbericht00veregoog/page/n140) · DE  
+   S. 57–58: 20 lipca 1907 roku, brzegi Brdy na północ od Groß-Ziethener-See. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
