@@ -206,7 +206,7 @@ W 1893 roku przyszła następna skarga. Okręg Szczytno miał być wytyczony z
 
 ### Trzysta osób na majątku
 
-W 1878 roku dobra znów poszły na licytację. Kupiła je firma z Bydgoszczy i zaraz odsprzedała panu Leonhardtowi. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) W 1885 roku żyło tu trzysta osób: 136 w Starym Szczytnie, 86 w Nowym, a reszta na dwóch folwarkach. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) W 1887 roku do szkoły chodziło 116 uczniów, najpewniej także z sąsiednich majątków. Uczył ich jeden człowiek, Otto Neils. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+W 1878 roku dobra znów poszły na licytację. Kupiła je firma z Bydgoszczy i zaraz odsprzedała panu Leonhardtowi. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) W 1885 roku żyło tu trzysta osób: 136 w Starym Szczytnie, 86 w Nowym, a reszta na dwóch folwarkach. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) W grudniu tego roku dwór szukał ogrodnika przez gazetę ogrodniczą z Berlina. Miał być nieżonaty, sam pracować w ogrodzie i zacząć 1 stycznia. [132](https://www.digitale-sammlungen.de/de/view/bsb11660831?page=817) W 1887 roku do szkoły chodziło 116 uczniów, najpewniej także z sąsiednich majątków. Uczył ich jeden człowiek, Otto Neils. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
 ### Po tańcach
 
@@ -537,6 +537,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1881** — Napad po tańcach, dwóch zabitych. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PYGJ6C2ZLXTA6J7BCMJOJLPXS77DABMY?issuepage=5)
 
 **1885** — Trzysta osób na majątku. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
+
+**XII 1885** — Dwór szuka ogrodnika przez berlińską gazetę. [132](https://www.digitale-sammlungen.de/de/view/bsb11660831?page=817)
 
 **1887** — Jeden nauczyciel i 116 uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
@@ -1169,6 +1171,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VIII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) · PL  
    S. 2: „Drewno co ma duszę”, rozmowa z rzeźbiarzem z Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [„Garten-Zeitung”, Berlin, nr 48, 3 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11660831?page=817) · DE  
+   Ogłoszenie: „Dominium Ziethen bei Schlochau” szuka ogrodnika. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
