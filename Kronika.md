@@ -152,7 +152,7 @@ Sąd w Berlinie wzywa barona von Estorffa na 2 lutego 1863 roku, na dziesiąt�
 
 Zgłosili się też inni. Rymarz z Berlina chciał 1200 talarów, kupiec z Bydgoszczy tysiąca. [25](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=913) [26](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=1070) W sierpniu 1863 roku sąd w Człuchowie wystawił dobra na licytację. Wyceniono je na 48 311 talarów. Adresu barona nadal nikt nie znał. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
 
-Chodziło nie tylko o długi. Już 4 sierpnia 1862 roku sąd w Berlinie wydał za baronem list gończy. Podejrzewał go o fałszowanie weksli. Policja miała go aresztować w mieszkaniu przy Linksstraße 41, ale już go tam nie było. W opisie stało: 55 lat, wysoki i szczupły, z jasnym wąsem. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JJICM6JECOKYLCIURRTSN3M5HZFF3BAE?issuepage=5)
+Chodziło nie tylko o długi. Już 4 sierpnia 1862 roku sąd w Berlinie wydał za baronem list gończy. Podejrzewał go o fałszowanie weksli. Policja miała go aresztować w mieszkaniu przy Linksstraße 41, ale już go tam nie było. W opisie stało: 55 lat, wysoki i szczupły, z jasnym wąsem. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JJICM6JECOKYLCIURRTSN3M5HZFF3BAE?issuepage=5) Gazeta z Düsseldorfu dodała, że ten sam baron gorliwie starał się wcześniej o stanowisko szefa policji w Berlinie. Zastrzegła jednak: „o ile nam wiadomo”. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I7A5DEDNN5CX645YVXK4Y44YNX7FAUYZ?issuepage=2)
 
 Gazeta z Królewca pisała, że okoliczna szlachta jest wstrząśnięta. W samych tych stronach baron miał zaciągnąć długi na sześćdziesiąt tysięcy talarów. Jego weksle mieli kupcy i drobni rzemieślnicy z Chojnic, Człuchowa, [Białego Boru](https://adamzorib.github.io/bialy-bor/) i Czerska. „Niejeden ciężko zaoszczędzony talar” był pewnie stracony. Mówiono, że baron uciekł do Ameryki. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/42FQBTXW5A5UVI7MGYYVGK4MGPV3S3B6?issuepage=5) Czy stanął przed sądem, nie wiemy.
 
@@ -1096,6 +1096,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [Königsberger Hartungsche Zeitung, 17 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/42FQBTXW5A5UVI7MGYYVGK4MGPV3S3B6?issuepage=5) · DE  
    S. 5: kto w okolicy stracił pieniądze na wekslach barona. — Odczyt ze skanu · XII 2026
+
+120. [Düsseldorfer Zeitung, 15 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I7A5DEDNN5CX645YVXK4Y44YNX7FAUYZ?issuepage=2) · DE  
+   S. 2: list gończy i wcześniejsze starania barona o urząd w Berlinie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
