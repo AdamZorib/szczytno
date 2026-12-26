@@ -254,6 +254,14 @@ W lipcu 1914 roku robotnik Klodetzki ze Szczytna czerpał wodę z nowej studn
 
 Po polsku: utonął w studni. Gazeta pisze „Ziehten”, chodzi o Ziethen, czyli Szczytno. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 53 wpisy z miejscem Ziethen w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Ziethe. To 40 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 9 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Paul Affeldt. Z 1915 roku: Paul Flatau, Reinhold Voß II. Z 1916 roku: Eduard Voß, Albert Schmadlowski, Karl August Drews, Otto Warnke. Z 1918 roku: Friedrich Jandt, Karl Schulz. [85](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Albert Schmadlowski był na listach trzy razy. W kwietniu i w sierpniu 1915 roku był ranny. W kwietniu 1916 roku podano, że nie żyje. [85](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ### Dwór George’a
 
 W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy drugiej wojny światowej znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
@@ -375,6 +383,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1912** — Majątek ma Otto George. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
 
 **VII 1914** — Robotnik Klodetzki ginie w studni. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5)
+
+**1914–1919** — Listy strat z wojny. Przy 9 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
 **1 V 1927** — W szkole jest 49 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
@@ -815,6 +825,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [„Die Presse”, Toruń, nr 158, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5) · DE  
    Wiadomość z Przechlewa z 6 lipca: wypadek w studni w Szczytnie — Odczyt ze skanu · XII 2026
+
+85. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 53 wpisy z miejscem Ziethen, Kreis Schlochau, 40 różnych nazwisk z imieniem, 9 ze słowem „tot”. Także z przekręconą nazwą, na przykład Ziethe. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
