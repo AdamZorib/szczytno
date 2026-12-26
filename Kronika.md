@@ -82,9 +82,9 @@ W 1570 roku Szczytno było wsią z kościołem i miało trzech właścicieli
 
 ### Nie odprawiać, gdy pada
 
-Kościół świętego Jakuba stał na pagórku nad rzeką. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) W szesnastym wieku należał do ewangelików. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Potem wrócili katolicy. Od 1617 roku proboszcz przyjeżdżał z Przechlewa, co trzecią albo czwartą niedzielę. W 1653 roku kościołem opiekowali się Bartłomiej Kawka i Urban Pich. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno należało wtedy do Michała Borny i Elżbiety Jeżewskiej, wdowy po Wojciechu Stolińskim. Borna był winien kościołowi sześć złotych. Władysław Wąglikowski był winien dużo więcej, trzysta. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Kościół świętego Jakuba stał na pagórku nad rzeką. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) W szesnastym wieku należał do ewangelików. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Historyk Aleksander Klemp podaje, że 8 grudnia 1580 roku wyświęcono w Słupsku na tutejszego pastora Jonasza Wittego. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Potem wrócili katolicy. W 1611 roku do kościoła należały dwie [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka), „kawał pola przy Zdrójkach i ogród ciągnący się od plebanii aż do jeziora”. Późniejsza kontrola kościelna znalazła już tylko jedną włókę. Uznano, że dwie zapisano przez pomyłkę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Od 1617 roku proboszcz przyjeżdżał z Przechlewa, co trzecią albo czwartą niedzielę. W 1653 roku kościołem opiekowali się Bartłomiej Kawka i Urban Pich. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno należało wtedy do Michała Borny i Elżbiety Jeżewskiej, wdowy po Wojciechu Stolińskim. Borna był winien kościołowi sześć złotych. Władysław Wąglikowski był winien dużo więcej, trzysta. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-W 1695 roku budynek był w tak złym stanie, że wysłannik biskupa „zakazał odprawiać nabożeństwa podczas deszczu i wichru”. Proboszcz miał się postarać o naprawę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Ubywało też gospodarzy. W Szczytnie, Lisewie i Płaszczycy było ich razem ośmiu, a dawniej czternastu. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
+W 1695 roku budynek był w tak złym stanie, że wysłannik biskupa „zakazał odprawiać nabożeństwa podczas deszczu i wichru”. Proboszcz miał się postarać o naprawę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Ubywało też gospodarzy. W Szczytnie, Lisewie i Płaszczycy było ich razem ośmiu, a dawniej czternastu. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) Była tu też szkoła parafialna, a nauczyciel miał kawałek roli. Słownik z 1890 roku pisze, że istniała „zdawna”. Od kiedy, nie podaje. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
 
 ### Dość sporów
 
@@ -102,7 +102,7 @@ Majątek dzierżawił mniej więcej w tym czasie Piotr Nehring. W 1779 roku k
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Ziethen”, czyli szkoła wiejska w Szczytnie. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) To najstarszy ślad szkoły we wsi, jaki mamy.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Ziethen”, czyli szkoła wiejska w Szczytnie. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) To najstarszy ślad szkoły z dokładną datą, jaki mamy. O dawniejszej szkole parafialnej wiemy tylko, że istniała „zdawna”. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
@@ -121,6 +121,14 @@ W 1846 roku w dzienniku urzędowym ukazały się trzy wiersze. „Ignatz v. K
 ![Brat szuka brata](assets/brat1846.webp)
 
 Ogłoszenie numer 45 w dzienniku urzędowym z Kwidzyna, wtedy Marienwerder. [18](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=774)
+
+### Jeziora do wynajęcia
+
+W listopadzie 1848 roku właściciele Szczytna szukali kogoś, kto wydzierżawi łowienie ryb w ich jeziorach. Chodziło o najbliższą zimę i o lato 1849 roku. Ogłoszenie dał w ich imieniu sąd w Człuchowie. Chętni mieli przyjść do dworu 18 listopada o jedenastej rano. [86](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=985) Kto wziął jeziora i za ile, nie wiemy.
+
+![„Zur Verpachtung der Winterfischerei”](assets/u_jeziora1848.webp)
+
+Po polsku: do wydzierżawienia zimowe łowienie ryb. Ziethen to dawna nazwa Szczytna. [86](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=985)
 
 ### Trzy jarmarki
 
@@ -204,6 +212,16 @@ Gazeta z Grudziądza o śmierci Marquardta. Na końcu wiadomość o rybaku Ra
 
 W tych samych dniach na środku jeziora utonął rybak Raddatz z Przechlewa. Inni rybacy byli blisko, ale nie zdołali go wyciągnąć. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_275_246034/page/n2/mode/1up)
 
+### Dąb, w którym mieściło się czterech ludzi
+
+W lesie sąsiedniego majątku Zawada stał ogromny dąb. Gazeta z Grudziądza pisała, że ma ponad tysiąc lat. Ile miał naprawdę, nie wiemy. Dawni dziedzice go oszczędzali, a miłośnicy przyrody często go podziwiali. W środku był pusty. Czterech ludzi mogło się tam wygodnie poruszać. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249) W połowie dziewiętnastego wieku Zawada i Szczytno miały jednego właściciela. [22](https://www.digitale-sammlungen.de/de/view/bsb10428748?page=223)
+
+Latem 1893 roku dąb spłonął. Gazeta napisała, że podpaliła go „niegodziwa ręka”. Spróchniałe drewno łatwo się paliło i z olbrzyma został tylko kikut. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249) Kto to zrobił, nie podano. Las leżał przy miejscu, które nazywano „Kattland”. Gdzie to dokładnie było, nie wiemy.
+
+![„Nur noch ein Stumpf”](assets/u_dab1893.webp)
+
+Po polsku: już tylko kikut. Wiadomość o spalonym dębie. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249)
+
 ### Trzy żetony za krowę
 
 Latem 1894 roku robotnik Sänger ze Szczytna sprzedał krowę na targu w Czarnem. Zapłatę dostał w złotych dwudziestomarkówkach. Gdy je przeliczył, zobaczył, że trzy z nich to żetony do gry. W poniedziałek Sänger pojechał na jarmark do [Koczały](https://adamzorib.github.io/koczala/), znalazł handlarza i przyparł go do muru w obecności żandarma. Handlarz powiedział, że to był tylko „żart”, i dał prawdziwe monety. [36](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307)
@@ -213,6 +231,24 @@ Antysemicka gazeta dopisała, że handlarz „jak wszyscy w okolicy” był Ży
 ![Żart, kłamstwo i sprostowanie](assets/saenger1894.webp)
 
 U góry notatka antysemickiej gazety. Niżej odpowiedź związku, który sprawdził, jak było. [36](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307)
+
+### Połamane żyto
+
+W 1894 roku na dwustu [morgach](https://adamzorib.github.io/czarne/slownik.html#morga) żyta w Szczytnie złamała się i uschła mniej więcej co trzecia łodyga. Wiosna była najpierw ciepła i sucha, potem przez miesiąc zimna i bardzo mokra. Sprawozdanie pisze o tym w rozdziale o grzybie, który łamie łodygi żyta. Wiadomość trafiła do Berlina, do uczonych, którzy zbierali wieści o chorobach roślin z całego kraju. [88](https://www.digitale-sammlungen.de/de/view/bsb11517173?page=36)
+
+Dziewięć lat później dwór sam sprzedawał ziarno na siew. W lipcu 1903 roku ogłosił się w gazecie ze Szczecina. Pszenica „Litewka” miała być „całkowicie odporna na zimę”, a żyto petkuskie to „wszędzie zwycięzca w plonach”. Za tonę pszenicy dwór chciał 200 marek, za tonę żyta 150. [90](https://archive.org/details/jbc.bj.uj.edu.pl.0167_NDIGCZAS042923_110128740)
+
+![„Überall Sieger”](assets/u_siew1903.webp)
+
+Po polsku: wszędzie zwycięzca. Ogłoszenie dworu, który sprzedawał ziarno na siew. [90](https://archive.org/details/jbc.bj.uj.edu.pl.0167_NDIGCZAS042923_110128740)
+
+### Orzechy z torfu
+
+Koło Szczytna były torfowe łąki, które nazywano „Kreuzwiesen”, czyli Krzyżowe Łąki. W 1898 roku był tu Hugo Conwentz, dyrektor muzeum w Gdańsku. To on robił wtedy próbne wykopy na wyspie. [3](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=901) W torfie zebrał orzechy laskowe i zabrał je do muzeum. [89](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=305) W torfie rośliny psują się bardzo wolno, więc orzechy mogły leżeć tam od dawna. Jak długo, sprawozdanie nie podaje.
+
+![„Im Torf der Kreuzwiesen bei Ziethen”](assets/u_orzechy1898.webp)
+
+Po polsku: w torfie Krzyżowych Łąk koło Szczytna. Fragment sprawozdania muzeum. [89](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=305)
 
 ### Pan Haase
 
@@ -320,6 +356,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1570** — Trzy części wsi, największa pani Barbary. [13](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
 
+**8 XII 1580** — W Słupsku wyświęcają Jonasza Wittego na pastora dla Szczytna. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+
+**1611** — Kontrola kościelna zapisuje dwie włóki, pole przy Zdrójkach i ogród do jeziora. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
 **1617** — Proboszcz zaczyna dojeżdżać z Przechlewa. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1695** — Zakaz nabożeństw podczas deszczu i wichru. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -339,6 +379,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1840** — Mniej więcej w tym czasie rozebrano młyn. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1846** — Kleophas v. Kwiatkowski szuka brata. [18](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=774)
+
+**18 XI 1848** — We dworze mają wydzierżawić łowienie ryb w jeziorach. [86](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=985)
 
 **1855** — Trzy jarmarki w roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10130248?page=195)
 
@@ -368,13 +410,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1892** — Umiera Marquardt, tonie rybak Raddatz. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_275_246034/page/n2/mode/1up)
 
+**Lato 1893** — Płonie wielki dąb w lesie majątku Zawada. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249)
+
+**1894** — Łamie się żyto na dwustu morgach. [88](https://www.digitale-sammlungen.de/de/view/bsb11517173?page=36)
+
 **VIII 1894** — Robotnik Sänger i trzy żetony. [36](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307)
+
+**1898** — Hugo Conwentz z muzeum w Gdańsku zbiera w torfie stare orzechy. [89](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=305)
 
 **1900** — Muzeum w Gdańsku dostaje urny ze Szczytna. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428)
 
 **XI 1901** — Gazeta pisze o bójce na łopaty. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72341496)
 
 **1903** — Gorzelnia i telefon numer jeden. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
+
+**VII 1903** — Dwór sprzedaje pszenicę i żyto na siew. [90](https://archive.org/details/jbc.bj.uj.edu.pl.0167_NDIGCZAS042923_110128740)
 
 **20 VII 1907** — Fritz Römer ogląda brzegi Brdy. [79](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
@@ -435,6 +485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Wirseband** — dostał młyn w 1434 roku
 
 **Barbara Wierszbandtsche** — właścicielka dziesięciu włók, 1570 rok
+
+**Jonasz Witte** — pastor, wyświęcony w 1580 roku
 
 **Bartłomiej Kawka i Urban Pich** — opiekunowie kościoła, 1653 rok
 
@@ -828,6 +880,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 53 wpisy z miejscem Ziethen, Kreis Schlochau, 40 różnych nazwisk z imieniem, 9 ze słowem „tot”. Także z przekręconą nazwą, na przykład Ziethe. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+86. [Amtsblatt für den Regierungsbezirk Marienwerder, 1848](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=985) · DE  
+   Ogłoszenie sądu w Człuchowie z 9 listopada: dzierżawa rybołówstwa na jeziorach dóbr Szczytna, spotkanie we dworze 18 listopada — Odczyt ze skanu · XII 2026
+
+87. [Der Gesellige (Grudziądz), nr 180, 3 VIII 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249) · DE  
+   Wiadomość z okolic Przechlewa: spalony dąb w lesie majątku Zawada — Odczyt ze skanu · XII 2026
+
+88. [Jahresbericht des Sonderausschusses für Pflanzenschutz 1894, Berlin 1895](https://www.digitale-sammlungen.de/de/view/bsb11517173?page=36) · DE  
+   Sprawozdanie o chorobach roślin: połamane żyto w Szczytnie koło Przechlewa — Odczyt ze skanu · XII 2026
+
+89. [Verhandlungen des 22. Westpreußischen Provinzial-Landtages, 1899: sprawozdanie muzeum w Gdańsku za 1898 rok](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=305) · DE  
+   Orzechy laskowe w torfie na Kreuzwiesen koło Szczytna, powiat Człuchów. Zebrał je autor sprawozdania, dyrektor Conwentz (podpis na obrazie 340) — Odczyt ze skanu · XII 2026
+
+90. [Stettiner Zeitung (Szczecin), 12 VII 1903](https://archive.org/details/jbc.bj.uj.edu.pl.0167_NDIGCZAS042923_110128740) · DE  
+   Ogłoszenie dworu w Szczytnie: pszenica i żyto na siew — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
