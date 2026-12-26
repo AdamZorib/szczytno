@@ -246,9 +246,13 @@ Strona o kościele i dzwonach z książki Konstantego Kościńskiego. [1](htt
 
 W Przechlewie jest jednak dzwon ze Szczytna, odlany w 1500 roku. Tak pisała gazeta w 1972 roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Kiedy i jak tam trafił, nie wiemy.
 
+### Osiemnaście metrów w dół
+
+W lipcu 1914 roku robotnik Klodetzki ze Szczytna czerpał wodę z nowej studni. Miała osiemnaście metrów głębokości. Wiadro odczepiło się i zostało na dole. Klodetzki od razu spuścił się po nie do środka. Już stamtąd nie wyszedł. Utonął. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5)
+
 ### Dwór George’a
 
-W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy następnej wojny też znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
+W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy drugiej wojny światowej znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
 
 ![Dwór między wodami](assets/wies1935.webp)
 
@@ -365,6 +369,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1909** — Kościński opisuje dzwony, których wieś nie oddała. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1912** — Majątek ma Otto George. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+
+**VII 1914** — Robotnik Klodetzki ginie w studni. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5)
 
 **1 V 1927** — W szkole jest 49 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
@@ -802,6 +808,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Der Gesellige (Grudziądz), nr 286, 5 XII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) · DE  
    Zebranie rolników z powiatu: straty przez wściekliznę u Haasego ze Szczytna i Wendta z Przechlewa. — Odczyt ze skanu · XII 2026
+
+84. [„Die Presse”, Toruń, nr 158, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5) · DE  
+   Wiadomość z Przechlewa z 6 lipca: wypadek w studni w Szczytnie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
