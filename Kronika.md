@@ -34,7 +34,7 @@ Szczytno pomylono kiedyś ze Szczecinkiem. Dawny kronikarz Kantzow znalazł w d
 
 ### Dar Łokietka
 
-24 czerwca 1299 roku Władysław Łokietek, późniejszy król Polski, oddał kasztelanię „in Scicen” Mikołajowi, wojewodzie kaliskiemu. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up) Około dziesięciu lat później Pomorze zajęli Krzyżacy. W 1312 roku kupili od rodu wojewody [Człuchów](https://adamzorib.github.io/czluchow/) i inne dobra. Przejęli też jego prawa do kasztelanii. Swojego komtura, czyli zarządcę okręgu, posadzili nie tu, lecz w Człuchowie. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno przestało rządzić.
+24 czerwca 1299 roku Władysław Łokietek, późniejszy król Polski, oddał kasztelanię „in Scicen” Mikołajowi, wojewodzie kaliskiemu. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up) Około dziesięciu lat później Pomorze zajęli Krzyżacy. W 1312 roku kupili od rodu wojewody Człuchów i inne dobra. Przejęli też jego prawa do kasztelanii. Swojego komtura, czyli zarządcę okręgu, posadzili nie tu, lecz w Człuchowie. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno przestało rządzić.
 
 ## 1312–1454 · Czasy zakonu krzyżackiego
 
@@ -146,11 +146,17 @@ Zgłosili się też inni. Rymarz z Berlina chciał 1200 talarów, kupiec z By
 
 Syn barona zaszedł daleko. Ludolf von Estorff urodził się w Berlinie w 1838 roku, a maturę zdał w Szczecinku. Potem kierował całą rejencją, czyli dużym okręgiem, w Aurich, niedaleko Morza Północnego. [76](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n35)
 
-Folwark nad jeziorem sąd wystawił na licytację osobno. Już w 1863 roku nazywał go Sorge, czyli „troska”. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) W 1864 roku kupił go hrabia von Kleist-Nollendorf. Właściciele zmieniali się tak często, że żartowano, iż nazwa pasuje. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Folwark nad jeziorem sąd wystawił na licytację osobno. Już w 1859 roku nazywał się Sorge, czyli „troska”. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8) [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) W 1864 roku kupił go hrabia von Kleist-Nollendorf. Właściciele zmieniali się tak często, że żartowano, iż nazwa pasuje. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ## 1871–1945 · Żetony, łopaty i dzwony
 
 ### Fabryka szkła
+
+Jesienią 1859 roku w berlińskiej gazecie ukazało się ogłoszenie z Człuchowa. Panowie Jacobi i Exiner zbudowali hutę białego szkła w taflach. Stanęła na folwarku Sorge, który należał do dóbr Szczytno. Nazwali ją Ottilienhütte. Do Człuchowa było półtorej mili, czyli około jedenastu kilometrów, a szosa biegła blisko huty. Wszystko było gotowe i czekali na zamówienia. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8) Kim była Ottilie, ogłoszenie nie mówi.
+
+![Nowa huta szkła](assets/u_huta1859.webp)
+
+Ogłoszenie Jacobiego i Exinera z września 1859 roku. Huta Ottilienhütte stoi na folwarku Sorge koło Szczytna. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8)
 
 Spis z 1871 roku wymienia przy Szczytnie osadę Ottilienhütte. W nawiasie stoi jedno słowo: „Glasfabrik”, fabryka szkła. Były tam trzy domy i 38 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504)
 
@@ -160,7 +166,7 @@ Piec najpewniej już wtedy nie działał. Wykaz hut szkła z 1874 roku podaje 
 
 Wpis numer 232 w wykazie hut szkła: Ottilienhütte, firma Bunrich. [67](https://www.digitale-sammlungen.de/de/view/bsb11774365?page=277)
 
-Nazwa żyła dłużej niż piec. Jeszcze w 1883 roku słownik geograficzny pisał, że do Szczytna należy fabryka szkła Ottilienhütte. [69](https://www.digitale-sammlungen.de/de/view/bsb11609055?page=821) Kto ją założył, dlaczego się zawaliła i gdzie dokładnie stała, nie wiemy.
+Nazwa żyła dłużej niż piec. Jeszcze w 1883 roku słownik geograficzny pisał, że do Szczytna należy fabryka szkła Ottilienhütte. [69](https://www.digitale-sammlungen.de/de/view/bsb11609055?page=821) Dlaczego się zawaliła i w którym miejscu folwarku stała, nie wiemy.
 
 ### Trzynasty głos
 
@@ -183,6 +189,14 @@ W 1893 roku przyszła następna skarga. Okręg Szczytno miał być wytyczony z
 ### Trzysta osób na majątku
 
 W 1878 roku dobra znów poszły na licytację. Kupiła je firma z Bydgoszczy i zaraz odsprzedała panu Leonhardtowi. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) W 1885 roku żyło tu trzysta osób: 136 w Starym Szczytnie, 86 w Nowym, a reszta na dwóch folwarkach. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) W 1887 roku do szkoły chodziło 116 uczniów, najpewniej także z sąsiednich majątków. Uczył ich jeden człowiek, Otto Neils. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+### Po tańcach
+
+W czerwcu 1881 roku parobcy ze Szczytna urządzili w karczmie tańce. Przyszli też parobcy z sąsiedniej Zawady. Gdy goście ruszyli nocą do domu, miejscowi napadli na nich z kijami i nożami. Młody człowiek, który niedawno wrócił z wojska, zginął na miejscu. Drugi umarł następnego dnia, a trzeci był umierający. Zatrzymano sześciu podejrzanych. Gazeta dodała, że jeden z zabitych należał podobno do napastników i zginął „tylko przez pomyłkę”. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PYGJ6C2ZLXTA6J7BCMJOJLPXS77DABMY?issuepage=5) Znamy to tylko z jednej gazety. Jak ich ukarano, nie wiemy.
+
+### Sto dwadzieścia beczek ryb
+
+Zimą 1885 roku na jeziorze dworu w Szczytnie złowiono naraz ogromną ilość ryb. Około dwudziestu beczek najpiękniejszych leszczy przepadło przez nieuwagę. Zostało jeszcze jakieś sto dwadzieścia. Nikt się takiego połowu nie spodziewał i ryby sprzedano za bezcen. Gazeta napisała, że rybacy, „zaślepieni radością”, całkiem stracili głowę. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5CZ5CJ2B4562I3I6EV3YV6JS7GQD5M4D?issuepage=3)
 
 ### Trawa, która rośnie w wodzie
 
@@ -298,6 +312,26 @@ Na listach z 1914 roku: Paul Affeldt. Z 1915 roku: Paul Flatau, Reinhold Vo�
 
 Albert Schmadlowski był na listach trzy razy. W kwietniu i w sierpniu 1915 roku był ranny. W kwietniu 1916 roku podano, że nie żyje. [85](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Pani Vera
+
+Po pierwszej wojnie majątek w Szczytnie należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) We wrześniu 1919 roku jego żona szukała przez gazetę kogoś do czworga dzieci. Dwóch chłopców trzeba było uczyć, a dwiema małymi dziewczynkami się opiekować. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5BZIIU3N7JWTGCD5MSIMO3WDNIFUFUG?issuepage=4) Osiem lat później dziewczynki miały jedenaście i dwanaście lat. Ich nauczycielka odeszła do szkoły państwowej i Vera George szukała następnej. Miała mieć zdany egzamin, być ewangeliczką i znać się na muzyce. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3EEJS4K4AHJ6ZLPYPVR2ZBMKINLHBWD?issuepage=9)
+
+W 1920 roku Vera George była w zarządzie powiatowego związku hodowców koni. Pod pismem związku są podpisy pięciu osób, a ona jest tam jedyną kobietą. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W3R4B6GOOI5GJAKKYR7FENTFJGSY5MZY?issuepage=8) Otto George został w 1923 roku jednym z trzech członków zarządu nowego banku spółdzielczego w [Człuchowie](https://adamzorib.github.io/czluchow/). [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TLLTPC5IHRDRUDR7W6BKLYFHDO52YBMC?issuepage=40)
+
+### Linia przez wieś
+
+Po pierwszej wojnie granica z Polską biegła niedaleko. Latem 1930 roku niemiecki urząd wyznaczył na nowo pas graniczny, czyli strefę celną. Obowiązywały w niej osobne przepisy. Skraj pasa szedł drogą z Zawady do Szczytna i dalej w stronę Lisewa. Szczytno leżało w pasie, tuż przy linii. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) Pod koniec 1933 roku pas poszerzono na zachód. Objął wtedy także [Rzeczenicę](https://adamzorib.github.io/rzeczenica/), Gwieździn i [Stołczno](https://adamzorib.github.io/stolczno/). [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2)
+
+### Które Szczytno?
+
+W 1930 roku Polacy i Niemcy spierali się o to, kto kogo krzywdzi przy granicy. W Polsce krążyła odezwa z listą napadów na Polaków w Niemczech. Niemiecka gazeta z Bytomia przytoczyła jeden z nich. W sierpniu niemieckie bojówki miały napaść w Szczytnie, „w powiecie człuchowskim na Mazurach”, na wycieczkę polskich studentów z Czechosłowacji. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6YOVA5YF27W2HUJVSW72FNRUO2CQAKS?issuepage=2)
+
+Niemieckie władze odpowiedziały, że to zmyślone. Powiat człuchowski nie leży na Mazurach. W Szczytnie „nigdy nie doszło do żadnych zajść”. Twierdziły też, że polscy studenci nigdy nie przyjechali ani tutaj, ani do Prus Wschodnich, do których należały wtedy Mazury. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6YOVA5YF27W2HUJVSW72FNRUO2CQAKS?issuepage=2)
+
+Polska agencja prasowa już w sierpniu podała co innego. Na Mazurach leży miasto Szczytno, po niemiecku Ortelsburg. [108](https://pl.wikipedia.org/wiki/Szczytno) 24 sierpnia przyjechała tam wycieczka polskich studentów z Czechosłowacji. Prowadził ją ksiądz Trombik. Przed hotelami zebrał się tłum, a kilku ludzi wdarło się do pokoi. Jeden z uczestników został ranny. Wiadomość przedrukowała gazeta w Pradze. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRJAOKRN77YCMY3XDTC2DYTGO54DKL47?issuepage=4)
+
+Odezwa najpewniej mówiła o tym napadzie. Skąd wziął się w niej powiat człuchowski, nie wiemy. Niemiecka gazeta przyznaje, że odezwa podawała polskie nazwy i trzeba było ustalać, o które miejsca chodzi. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6YOVA5YF27W2HUJVSW72FNRUO2CQAKS?issuepage=2) Ktoś mógł więc pomylić miasto z naszą wsią. U nas najpewniej nic się nie stało.
+
 ### Dwór George’a
 
 W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy drugiej wojny światowej znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
@@ -332,7 +366,7 @@ W lipcu 2001 roku drużyna Victoria Szczytno wygrała na swoim boisku turniej 
 
 ### Raz z wiatrem, raz bez
 
-Pod koniec lata 2002 roku na jeziorze Szczytno odbyły się mistrzostwa Polski w żeglarskiej klasie 420. To łódka dla dwóch osób. Do Rzewnicy nad jeziorem przyjechało 25 załóg, między innymi z Warszawy, Łodzi, Poznania i Pucka. Wiatr był zmienny. Prawie czterdzieści procent załóg stanowiły kobiety. Gospodarzy było dwóch, bo jezioro należało do gminy Przechlewo, a ląd do gminy [Rzeczenica](https://adamzorib.github.io/rzeczenica/). [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+Pod koniec lata 2002 roku na jeziorze Szczytno odbyły się mistrzostwa Polski w żeglarskiej klasie 420. To łódka dla dwóch osób. Do Rzewnicy nad jeziorem przyjechało 25 załóg, między innymi z Warszawy, Łodzi, Poznania i Pucka. Wiatr był zmienny. Prawie czterdzieści procent załóg stanowiły kobiety. Gospodarzy było dwóch, bo jezioro należało do gminy Przechlewo, a ląd do gminy Rzeczenica. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
 ### Remis
 
@@ -396,6 +430,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1855** — Trzy jarmarki w roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10130248?page=195)
 
+**IX 1859** — Jacobi i Exiner ogłaszają, że zbudowali hutę szkła. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8)
+
 **1862** — Sąd w Berlinie wzywa barona von Estorffa. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711)
 
 **17 VIII 1863** — Majątek trafia na licytację. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
@@ -411,6 +447,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 III 1878** — Komisja w Berlinie nie uznaje skargi. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=970)
 
 **X 1878** — Majątek kupuje Leonhardt. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290)
+
+**VI 1881** — Napad po tańcach, dwóch zabitych. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PYGJ6C2ZLXTA6J7BCMJOJLPXS77DABMY?issuepage=5)
+
+**II 1885** — Gazeta opisuje wielki połów leszczy na jeziorze dworu. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5CZ5CJ2B4562I3I6EV3YV6JS7GQD5M4D?issuepage=3)
 
 **1885** — Trzysta osób na majątku. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
 
@@ -448,7 +488,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 9 nazwiskach słowo „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
+**X 1920** — Vera George w zarządzie związku hodowców koni. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W3R4B6GOOI5GJAKKYR7FENTFJGSY5MZY?issuepage=8)
+
 **1 V 1927** — W szkole jest 49 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
+
+**VII 1930** — Skraj pasa granicznego biegnie przez Szczytno. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
+
+**X 1930** — Niemcy zaprzeczają, że w Szczytnie napadnięto studentów. Chodziło najpewniej o miasto na Mazurach. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6YOVA5YF27W2HUJVSW72FNRUO2CQAKS?issuepage=2) [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRJAOKRN77YCMY3XDTC2DYTGO54DKL47?issuepage=4)
 
 **VIII 1953** — Karol Wojtyła płynie kajakiem przez jezioro Szczytno Wielkie. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/)
 
@@ -936,6 +982,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [Państwowa Komisja Wyborcza, Wybory samorządowe 2010, gmina Przechlewo](https://wybory2010.pkw.gov.pl/geo/pl/220000/220306.html) · PL  
    Wynik drugiej tury w całej gminie: 1522 i 1312 głosów. Granice obwodu nr 1: Szczytno, Zawada, Dobrzyń, Kleśnik. — Sprawdzono ze źródłem · XII 2026
+
+98. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 19 X 1859](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8) · DE  
+   s. 8: ogłoszenie Jacobiego i Exinera o budowie huty Ottilienhütte. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+99. [Staatsbürger-Zeitung (Berlin), 21 VI 1881](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PYGJ6C2ZLXTA6J7BCMJOJLPXS77DABMY?issuepage=5) · DE  
+   s. 5: napad po tańcach w Szczytnie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+100. [Bautzener Nachrichten, 27 II 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5CZ5CJ2B4562I3I6EV3YV6JS7GQD5M4D?issuepage=3) · DE  
+   s. 3: wiadomość z Człuchowa z 23 lutego o wielkim połowie na jeziorze dworu Szczytno. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Tageszeitung (Berlin), 17 IX 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5BZIIU3N7JWTGCD5MSIMO3WDNIFUFUG?issuepage=4) · DE  
+   s. 4: pani George szuka nauczycielki do czworga dzieci — Tekst rozpoznany maszynowo · XII 2026
+
+102. [Deutsche Tageszeitung (Berlin), 16 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W3R4B6GOOI5GJAKKYR7FENTFJGSY5MZY?issuepage=8) · DE  
+   s. 8: nekrolog od powiatowego związku hodowców koni, podpisany też przez Verę George. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 VI 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TLLTPC5IHRDRUDR7W6BKLYFHDO52YBMC?issuepage=40) · DE  
+   s. 40: zarząd nowego banku spółdzielczego w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Merseburger Tageblatt, 16 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3EEJS4K4AHJ6ZLPYPVR2ZBMKINLHBWD?issuepage=9) · DE  
+   s. 9: Vera George szuka nauczycielki domowej — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   s. 1: rozporządzenie o pasie granicznym z 25 czerwca. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+106. [Ostdeutsche Morgenpost (Bytom), 20 X 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6YOVA5YF27W2HUJVSW72FNRUO2CQAKS?issuepage=2) · DE  
+   s. 2: niemiecka odpowiedź na odezwę z Polski — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Sozialdemokrat (Praga), 27 VIII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRJAOKRN77YCMY3XDTC2DYTGO54DKL47?issuepage=4) · DE  
+   s. 4: wiadomość polskiej agencji z Warszawy o napadzie na polskich studentów w Ortelsburgu. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+108. [Wikipedia, Szczytno](https://pl.wikipedia.org/wiki/Szczytno) · PL  
+   Miasto na Mazurach, po niemiecku Ortelsburg — Sprawdzone · XII 2026
+
+109. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2) · DE  
+   s. 2: nowa linia pasa granicznego. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
