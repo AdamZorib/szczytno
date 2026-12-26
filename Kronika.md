@@ -12,7 +12,7 @@ W południowej części jeziora leży mała wyspa. Niemiecka mapa podpisuje ją
 
 ![„Schloßwerder”, wyspa zamkowa](assets/wyspa1935.webp)
 
-Mapa 1∶25 000. Obok wyspy napis „Burgwall”, czyli wał grodowy. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Mapa 1∶25 000. Obok wyspy napis „Burgwall”, czyli wał grodowy. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Tu jeszcze nikt porządnie nie kopał
 
@@ -90,7 +90,7 @@ W 1695 roku budynek był w tak złym stanie, że wysłannik biskupa „zakaza
 
 W 1749 roku dziedzic Dorpowski miał już dosyć kłótni o granice Płaszczycy. W lipcu sprzedał ją Piotrowi Tuchołce za siedem tysięcy złotych. Objechano granice razem z przyjaciółmi, a sąd kazał usypać na nich kopce. [2](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-Dziesięć lat później bracia Dorpowscy sprzedali też Szczytno, Lisewo i część Zawady. W 1759 roku kupił to wszystko Łukasz Golański za 20 500 złotych. Chciał też mieć patronat nad kościołem, czyli wpływ na wybór księdza. Starał się o to w 1760 roku, ale bez skutku. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Dziesięć lat później bracia Dorpowscy sprzedali też Szczytno, Lisewo i część Zawady. W 1759 roku kupił to wszystko Łukasz Golański za 20 500 złotych. Chciał też mieć patronat nad kościołem, czyli wpływ na wybór księdza. Starał się o to w 1760 roku, ale bez skutku. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ## 1772–1871 · Dziedzic, deski i baron
 
@@ -134,7 +134,7 @@ Baron Hermann von Estorff miał Szczytno, Lisewo i Zawadę. [22](https://www.di
 
 Sąd w Berlinie wzywa barona von Estorffa na 2 lutego 1863 roku, na dziesiątą rano. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711)
 
-Zgłosili się też inni. Rymarz z Berlina chciał 1200 talarów, kupiec z Bydgoszczy tysiąca. [25](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=913) [26](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=1070) W sierpniu 1863 roku sąd w Człuchowie wystawił dobra na licytację. Wyceniono je na 48 311 talarów. Adresu barona nadal nikt nie znał. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
+Zgłosili się też inni. Rymarz z Berlina chciał 1200 talarów, kupiec z Bydgoszczy tysiąca. [25](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=913) [26](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=1070) W sierpniu 1863 roku sąd w Człuchowie wystawił dobra na licytację. Wyceniono je na 48 311 talarów. Adresu barona nadal nikt nie znał. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
 
 Syn barona zaszedł daleko. Ludolf von Estorff urodził się w Berlinie w 1838 roku, a maturę zdał w Szczecinku. Potem kierował całą rejencją, czyli dużym okręgiem, w Aurich, niedaleko Morza Północnego. [76](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n35)
 
@@ -250,13 +250,17 @@ W Przechlewie jest jednak dzwon ze Szczytna, odlany w 1500 roku. Tak pisała 
 
 W lipcu 1914 roku robotnik Klodetzki ze Szczytna czerpał wodę z nowej studni. Miała osiemnaście metrów głębokości. Wiadro odczepiło się i zostało na dole. Klodetzki od razu spuścił się po nie do środka. Już stamtąd nie wyszedł. Utonął. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5)
 
+![„Im Brunnen ertrunken”](assets/u_studnia1914.webp)
+
+Po polsku: utonął w studni. Gazeta pisze „Ziehten”, chodzi o Ziethen, czyli Szczytno. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5)
+
 ### Dwór George’a
 
 W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy drugiej wojny światowej znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
 
 ![Dwór między wodami](assets/wies1935.webp)
 
-Mapa 1∶25 000. Po prawej dwór Ziethen, po lewej, za Brdą, dwór Zawada. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Mapa 1∶25 000. Po prawej dwór Ziethen, po lewej, za Brdą, dwór Zawada. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ## Od 1945 · PGR nad jeziorem
 
@@ -639,7 +643,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Pozew kupca E. Koppla z Bydgoszczy na 1000 talarów — Tekst rozpoznany maszynowo · XII 2026
 
 27. [Öffentlicher Anzeiger, Marienwerder, nr 44 i 45, 4 i 11 XI 1863](https://archive.org/details/pbc.gda.pl.Nr_44_1) · DE  
-   Nr 44: przymusowa sprzedaż dóbr Ziethen, termin 10 III 1864. Nr 45: wydzielony z nich folwark Sorge, wart 16 040 talarów, termin 25 IV 1864. — Odczyt ze skanu · XII 2026
+   Nr 44: przymusowa sprzedaż dóbr Ziethen, termin 10 III 1864. Nr 45: wydzielony z nich folwark Sorge, wart 16 040 talarów, termin 25 IV 1864. — Odczyt ze skanu · XII 2026
 
 28. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
    S. 490–491, nr 181: dwór Ziethen, 19 domów, 228 osób, w 1867 r. 345 osób; za wspólnym odczytem powiatu — Sprawdzono ze źródłem · XII 2026
@@ -648,7 +652,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 970: skarga na opóźnienie głosowania w Szczytnie o godzinę. S. 985: komisja nie uznała skargi. — Tekst rozpoznany maszynowo · XII 2026
 
 30. [Strasburger Zeitung, 29 X 1878](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) · DE  
-   Dobra Semlera kupione na licytacji przez Gebr. Friedländer za 277 000 marek i odsprzedane Leonhardtowi — Tekst rozpoznany maszynowo · XII 2026
+   Dobra Semlera kupione na licytacji przez Gebr. Friedländer za 277 000 marek i odsprzedane Leonhardtowi — Tekst rozpoznany maszynowo · XII 2026
 
 31. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
    S. 164–165, nr 143: 1517 ha, 20 domów, 46 gospodarstw, 300 osób (222 ewangelików, 78 katolików) — Odczyt ze skanu · XII 2026
