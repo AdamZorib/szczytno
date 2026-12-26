@@ -378,6 +378,12 @@ W czerwcu 1968 roku dyrekcja PGR-u ogłosiła w gazecie, że zginęły jej tr
 
 Na początku lat siedemdziesiątych przy dworze był wielki, „bardzo zaniedbany” park. Rosły w nim dęby, lipy, modrzewie i cypryśniki. Stał tam grobowiec i „romantyczna baszta”. Na pagórku po kościele zostały trzy stare lipy. Biwakowali pod nimi kajakarze płynący Brdą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Kajaki pływały tędy już dawniej. W sierpniu 1953 roku płynął ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Po pierwszym dniu spływu dotarł z grupą na jezioro Szczytno Wielkie, po drugim do Sąpolna. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Gdzie dokładnie nocowali, nie wiemy. Więcej w kronice [Sąpolna](https://adamzorib.github.io/sapolno/).
 
+### Sto siedemdziesiąt dwa hektary
+
+W grudniu 1971 roku partyjna gazeta podała wyniki współzawodnictwa w PGR. Brygada ze Szczytna była druga w województwie w hodowli macior. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71492) W kwietniu 1973 roku, pod hasłem „Ludzie dobrej roboty”, gazeta ogłosiła najlepszych kombajnistów. Zgłosiło się ich około dziewięćdziesięciu, co uznała za mało. Kombajnista ze Szczytna był pierwszy wśród tych, którzy pracowali na kombajnach Vistula. W 1972 roku zebrał zboże ze 172 hektarów i rzepak z 24. W gospodarstwie pracował od czternastu lat. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
+
+Od 1974 roku zastępcą dyrektora w Szczytnie był Mirosław Maszczak. W 1980 roku został naczelnikiem gminy Przechlewo, a w 2002 roku wciąż nią kierował, już jako wójt. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67380) W Szczytnie działała też mieszalnia pasz. W 1986 roku robiła karmę między innymi dla PGR w [Przechlewie](https://adamzorib.github.io/przechlewo/). [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3463)
+
 ### Puchar wójta
 
 Szkołę zamknięto przed 2001 rokiem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) W maju 1985 roku jeszcze działała. Jej uczniowie szli w pochodzie pierwszomajowym. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388) W 2001 roku zastępca wójta mówił o Szczytnie i Płaszczycy, którym odebrano szkoły: „dzisiaj te wioski obumierają”. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
@@ -533,6 +539,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1970** — Gazeta myli wyspę z półwyspem pod Gwieździnem. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599)
 
 **1971** — Dwór, zaniedbany park i baszta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+
+**IV 1973** — Gazeta: kombajnista ze Szczytna pierwszy w województwie w swojej grupie. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
 
 **V 1985** — Uczniowie ze Szczytna idą w pochodzie pierwszomajowym. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388)
 
@@ -1051,6 +1059,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [Tägliche Rundschau, 7 VII 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4) · DE  
    S. 4: ogłoszenie dobrowolnej licytacji dóbr Szczytno. — Odczyt ze skanu · XII 2026
+
+113. [Głos Koszaliński, 23 XII 1971, nr 357 (6113)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71492) · PL  
+   S. 5: wyniki współzawodnictwa brygad w PGR województwa za rok 1970/71. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Głos Koszaliński, 30 IV 1973, nr 120 (6607)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600) · PL  
+   S. 3: najlepsi kombajniści województwa w 1972 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Głos Pomorza, 15–16 XI 1986, nr 267 (10696)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3463) · PL  
+   S. 11: zdjęcie i podpis o mieszalni pasz w Szczytnie. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 IV 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67380) · PL  
+   S. 7: życiorys Mirosława Maszczaka, wójta gminy Przechlewo. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
