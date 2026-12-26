@@ -424,6 +424,12 @@ W lipcu 2001 roku drużyna Victoria Szczytno wygrała na swoim boisku turniej 
 
 Pod koniec lata 2002 roku na jeziorze Szczytno odbyły się mistrzostwa Polski w żeglarskiej klasie 420. To łódka dla dwóch osób. Do Rzewnicy nad jeziorem przyjechało 25 załóg, między innymi z Warszawy, Łodzi, Poznania i Pucka. Wiatr był zmienny. Prawie czterdzieści procent załóg stanowiły kobiety. Gospodarzy było dwóch, bo jezioro należało do gminy Przechlewo, a ląd do gminy Rzeczenica. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
+### Dwie lewe ręce
+
+W sobotę 4 sierpnia 2007 roku wójt otworzył w Szczytnie nowe boisko. Większość prac zrobili sami mieszkańcy. Obok powstało boisko do piłki plażowej i wiata. Trener Victorii mówił, że chcieli skończyć z opinią, „jakoby nasza młodzież miała dwie lewe ręce”. Trawę kosili i podlewali sami piłkarze. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256)
+
+Na otwarcie zagrały w turnieju trzy drużyny. Wygrała ta z [Dębnicy](https://adamzorib.github.io/debnica/), a gospodarze byli drudzy. Trener upominał się jeszcze o obiecaną świetlicę. Mówił, że późną jesienią i zimą młodzi nie mają gdzie się podziać. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256)
+
 ### Remis
 
 W 1873 roku w Szczytnie o wyborach rozstrzygnął jeden głos, a potem je unieważniono. [80](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424) W 2010 roku głosy rozłożyły się po równo. 5 grudnia, w drugiej turze, wybierano wójta gminy Przechlewo. W świetlicy w Szczytnie oddano 166 ważnych głosów. Jan Gajo dostał 83. Andrzej Żmuda Trzebiatowski też 83. [96](https://wybory2010.pkw.gov.pl/obwwbp/pl/2203/220306-1.html)
@@ -585,6 +591,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2001** — Victoria Szczytno wygrywa turniej wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
 
 **VIII–IX 2002** — Mistrzostwa Polski w klasie 420 na jeziorze Szczytno. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+
+**4 VIII 2007** — Otwarcie boiska, które zrobili głównie mieszkańcy. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256)
 
 **5 XII 2010** — Wybory wójta: w Szczytnie 83 do 83. [96](https://wybory2010.pkw.gov.pl/obwwbp/pl/2203/220306-1.html)
 
@@ -1149,6 +1157,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) · PL  
    S. 6: „Rzeka imienia Karola Wojtyły”. Dni spływu za Gabrielą Czarnik: 24 sierpnia Nowa Brda, 25 jezioro Szczytno Wielkie, 26 Sąpolno. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256) · PL  
+   S. 7: „Wspólnymi siłami można więcej”, o nowych boiskach w Szczytnie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
