@@ -18,7 +18,7 @@ Mapa 1∶25 000. Obok wyspy napis „Burgwall”, czyli wał grodowy. [48](http
 
 W 1898 roku Hugo Conwentz z muzeum w Gdańsku zrobił na wyspie próbne wykopy. W 1900 roku oglądał ją Haas, może ten sam C. Haase, który gospodarował tu na majątku i wysyłał muzeum znaleziska. W 1965 roku były tu jeszcze jedne małe badania. [3](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=901) Atlas grodzisk opisuje dwie części wyspy z zagłębieniem między nimi. Na zachodniej stanął prawdopodobnie murowany budynek, a starszy gród wtedy zrównano z ziemią. [3](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=901)
 
-Prawdziwe wykopaliska trwały w latach 1969–1971, ale nie tutaj. [62](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=892) Gazeta napisała, że toruńscy archeolodzy odsłaniają „kasztelański gród” na wyspie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599) Pomyliła miejsce. Naukowcy kopali ponad dwa kilometry dalej, na [półwyspie pod Gwieździnem](https://adamzorib.github.io/gwiezdzin/). [62](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=892) Tam znaleźli domy z glinianą podłogą i pisankę z Rusi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599) Gród kasztelanów wciąż czeka na zbadanie.
+Prawdziwe wykopaliska trwały w latach 1969–1971, ale nie tutaj. [62](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=892) Gazeta napisała, że toruńscy archeolodzy odsłaniają „kasztelański gród” na wyspie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599) Pomyliła miejsce. Naukowcy kopali ponad dwa kilometry dalej, na [półwyspie pod Gwieździnem](https://adamzorib.github.io/gwiezdzin/). [62](http://atlasgrodzisk.pl/component/panarcheowro/?view=details&location=892) Tam znaleźli domy z glinianą podłogą i pisankę z Rusi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70599)
 
 ![Szczytno na mapce Kościńskiego](assets/mapka1909.webp)
 
@@ -34,7 +34,7 @@ Szczytno pomylono kiedyś ze Szczecinkiem. Dawny kronikarz Kantzow znalazł w d
 
 ### Dar Łokietka
 
-24 czerwca 1299 roku Władysław Łokietek, późniejszy król Polski, oddał kasztelanię „in Scicen” Mikołajowi, wojewodzie kaliskiemu. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up) Około dziesięciu lat później Pomorze zajęli Krzyżacy. W 1312 roku kupili od rodu wojewody Człuchów i inne dobra. Przejęli też jego prawa do kasztelanii. Swojego komtura, czyli zarządcę okręgu, posadzili nie tu, lecz w Człuchowie. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno przestało rządzić.
+24 czerwca 1299 roku Władysław Łokietek, późniejszy król Polski, oddał kasztelanię „in Scicen” Mikołajowi, wojewodzie kaliskiemu. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up) Około dziesięciu lat później Pomorze zajęli Krzyżacy. W 1312 roku kupili od rodu wojewody Człuchów i inne dobra. Przejęli też jego prawa do kasztelanii. Swojego komtura, czyli zarządcę okręgu, posadzili nie tu, lecz w Człuchowie. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ## 1312–1454 · Czasy zakonu krzyżackiego
 
@@ -82,7 +82,9 @@ W 1570 roku Szczytno było wsią z kościołem i miało trzech właścicieli
 
 ### Nie odprawiać, gdy pada
 
-Kościół świętego Jakuba stał na pagórku nad rzeką. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) W szesnastym wieku należał do ewangelików. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Historyk Aleksander Klemp podaje, że 8 grudnia 1580 roku wyświęcono w Słupsku na tutejszego pastora Jonasza Wittego. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Potem wrócili katolicy. W 1611 roku do kościoła należały dwie [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka), „kawał pola przy Zdrójkach i ogród ciągnący się od plebanii aż do jeziora”. Późniejsza kontrola kościelna znalazła już tylko jedną włókę. Uznano, że dwie zapisano przez pomyłkę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Od 1617 roku proboszcz przyjeżdżał z Przechlewa, co trzecią albo czwartą niedzielę. W 1653 roku kościołem opiekowali się Bartłomiej Kawka i Urban Pich. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno należało wtedy do Michała Borny i Elżbiety Jeżewskiej, wdowy po Wojciechu Stolińskim. Borna był winien kościołowi sześć złotych. Władysław Wąglikowski był winien dużo więcej, trzysta. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Kościół świętego Jakuba stał na pagórku nad rzeką. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) W szesnastym wieku należał do ewangelików. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) Historyk Aleksander Klemp podaje, że 8 grudnia 1580 roku wyświęcono w Słupsku na tutejszego pastora Jonasza Wittego. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+
+Potem wrócili katolicy. W 1611 roku do kościoła należały dwie [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka), „kawał pola przy Zdrójkach i ogród ciągnący się od plebanii aż do jeziora”. Późniejsza kontrola kościelna znalazła już tylko jedną włókę. Uznano, że dwie zapisano przez pomyłkę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Od 1617 roku proboszcz przyjeżdżał z Przechlewa, co trzecią albo czwartą niedzielę. W 1653 roku kościołem opiekowali się Bartłomiej Kawka i Urban Pich. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Szczytno należało wtedy do Michała Borny i Elżbiety Jeżewskiej, wdowy po Wojciechu Stolińskim. Borna był winien kościołowi sześć złotych. Władysław Wąglikowski był winien dużo więcej, trzysta. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 W 1695 roku budynek był w tak złym stanie, że wysłannik biskupa „zakazał odprawiać nabożeństwa podczas deszczu i wichru”. Proboszcz miał się postarać o naprawę. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Ubywało też gospodarzy. W Szczytnie, Lisewie i Płaszczycy było ich razem ośmiu, a dawniej czternastu. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885) Była tu też szkoła parafialna, a nauczyciel miał kawałek roli. Słownik z 1890 roku pisze, że istniała „zdawna”. Od kiedy, nie podaje. [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
 
@@ -216,7 +218,7 @@ Zimą 1885 roku na jeziorze dworu w Szczytnie złowiono naraz ogromną ilość
 
 ### Trawa, która rośnie w wodzie
 
-Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 26 sierpnia był na mniejszym z jezior przy Szczytnie, w towarzystwie aptekarza Boiego z [Przechlewa](https://adamzorib.github.io/przechlewo/#caspary1887). Znalazł rzadką trawę, która rośnie w wodzie, najpierw na głębokości pięciu stóp, a potem w większym jeziorze, przy małej wyspie koło miejsca, gdzie wypływa z niego Brda. Następnego dnia zobaczył ją całymi łanami w samej rzece. Tam i przy wyspie nie kwitła. [78](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 26 sierpnia był na mniejszym z jezior przy Szczytnie, w towarzystwie aptekarza Boiego z [Przechlewa](https://adamzorib.github.io/przechlewo/#caspary1887). Znalazł tam, na głębokości pięciu stóp, rzadką trawę, która rośnie w wodzie. Potem trafił na nią w większym jeziorze, przy małej wyspie koło miejsca, gdzie wypływa z niego Brda. Następnego dnia zobaczył ją całymi łanami w samej rzece. Tam i przy wyspie nie kwitła. [78](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
 
 ### Kamień
 
@@ -234,7 +236,7 @@ Wiosną 1891 roku w Człuchowie powstał sąd do sporów o nowe renty dla sta
 
 ### Dom jak zamek i park nad jeziorem
 
-Kilka tygodni później cały majątek był na sprzedaż. Dzielono spadek. Dobrowolną licytację wyznaczono na środę 15 lipca 1891 roku, na drugą po południu, w tutejszym dworze. Miał ją prowadzić adwokat Hunrath z Człuchowa. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
+Latem 1891 roku cały majątek był na sprzedaż. Dzielono spadek. Dobrowolną licytację wyznaczono na środę 15 lipca 1891 roku, na drugą po południu, w tutejszym dworze. Miał ją prowadzić adwokat Hunrath z Człuchowa. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
 
 Szczytno z folwarkiem miało 1256 hektarów. Jezior było 269 hektarów, więcej niż lasu. Gorzelnia przerabiała dziennie około 150 cetnarów ziemniaków, czyli siedem i pół tony. Ogłoszenie zachwalało dom „podobny do zamku” i „wspaniały park” nad jeziorem. Ile mórg miał park, nie wiadomo. W druku zostawiono puste miejsce. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
 
@@ -242,7 +244,7 @@ Szczytno z folwarkiem miało 1256 hektarów. Jezior było 269 hektarów, więce
 
 Początek ogłoszenia o dobrowolnej licytacji majątku, berlińska gazeta z 7 lipca 1891 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
 
-Czy ktoś kupił, nie wiemy. W 1878 roku majątek nabył Leonhardt. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) W 1887 roku wykaz szkół wymienia już spadkobierców Leonhardta. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W 1903 roku właścicielem był August Leonhardt, a w 1909 roku ogłoszenie dworu podpisał doktor Leonhardt. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16) Dobra najpewniej więc zostały w rodzinie.
+Czy ktoś kupił, nie wiemy. W 1887 roku wykaz szkół wymienia spadkobierców Leonhardta, który nabył majątek w 1878 roku. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W 1903 roku właścicielem był August Leonhardt, a w 1909 roku ogłoszenie dworu podpisał doktor Leonhardt. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16) Dobra najpewniej więc zostały w rodzinie.
 
 ### Święto po marszu
 
@@ -296,9 +298,11 @@ Koło Szczytna były torfowe łąki, które nazywano „Kreuzwiesen”, czyli Kr
 
 Po polsku: w torfie Krzyżowych Łąk koło Szczytna. Fragment sprawozdania muzeum. [89](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=305)
 
-### Pan Haase
+### Zarządca Haase
 
-Pod koniec dziewiętnastego wieku majątkiem zarządzał C. Haase. Interesował się zdrowiem i starożytnościami. W 1888 roku czasopismo o zdrowiu wydrukowało jego list. Haase był przekonany, że stu lat dożywa się najczęściej na Kaszubach i w polskich powiatach Poznańskiego. Pisał z góry o ludności „najmniej ucywilizowanej”. W Poznańskiem miała żyć samym mlekiem, chlebem i ziemniakami z kapustą, a na Kaszubach mieszkać w jednej izbie ze świniami. Zarazem podziwiał jej świeże powietrze i zdrowe zęby. [33](https://www.digitale-sammlungen.de/de/view/bsb11883808?page=91) Rok później napisał, że próbuje leczyć swoje bydło bez lekarstw i ma „dobre wyniki”. Żadna gazeta rolnicza nie chciała tego wydrukować. [70](https://www.digitale-sammlungen.de/de/view/bsb11883809?page=396) W 1896 roku przez wściekliznę stracił siedem sztuk bydła. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) W 1897 roku szukał przez tygodnik wychowawczyni dla dwóch trzynastolatek, za czterysta marek. [37](https://www.digitale-sammlungen.de/de/view/bsb11787641?page=1066) W 1900 roku wysłał do muzeum w Gdańsku części dwóch bogato zdobionych urn z grobu w Szczytnie. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428) Razem z córkami przysłał też skorupy, kawałki żelaza i obrobioną kość z grodziska na wyspie. [71](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47)
+Pod koniec dziewiętnastego wieku majątkiem zarządzał C. Haase. Interesował się zdrowiem i starożytnościami. W 1888 roku czasopismo o zdrowiu wydrukowało jego list. Haase był przekonany, że stu lat dożywa się najczęściej na Kaszubach i w polskich powiatach Poznańskiego. Pisał z góry o ludności „najmniej ucywilizowanej”. W Poznańskiem miała żyć samym mlekiem, chlebem i ziemniakami z kapustą, a na Kaszubach mieszkać w jednej izbie ze świniami. Zarazem podziwiał jej świeże powietrze i zdrowe zęby. [33](https://www.digitale-sammlungen.de/de/view/bsb11883808?page=91) Rok później napisał, że próbuje leczyć swoje bydło bez lekarstw i ma „dobre wyniki”. Żadna gazeta rolnicza nie chciała tego wydrukować. [70](https://www.digitale-sammlungen.de/de/view/bsb11883809?page=396)
+
+W 1896 roku przez wściekliznę stracił siedem sztuk bydła. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n4) W 1897 roku szukał przez tygodnik wychowawczyni dla dwóch trzynastolatek, za czterysta marek. [37](https://www.digitale-sammlungen.de/de/view/bsb11787641?page=1066) W 1900 roku wysłał do muzeum w Gdańsku części dwóch bogato zdobionych urn z grobu w Szczytnie. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=428) Razem z córkami przysłał też skorupy, kawałki żelaza i obrobioną kość z grodziska na wyspie. [71](https://polona.pl/preview/b4ad5a3e-2d8d-4575-94ea-34f5ade6ef47)
 
 ### Bójka na łopaty
 
@@ -311,8 +315,6 @@ Toruńska gazeta z 5 listopada 1901 roku. [40](https://archive.org/details/jbc
 ### Przechlewo numer jeden
 
 W 1903 roku dobra miały 1239 hektarów. Piątą część zajmowała woda. Dwór miał gorzelnię parową i telefon: „Prechlau No. 1”, czyli pierwszy numer w Przechlewie. Właściciel, August Leonhardt, mieszkał daleko, w Poznańskiem. Na miejscu gospodarzył dzierżawca Wilhelm Prass. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
-
-Z pierwszej wojny światowej znamy jedno nazwisko. Pod koniec 1915 roku podoficer Arndt ze Szczytna dostał Żelazny Krzyż drugiej klasy. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.303.20664961/page/n2)
 
 ### Strome brzegi
 
@@ -362,11 +364,21 @@ Oto te nazwiska. Na listach z 1914 roku: Paul Affeldt. Z 1915 roku: Paul Fla
 
 Albert Schmadlowski był na listach trzy razy. W kwietniu i w sierpniu 1915 roku był ranny. W kwietniu 1916 roku podano, że nie żyje. [85](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+Pod koniec 1915 roku podoficer Arndt ze Szczytna dostał Żelazny Krzyż drugiej klasy. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.303.20664961/page/n2)
+
 ### Pani Vera
 
-Po pierwszej wojnie majątek w Szczytnie należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) We wrześniu 1919 roku jego żona szukała przez gazetę kogoś do czworga dzieci. Dwóch chłopców trzeba było uczyć, a dwiema małymi dziewczynkami się opiekować. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5BZIIU3N7JWTGCD5MSIMO3WDNIFUFUG?issuepage=4) Osiem lat później dziewczynki miały jedenaście i dwanaście lat. Ich nauczycielka odeszła do szkoły państwowej i Vera George szukała następnej. Miała mieć zdany egzamin, być ewangeliczką i znać się na muzyce. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3EEJS4K4AHJ6ZLPYPVR2ZBMKINLHBWD?issuepage=9)
+Po pierwszej wojnie majątek w Szczytnie nadal należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) We wrześniu 1919 roku jego żona Vera szukała przez gazetę kogoś do czworga dzieci. Dwóch chłopców trzeba było uczyć, a dwiema małymi dziewczynkami się opiekować. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5BZIIU3N7JWTGCD5MSIMO3WDNIFUFUG?issuepage=4) Osiem lat później dziewczynki miały jedenaście i dwanaście lat. Ich nauczycielka odeszła do szkoły państwowej i Vera George szukała następnej. Miała mieć zdany egzamin, być ewangeliczką i znać się na muzyce. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3EEJS4K4AHJ6ZLPYPVR2ZBMKINLHBWD?issuepage=9)
 
 W 1920 roku Vera George była w zarządzie powiatowego związku hodowców koni. Pod pismem związku są podpisy pięciu osób, a ona jest tam jedyną kobietą. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W3R4B6GOOI5GJAKKYR7FENTFJGSY5MZY?issuepage=8) Otto George został w 1923 roku jednym z trzech członków zarządu nowego banku spółdzielczego w [Człuchowie](https://adamzorib.github.io/czluchow/). [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TLLTPC5IHRDRUDR7W6BKLYFHDO52YBMC?issuepage=40)
+
+### Dwór George’a
+
+W 1927 roku na majątku George’a mieszkało trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Cztery lata później Szczytno miało wspólny związek szkolny z Lisewem. [127](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) W kalendarzu powiatowym na 1932 rok nie jest już osobnym majątkiem, tylko częścią gminy Lisewo. [128](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/148/) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+
+![Dwór między wodami](assets/wies1935.webp)
+
+Mapa 1∶25 000. Po prawej dwór Ziethen, po lewej, za Brdą, dwór Zawada. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ### Linia przez wieś
 
@@ -382,23 +394,25 @@ Polska agencja prasowa już w sierpniu podała co innego. Na Mazurach leży mia
 
 Odezwa najpewniej mówiła o tym napadzie. Skąd wziął się w niej powiat człuchowski, nie wiemy. Niemiecka gazeta przyznaje, że odezwa podawała polskie nazwy i trzeba było ustalać, o które miejsca chodzi. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6YOVA5YF27W2HUJVSW72FNRUO2CQAKS?issuepage=2) Ktoś mógł więc pomylić miasto z naszą wsią. U nas najpewniej nic się nie stało.
 
-### Dwór George’a
+### Owczarz Batzer
 
-W 1927 roku na majątku George’a mieszkało trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Cztery lata później Szczytno miało wspólny związek szkolny z Lisewem. [127](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) W kalendarzu powiatowym na 1932 rok nie jest już osobnym majątkiem, tylko częścią gminy Lisewo. [128](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/148/) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy drugiej wojny światowej znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
-
-![Dwór między wodami](assets/wies1935.webp)
-
-Mapa 1∶25 000. Po prawej dwór Ziethen, po lewej, za Brdą, dwór Zawada. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Z ostatniej zimy drugiej wojny światowej znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
 
 ## Od 1945 · PGR nad jeziorem
+
+W 2021 roku w Szczytnie mieszkały 384 osoby. [61](https://pl.wikipedia.org/wiki/Szczytno_(wojew%C3%B3dztwo_pomorskie))
+
+### Karol Wojtyła w kajaku
+
+W sierpniu 1953 roku płynął tędy kajakiem ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ zaczął się 23 sierpnia w Nowej Brdzie. 25 sierpnia grupa była na jeziorze Szczytno Wielkie, a następnego dnia w Sąpolnie. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) Gdzie dokładnie nocowali, nie wiemy. Więcej w kronice [Sąpolna](https://adamzorib.github.io/sapolno/).
 
 ### Szkoła i kino na miejscu
 
 Po wojnie z majątku powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W kwietniu 1966 roku szukał przez gazetę dwunastu pracowników, najchętniej po dwóch z jednej rodziny. Zachęcał: „szkoła podstawowa i kino stałe na miejscu”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126) Pięć lat później kusił mieszkaniem „w nowym budownictwie”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71401)
 
-### Kormorany i krab
+### Kormorany, krab i bobry
 
-W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już tylko na Mazurach i na Pomorzu Zachodnim, między innymi nad jeziorem Szczytno. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) Ptaki miały tu swój rezerwat, w starym lesie między [Pakotulskiem](https://adamzorib.github.io/pakotulsko/) a Zawadą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Cztery lata później w jeziorze trafił się krab wełnistoręki. To gatunek z wybrzeży Chin, a rozmnaża się tylko w morzu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511)
+W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już tylko na Mazurach i na Pomorzu Zachodnim, między innymi nad jeziorem Szczytno. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) Ptaki miały tu swój rezerwat, w starym lesie między [Pakotulskiem](https://adamzorib.github.io/pakotulsko/) a Zawadą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Cztery lata później w jeziorze trafił się krab wełnistoręki. To gatunek z wybrzeży Chin, a rozmnaża się tylko w morzu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511) W sierpniu 2001 roku gazeta pisała, że nad Brdą co krok widać drzewa podcięte przez bobry. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
 ### Trzy jałówki
 
@@ -406,19 +420,21 @@ W czerwcu 1968 roku dyrekcja PGR-u ogłosiła w gazecie, że zginęły jej tr
 
 ### Baszta w parku
 
-Na początku lat siedemdziesiątych przy dworze był wielki, „bardzo zaniedbany” park. Rosły w nim dęby, lipy, modrzewie i cypryśniki. Stał tam grobowiec i „romantyczna baszta”. Na pagórku po kościele zostały trzy stare lipy. Biwakowali pod nimi kajakarze płynący Brdą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Kajaki pływały tędy już dawniej. W sierpniu 1953 roku płynął ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ zaczął się 23 sierpnia w Nowej Brdzie. 25 sierpnia grupa była na jeziorze Szczytno Wielkie, a następnego dnia w Sąpolnie. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) Gdzie dokładnie nocowali, nie wiemy. Więcej w kronice [Sąpolna](https://adamzorib.github.io/sapolno/).
+Na początku lat siedemdziesiątych przy dworze był wielki, „bardzo zaniedbany” park. Rosły w nim dęby, lipy, modrzewie i cypryśniki. Stał tam grobowiec i „romantyczna baszta”. Na pagórku po kościele zostały trzy stare lipy. Biwakowali pod nimi kajakarze płynący Brdą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
 
-### Sto siedemdziesiąt dwa hektary
+### Ludzie z PGR
 
 W grudniu 1971 roku partyjna gazeta podała wyniki współzawodnictwa w PGR. Brygada ze Szczytna była druga w województwie w hodowli macior. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71492) W kwietniu 1973 roku, pod hasłem „Ludzie dobrej roboty”, gazeta ogłosiła najlepszych kombajnistów. Zgłosiło się ich około dziewięćdziesięciu, co uznała za mało. Kombajnista ze Szczytna był pierwszy wśród tych, którzy pracowali na kombajnach Vistula. W 1972 roku zebrał zboże ze 172 hektarów i rzepak z 24. W gospodarstwie pracował od czternastu lat. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
 
 Od 1974 roku zastępcą dyrektora w Szczytnie był Mirosław Maszczak. W 1980 roku został naczelnikiem gminy Przechlewo, a w 2002 roku wciąż nią kierował, już jako wójt. [116](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67380) W Szczytnie działała też mieszalnia pasz. W 1986 roku robiła karmę między innymi dla PGR w [Przechlewie](https://adamzorib.github.io/przechlewo/). [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3463)
 
+### Szkoła, której już nie ma
+
+W maju 1985 roku szkoła w Szczytnie jeszcze działała. Jej uczniowie szli w pochodzie pierwszomajowym. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388) Zamknięto ją przed 2001 rokiem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) W marcu 2001 roku zastępca wójta mówił o Szczytnie i Płaszczycy, którym odebrano szkoły: „dzisiaj te wioski obumierają”. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
 ### Puchar wójta
 
-Szkołę zamknięto przed 2001 rokiem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) W maju 1985 roku jeszcze działała. Jej uczniowie szli w pochodzie pierwszomajowym. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388) W 2001 roku zastępca wójta mówił o Szczytnie i Płaszczycy, którym odebrano szkoły: „dzisiaj te wioski obumierają”. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
-
-W lipcu 2001 roku drużyna Victoria Szczytno wygrała na swoim boisku turniej o puchar wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) Nad Brdą co krok widać było drzewa podcięte przez bobry. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+W lipcu 2001 roku drużyna Victoria Szczytno wygrała na swoim boisku turniej o puchar wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
 
 ### Pusty cokół
 
@@ -426,11 +442,11 @@ Przed wojną w Płaszczycy koło Szczytna stała figura świętego Jana Nepomuc
 
 W sierpniu 2002 roku gazeta napisała, że stoi na nim nowa figura. Zamówił ją człowiek, który kupił tamtejszy dworek. Wyrzeźbił ją drwal z Człuchowa. Ten sam drwal przed laty pomagał zdejmować starą. Wiernie odtworzyć jej się nie dało. W muzeum zostały tylko strzępy płaszcza i komża, czyli biała szata księdza. „Tworzyłem więc postać tak jak czułem”, powiedział. Zapowiadał, że następny święty stanie nad jeziorem Szczytno. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) Czy stanął, nie wiemy.
 
-### Raz z wiatrem, raz bez
+### Mistrzostwa Polski na jeziorze
 
 Pod koniec lata 2002 roku na jeziorze Szczytno odbyły się mistrzostwa Polski w żeglarskiej klasie 420. To łódka dla dwóch osób. Do Rzewnicy nad jeziorem przyjechało 25 załóg, między innymi z Warszawy, Łodzi, Poznania i Pucka. Wiatr był zmienny. Prawie czterdzieści procent załóg stanowiły kobiety. Gospodarzy było dwóch, bo jezioro należało do gminy Przechlewo, a ląd do gminy Rzeczenica. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
-### Dwie lewe ręce
+### Nowe boisko
 
 W sobotę 4 sierpnia 2007 roku wójt otworzył w Szczytnie nowe boisko. Większość prac zrobili sami mieszkańcy. Obok powstało boisko do piłki plażowej i wiata. Trener Victorii mówił, że chcieli skończyć z opinią, „jakoby nasza młodzież miała dwie lewe ręce”. Trawę kosili i podlewali sami piłkarze. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256)
 
@@ -438,11 +454,9 @@ Na otwarcie zagrały w turnieju trzy drużyny. Wygrała ta z [Dębnicy](https:/
 
 ### Remis
 
-W 1873 roku w Szczytnie o wyborach rozstrzygnął jeden głos, a potem je unieważniono. [80](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424) W 2010 roku głosy rozłożyły się po równo. 5 grudnia, w drugiej turze, wybierano wójta gminy Przechlewo. W świetlicy w Szczytnie oddano 166 ważnych głosów. Jan Gajo dostał 83. Andrzej Żmuda Trzebiatowski też 83. [96](https://wybory2010.pkw.gov.pl/obwwbp/pl/2203/220306-1.html)
+5 grudnia 2010 roku, w drugiej turze, wybierano wójta gminy Przechlewo. W świetlicy w Szczytnie oddano 166 ważnych głosów. Jan Gajo dostał 83. Andrzej Żmuda Trzebiatowski też 83. [96](https://wybory2010.pkw.gov.pl/obwwbp/pl/2203/220306-1.html)
 
 W całej gminie wygrał Żmuda Trzebiatowski, 1522 do 1312. W Szczytnie głosowali także mieszkańcy Zawady, Dobrzynia i Kleśnika. [97](https://wybory2010.pkw.gov.pl/geo/pl/220000/220306.html) Świetlica była wtedy niedługo po remoncie. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
-
-W 2021 roku w Szczytnie mieszkały 384 osoby. [61](https://pl.wikipedia.org/wiki/Szczytno_(wojew%C3%B3dztwo_pomorskie))
 
 ## Kalendarium
 
@@ -490,8 +504,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 VIII 1832** — Właścicielka szuka dzierżawcy młyna i tartaku. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398)
 
-**VII 1834** — Artykuł Newyahna o uprawie roli. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZRXM65DTYKHAIKK2NZ777FC47U2HD5T?issuepage=10)
-
 **1840** — Mniej więcej w tym czasie rozebrano młyn. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **V 1845** — Prill z Krępska przenosi się do kupionych dóbr Szczytno. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6LF7KA6PLRPPQXZRNTWEDI7PIK2ZYWWY?issuepage=6)
@@ -524,8 +536,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1881** — Napad po tańcach, dwóch zabitych. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PYGJ6C2ZLXTA6J7BCMJOJLPXS77DABMY?issuepage=5)
 
-**II 1885** — Gazeta opisuje wielki połów leszczy na jeziorze dworu. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5CZ5CJ2B4562I3I6EV3YV6JS7GQD5M4D?issuepage=3)
-
 **1885** — Trzysta osób na majątku. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
 
 **1887** — Jeden nauczyciel i 116 uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
@@ -540,8 +550,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Lato 1893** — Płonie wielki dąb w lesie majątku Zawada. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249)
 
-**1894** — Łamie się żyto na dwustu morgach. [88](https://www.digitale-sammlungen.de/de/view/bsb11517173?page=36)
-
 **VIII 1894** — Robotnik Sänger i trzy żetony. [36](https://www.digitale-sammlungen.de/de/view/bsb00000898?page=307)
 
 **1898** — Hugo Conwentz z muzeum w Gdańsku zbiera w torfie stare orzechy. [89](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=305)
@@ -551,12 +559,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1901** — Gazeta pisze o bójce na łopaty. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72341496)
 
 **1903** — Gorzelnia i telefon numer jeden. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up)
-
-**VII 1903** — Dwór sprzedaje pszenicę i żyto na siew. [90](https://archive.org/details/jbc.bj.uj.edu.pl.0167_NDIGCZAS042923_110128740)
-
-**20 VII 1907** — Fritz Römer ogląda brzegi Brdy. [79](https://archive.org/details/jahresbericht00veregoog/page/n140)
-
-**II 1909** — Dwór sprzedaje ziemniaki odmiany Bohun. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16)
 
 **1909** — Kościński opisuje dzwony, których wieś nie oddała. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -576,13 +578,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1930** — Niemcy zaprzeczają, że w Szczytnie napadnięto studentów. Chodziło najpewniej o miasto na Mazurach. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6YOVA5YF27W2HUJVSW72FNRUO2CQAKS?issuepage=2) [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRJAOKRN77YCMY3XDTC2DYTGO54DKL47?issuepage=4)
 
+**II 1945** — W Lęborku albo w okolicy urywa się ślad po owczarzu Richardzie Batzerze ze Szczytna. [75](https://archive.org/details/vc-vermiss/page/n3)
+
 **25 VIII 1953** — Karol Wojtyła płynie kajakiem przez jezioro Szczytno Wielkie. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
 
 **IV 1966** — PGR szuka dwunastu pracowników. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126)
 
 **28 VI 1966** — Gazeta pisze o stadach kormoranów. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279)
-
-**VI 1968** — Giną trzy jałówki. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859)
 
 **VI 1970** — Krab wełnistoręki w jeziorze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511)
 
@@ -590,13 +592,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1971** — Dwór, zaniedbany park i baszta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
-**IV 1973** — Gazeta: kombajnista ze Szczytna pierwszy w województwie w swojej grupie. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72600)
-
-**V 1985** — Uczniowie ze Szczytna idą w pochodzie pierwszomajowym. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388)
+**I 2001** — Gazeta pisze o budynku po zlikwidowanej szkole. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 **VII 2001** — Victoria Szczytno wygrywa turniej wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
-
-**VIII 2002** — Gazeta pisze o nowej figurze świętego w Płaszczycy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409)
 
 **VIII–IX 2002** — Mistrzostwa Polski w klasie 420 na jeziorze Szczytno. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
