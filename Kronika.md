@@ -114,6 +114,10 @@ W sierpniu 1832 roku majątkiem rządziła kobieta. „J. v. Borck, właścici
 
 Koniec ogłoszenia, podpisany: „J. v. Borck, Besitzerin von Ziethen”, właścicielka Szczytna. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398)
 
+### Prill się przeprowadza
+
+W maju 1845 roku berlińska gazeta ogłosiła licytację majątku w [Krępsku](https://adamzorib.github.io/krepsk/#prill). Podała też powód. Właściciel, Prill, kupił dobra Szczytno i właśnie się do nich przenosił. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6LF7KA6PLRPPQXZRNTWEDI7PIK2ZYWWY?issuepage=6) Od kogo je kupił, ile zapłacił i jak długo tu był, nie wiemy.
+
 ### Brat szuka brata
 
 W 1846 roku w dzienniku urzędowym ukazały się trzy wiersze. „Ignatz v. Kwiatkowski, w wieku od 44 do 47 lat, urodzony w Ziethen koło Człuchowa, proszony jest, aby dał wiadomość swojemu bratu Kleophasowi w Kłajpedzie”. [18](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=774) Czy się odezwał, nie wiemy.
@@ -211,6 +215,22 @@ Chłopiec pokłócił się z innym uczniem. W złości trafił go w skroń os
 ![Uczeń B. ze Szczytna](assets/kamien1891.webp)
 
 Wiadomość w gazecie z Elbląga, maj 1891. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.112.11159949/page/n1)
+
+### Ławnik z dworu
+
+Wiosną 1891 roku w Człuchowie powstał sąd do sporów o nowe renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim obok siebie pracodawcy i robotnicy. Jednym z dziesięciu ławników ze strony ubezpieczonych był Julius Balkow ze Szczytna. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) W spisie jest „Hofmeister”, czyli człowiek, który pilnował pracy we dworze.
+
+### Dom jak zamek i park nad jeziorem
+
+Kilka tygodni później cały majątek był na sprzedaż. Dzielono spadek. Dobrowolną licytację wyznaczono na środę 15 lipca 1891 roku, na drugą po południu, w tutejszym dworze. Miał ją prowadzić adwokat Hunrath z Człuchowa. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
+
+Szczytno z folwarkiem miało 1256 hektarów. Jezior było 269 hektarów, więcej niż lasu. Gorzelnia przerabiała dziennie około 150 cetnarów ziemniaków, czyli siedem i pół tony. Ogłoszenie zachwalało dom „podobny do zamku” i „wspaniały park” nad jeziorem. Ile mórg miał park, nie wiadomo. W druku zostawiono puste miejsce. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
+
+![Dobra Szczytno na sprzedaż](assets/u_licytacja1891.webp)
+
+Początek ogłoszenia o dobrowolnej licytacji majątku, berlińska gazeta z 7 lipca 1891 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
+
+Czy ktoś kupił, nie wiemy. W 1878 roku majątek nabył Leonhardt, a w 1903 roku właścicielem był August Leonhardt. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) Możliwe więc, że dobra zostały w rodzinie.
 
 ### Święto po marszu
 
@@ -424,6 +444,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1840** — Mniej więcej w tym czasie rozebrano młyn. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+**V 1845** — Prill z Krępska przenosi się do kupionych dóbr Szczytno. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6LF7KA6PLRPPQXZRNTWEDI7PIK2ZYWWY?issuepage=6)
+
 **1846** — Kleophas v. Kwiatkowski szuka brata. [18](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=774)
 
 **18 XI 1848** — We dworze mają wydzierżawić łowienie ryb w jeziorach. [86](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=985)
@@ -457,6 +479,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — Jeden nauczyciel i 116 uczniów. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
 **V 1891** — Uczeń umiera po uderzeniu kamieniem. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.112.11159949/page/n1)
+
+**15 VII 1891** — Termin dobrowolnej licytacji majątku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
 
 **2 IX 1892** — Szkolne święto po długim marszu. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_208_245963)
 
@@ -1018,6 +1042,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XII 1933](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5D2DSINHS6BEJIFEEHUUVZGYLO5BV32A?issuepage=2) · DE  
    s. 2: nowa linia pasa granicznego. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+110. [Berlinische Nachrichten, 31 V 1845](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6LF7KA6PLRPPQXZRNTWEDI7PIK2ZYWWY?issuepage=6) · DE  
+   S. 6: Prill sprzedaje Krępsk, bo przenosi się do kupionych dóbr Szczytno. — Odczyt ze skanu · XII 2026
+
+111. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu rozjemczego w Człuchowie, wśród nich Julius Balkow ze Szczytna. — Odczyt ze skanu · XII 2026
+
+112. [Tägliche Rundschau, 7 VII 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4) · DE  
+   S. 4: ogłoszenie dobrowolnej licytacji dóbr Szczytno. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
