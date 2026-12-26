@@ -406,7 +406,7 @@ W czerwcu 1968 roku dyrekcja PGR-u ogłosiła w gazecie, że zginęły jej tr
 
 ### Baszta w parku
 
-Na początku lat siedemdziesiątych przy dworze był wielki, „bardzo zaniedbany” park. Rosły w nim dęby, lipy, modrzewie i cypryśniki. Stał tam grobowiec i „romantyczna baszta”. Na pagórku po kościele zostały trzy stare lipy. Biwakowali pod nimi kajakarze płynący Brdą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Kajaki pływały tędy już dawniej. W sierpniu 1953 roku płynął ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Po pierwszym dniu spływu dotarł z grupą na jezioro Szczytno Wielkie, po drugim do Sąpolna. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Gdzie dokładnie nocowali, nie wiemy. Więcej w kronice [Sąpolna](https://adamzorib.github.io/sapolno/).
+Na początku lat siedemdziesiątych przy dworze był wielki, „bardzo zaniedbany” park. Rosły w nim dęby, lipy, modrzewie i cypryśniki. Stał tam grobowiec i „romantyczna baszta”. Na pagórku po kościele zostały trzy stare lipy. Biwakowali pod nimi kajakarze płynący Brdą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Kajaki pływały tędy już dawniej. W sierpniu 1953 roku płynął ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Spływ zaczął się 23 sierpnia w Nowej Brdzie. 25 sierpnia grupa była na jeziorze Szczytno Wielkie, a następnego dnia w Sąpolnie. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) Gdzie dokładnie nocowali, nie wiemy. Więcej w kronice [Sąpolna](https://adamzorib.github.io/sapolno/).
 
 ### Sto siedemdziesiąt dwa hektary
 
@@ -564,7 +564,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1930** — Niemcy zaprzeczają, że w Szczytnie napadnięto studentów. Chodziło najpewniej o miasto na Mazurach. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Q6YOVA5YF27W2HUJVSW72FNRUO2CQAKS?issuepage=2) [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRJAOKRN77YCMY3XDTC2DYTGO54DKL47?issuepage=4)
 
-**VIII 1953** — Karol Wojtyła płynie kajakiem przez jezioro Szczytno Wielkie. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/)
+**25 VIII 1953** — Karol Wojtyła płynie kajakiem przez jezioro Szczytno Wielkie. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
 
 **IV 1966** — PGR szuka dwunastu pracowników. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126)
 
@@ -1146,6 +1146,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Heimat- und Kreiskalender für den Kreis Schlochau, 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/148/) · DE  
    Obraz 148: wykaz osad, Ziethen w gminie Lissau — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) · PL  
+   S. 6: „Rzeka imienia Karola Wojtyły”. Dni spływu za Gabrielą Czarnik: 24 sierpnia Nowa Brda, 25 jezioro Szczytno Wielkie, 26 Sąpolno. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
