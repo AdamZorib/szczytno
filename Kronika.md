@@ -322,11 +322,23 @@ W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już ty
 
 ### Baszta w parku
 
-Na początku lat siedemdziesiątych przy dworze był wielki, „bardzo zaniedbany” park. Rosły w nim dęby, lipy, modrzewie i cypryśniki. Stał tam grobowiec i „romantyczna baszta”. Na pagórku po kościele zostały trzy stare lipy. Biwakowali pod nimi kajakarze płynący Brdą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
+Na początku lat siedemdziesiątych przy dworze był wielki, „bardzo zaniedbany” park. Rosły w nim dęby, lipy, modrzewie i cypryśniki. Stał tam grobowiec i „romantyczna baszta”. Na pagórku po kościele zostały trzy stare lipy. Biwakowali pod nimi kajakarze płynący Brdą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Kajaki pływały tędy już dawniej. W sierpniu 1953 roku płynął ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Po pierwszym dniu spływu dotarł z grupą na jezioro Szczytno Wielkie, po drugim do Sąpolna. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) Gdzie dokładnie nocowali, nie wiemy. Więcej w kronice [Sąpolna](https://adamzorib.github.io/sapolno/).
 
 ### Puchar wójta
 
-Szkołę zamknięto przed 2001 rokiem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) W lipcu 2001 roku drużyna Victoria Szczytno wygrała na swoim boisku turniej o puchar wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) Nad Brdą co krok widać było drzewa podcięte przez bobry. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+Szkołę zamknięto przed 2001 rokiem. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) W maju 1985 roku jeszcze działała. Jej uczniowie szli w pochodzie pierwszomajowym. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388) W 2001 roku zastępca wójta mówił o Szczytnie i Płaszczycy, którym odebrano szkoły: „dzisiaj te wioski obumierają”. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+W lipcu 2001 roku drużyna Victoria Szczytno wygrała na swoim boisku turniej o puchar wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) Nad Brdą co krok widać było drzewa podcięte przez bobry. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+
+### Raz z wiatrem, raz bez
+
+Pod koniec lata 2002 roku na jeziorze Szczytno odbyły się mistrzostwa Polski w żeglarskiej klasie 420. To łódka dla dwóch osób. Do Rzewnicy nad jeziorem przyjechało 25 załóg, między innymi z Warszawy, Łodzi, Poznania i Pucka. Wiatr był zmienny. Prawie czterdzieści procent załóg stanowiły kobiety. Gospodarzy było dwóch, bo jezioro należało do gminy Przechlewo, a ląd do gminy [Rzeczenica](https://adamzorib.github.io/rzeczenica/). [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+
+### Remis
+
+W 1873 roku w Szczytnie o wyborach rozstrzygnął jeden głos, a potem je unieważniono. [80](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=424) W 2010 roku głosy rozłożyły się po równo. 5 grudnia, w drugiej turze, wybierano wójta gminy Przechlewo. W świetlicy w Szczytnie oddano 166 ważnych głosów. Jan Gajo dostał 83. Andrzej Żmuda Trzebiatowski też 83. [96](https://wybory2010.pkw.gov.pl/obwwbp/pl/2203/220306-1.html)
+
+W całej gminie wygrał Żmuda Trzebiatowski, 1522 do 1312. W Szczytnie głosowali także mieszkańcy Zawady, Dobrzynia i Kleśnika. [97](https://wybory2010.pkw.gov.pl/geo/pl/220000/220306.html) Świetlica była wtedy niedługo po remoncie. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 W 2021 roku w Szczytnie mieszkały 384 osoby. [61](https://pl.wikipedia.org/wiki/Szczytno_(wojew%C3%B3dztwo_pomorskie))
 
@@ -438,6 +450,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1927** — W szkole jest 49 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up)
 
+**VIII 1953** — Karol Wojtyła płynie kajakiem przez jezioro Szczytno Wielkie. [91](https://biogram.jp2online.pl/en/life-of-john-paul-ii/)
+
 **IV 1966** — PGR szuka dwunastu pracowników. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126)
 
 **28 VI 1966** — Gazeta pisze o stadach kormoranów. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279)
@@ -450,7 +464,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1971** — Dwór, zaniedbany park i baszta. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
+**V 1985** — Uczniowie ze Szczytna idą w pochodzie pierwszomajowym. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388)
+
 **VII 2001** — Victoria Szczytno wygrywa turniej wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
+
+**VIII–IX 2002** — Mistrzostwa Polski w klasie 420 na jeziorze Szczytno. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
+
+**5 XII 2010** — Wybory wójta: w Szczytnie 83 do 83. [96](https://wybory2010.pkw.gov.pl/obwwbp/pl/2203/220306-1.html)
 
 ## Liczby, nazwy, osoby
 
@@ -895,6 +915,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Stettiner Zeitung (Szczecin), 12 VII 1903](https://archive.org/details/jbc.bj.uj.edu.pl.0167_NDIGCZAS042923_110128740) · DE  
    Ogłoszenie dworu w Szczytnie: pszenica i żyto na siew — Odczyt ze skanu · XII 2026
+
+91. [The Life of John Paul II. A multimedia biography, rozdział „Friendships”](https://biogram.jp2online.pl/en/life-of-john-paul-ii/) · ANG  
+   Spływ Brdą od 23 sierpnia do 1 września 1953 roku. Pierwszy dzień: Nowa Brda – jezioro Szczytno Wielkie. Drugi: jezioro Szczytno Wielkie – Sąpolno. — Opracowanie wtórne · odczyt XII 2026
+
+92. [Głos Pomorza, 2 V 1985, nr 101 (10227)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388) · PL  
+   S. 8: w pochodzie pierwszomajowym idzie młodzież szkół z Przechlewa, Sąpolna, Nowej Wsi, Dąbrowy i Szczytna. — Tekst rozpoznany maszynowo · XII 2026
+
+93. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) · PL  
+   S. 1: zastępca wójta o Szczytnie i Płaszczycy, którym zabrano szkoły. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416) · PL  
+   S. 16: mistrzostwa Polski w klasie 420, Rzewnica nad jeziorem Szczytno, 25 załóg. Termin, 29 sierpnia, zapowiadał numer z 21 VI 2002. — Odczyt ze skanu · XII 2026
+
+95. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+   S. 17: wśród dokonań gminy Przechlewo remont świetlicy w Szczytnie. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Państwowa Komisja Wyborcza, Wybory samorządowe 2010, wójt gminy Przechlewo, obwód nr 1, świetlica w Szczytnie](https://wybory2010.pkw.gov.pl/obwwbp/pl/2203/220306-1.html) · PL  
+   Druga tura, 5 XII 2010: 374 wyborców, 166 głosów ważnych, po 83 na każdego z dwóch kandydatów. — Sprawdzono ze źródłem · XII 2026
+
+97. [Państwowa Komisja Wyborcza, Wybory samorządowe 2010, gmina Przechlewo](https://wybory2010.pkw.gov.pl/geo/pl/220000/220306.html) · PL  
+   Wynik drugiej tury w całej gminie: 1522 i 1312 głosów. Granice obwodu nr 1: Szczytno, Zawada, Dobrzyń, Kleśnik. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
