@@ -152,6 +152,14 @@ Sąd w Berlinie wzywa barona von Estorffa na 2 lutego 1863 roku, na dziesiąt�
 
 Zgłosili się też inni. Rymarz z Berlina chciał 1200 talarów, kupiec z Bydgoszczy tysiąca. [25](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=913) [26](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=1070) W sierpniu 1863 roku sąd w Człuchowie wystawił dobra na licytację. Wyceniono je na 48 311 talarów. Adresu barona nadal nikt nie znał. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1)
 
+Chodziło nie tylko o długi. Już 4 sierpnia 1862 roku sąd w Berlinie wydał za baronem list gończy. Podejrzewał go o fałszowanie weksli. Policja miała go aresztować w mieszkaniu przy Linksstraße 41, ale już go tam nie było. W opisie stało: 55 lat, wysoki i szczupły, z jasnym wąsem. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JJICM6JECOKYLCIURRTSN3M5HZFF3BAE?issuepage=5)
+
+Gazeta z Królewca pisała, że okoliczna szlachta jest wstrząśnięta. W samych tych stronach baron miał zaciągnąć długi na sześćdziesiąt tysięcy talarów. Jego weksle mieli kupcy i drobni rzemieślnicy z Chojnic, Człuchowa, [Białego Boru](https://adamzorib.github.io/bialy-bor/) i Czerska. „Niejeden ciężko zaoszczędzony talar” był pewnie stracony. Mówiono, że baron uciekł do Ameryki. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/42FQBTXW5A5UVI7MGYYVGK4MGPV3S3B6?issuepage=5) Czy stanął przed sądem, nie wiemy.
+
+![„Mancher sauer ersparte Thaler”](assets/u_weksle1862.webp)
+
+Po polsku: niejeden ciężko zaoszczędzony talar. Gazeta z Królewca o zniknięciu barona, sierpień 1862 roku. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/42FQBTXW5A5UVI7MGYYVGK4MGPV3S3B6?issuepage=5)
+
 Syn barona zaszedł daleko. Ludolf von Estorff urodził się w Berlinie w 1838 roku, a maturę zdał w Szczecinku. Potem kierował całą rejencją, czyli dużym okręgiem, w Aurich, niedaleko Morza Północnego. [76](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n35)
 
 Folwark nad jeziorem sąd wystawił na licytację osobno. Już w 1859 roku nazywał się Sorge, czyli „troska”. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8) [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) W 1864 roku kupił go hrabia von Kleist-Nollendorf. Właściciele zmieniali się tak często, że żartowano, iż nazwa pasuje. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -465,6 +473,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1855** — Trzy jarmarki w roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10130248?page=195)
 
 **IX 1859** — Jacobi i Exiner ogłaszają, że zbudowali hutę szkła. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8)
+
+**4 VIII 1862** — List gończy za baronem von Estorffem. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JJICM6JECOKYLCIURRTSN3M5HZFF3BAE?issuepage=5)
 
 **1862** — Sąd w Berlinie wzywa barona von Estorffa. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711)
 
@@ -1080,6 +1090,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Berlinische Nachrichten, 21 VII 1834](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZRXM65DTYKHAIKK2NZ777FC47U2HD5T?issuepage=10) · DE  
    artykuł o uprawie roli podpisany w Szczytnie — Odczyt ze skanu · XII 2026
+
+118. [Königlich Preußischer Staats-Anzeiger, 7 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JJICM6JECOKYLCIURRTSN3M5HZFF3BAE?issuepage=5) · DE  
+   S. 5–6: list gończy za baronem von Estorffem, z opisem wyglądu. — Odczyt ze skanu · XII 2026
+
+119. [Königsberger Hartungsche Zeitung, 17 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/42FQBTXW5A5UVI7MGYYVGK4MGPV3S3B6?issuepage=5) · DE  
+   S. 5: kto w okolicy stracił pieniądze na wekslach barona. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
