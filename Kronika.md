@@ -372,7 +372,7 @@ W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już ty
 
 ### Trzy jałówki
 
-W czerwcu 1968 roku dyrekcja ogłosiła w gazecie, że zginęły jej trzy dwuletnie jałówki, czarno-białe, z kolczykami w obu uszach. Kto je zobaczy, niech zawiadomi PGR albo milicję. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859)
+W czerwcu 1968 roku dyrekcja PGR-u ogłosiła w gazecie, że zginęły jej trzy dwuletnie jałówki, czarno-białe, z kolczykami w obu uszach. Kto je zobaczy, niech zawiadomi PGR albo milicję. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859)
 
 ### Baszta w parku
 
