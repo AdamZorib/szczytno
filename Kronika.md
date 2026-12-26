@@ -114,6 +114,10 @@ W sierpniu 1832 roku majątkiem rządziła kobieta. „J. v. Borck, właścici
 
 Koniec ogłoszenia, podpisany: „J. v. Borck, Besitzerin von Ziethen”, właścicielka Szczytna. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398)
 
+### Rolnik pisze do gazety
+
+W lipcu 1834 roku berlińska gazeta wydrukowała artykuł o uprawie roli. Podpisał go w Szczytnie Fr. Newyahn. Radził rolnikom z Prus Zachodnich między innymi siać grykę i przyorywać ją, żeby użyźnić ziemię. Redakcja dodała, że przygotowuje on też książkę z przykładami, jak dzielić wspólne pola. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZRXM65DTYKHAIKK2NZ777FC47U2HD5T?issuepage=10) Czy książka wyszła, nie wiemy.
+
 ### Prill się przeprowadza
 
 W maju 1845 roku berlińska gazeta ogłosiła licytację majątku w [Krępsku](https://adamzorib.github.io/krepsk/#prill). Podała też powód. Właściciel, Prill, kupił dobra Szczytno i właśnie się do nich przenosił. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6LF7KA6PLRPPQXZRNTWEDI7PIK2ZYWWY?issuepage=6) Od kogo je kupił, ile zapłacił i jak długo tu był, nie wiemy.
@@ -447,6 +451,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1823** — Szkoła w Szczytnie zamawia kronikę wydaną w Królewcu. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **13 VIII 1832** — Właścicielka szuka dzierżawcy młyna i tartaku. [17](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=398)
+
+**VII 1834** — Artykuł Newyahna o uprawie roli. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZRXM65DTYKHAIKK2NZ777FC47U2HD5T?issuepage=10)
 
 **1840** — Mniej więcej w tym czasie rozebrano młyn. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -1071,6 +1077,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 IV 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67380) · PL  
    S. 7: życiorys Mirosława Maszczaka, wójta gminy Przechlewo. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [Berlinische Nachrichten, 21 VII 1834](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QZRXM65DTYKHAIKK2NZ777FC47U2HD5T?issuepage=10) · DE  
+   artykuł o uprawie roli podpisany w Szczytnie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
