@@ -1037,7 +1037,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 8: nekrolog od powiatowego związku hodowców koni, podpisany też przez Verę George. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 VI 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TLLTPC5IHRDRUDR7W6BKLYFHDO52YBMC?issuepage=40) · DE  
-   s. 40: zarząd nowego banku spółdzielczego w Człuchowie — Tekst rozpoznany maszynowo · XII 2026
+   s. 40: zarząd nowego banku spółdzielczego w Człuchowie — Odczyt ze skanu · XII 2026
 
 104. [Merseburger Tageblatt, 16 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X3EEJS4K4AHJ6ZLPYPVR2ZBMKINLHBWD?issuepage=9) · DE  
    s. 9: Vera George szuka nauczycielki domowej — Tekst rozpoznany maszynowo · XII 2026
