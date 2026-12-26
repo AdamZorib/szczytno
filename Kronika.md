@@ -420,6 +420,12 @@ Szkołę zamknięto przed 2001 rokiem. [60](https://bibliotekacyfrowa.eu/dlibra/
 
 W lipcu 2001 roku drużyna Victoria Szczytno wygrała na swoim boisku turniej o puchar wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) Nad Brdą co krok widać było drzewa podcięte przez bobry. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
+### Pusty cokół
+
+Przed wojną w Płaszczycy koło Szczytna stała figura świętego Jana Nepomucena. Później ją zdjęto. Była przestrzelona w dwudziestu miejscach i trafiła do muzeum. Cokół został pusty. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409)
+
+W sierpniu 2002 roku gazeta napisała, że stoi na nim nowa figura. Zamówił ją człowiek, który kupił tamtejszy dworek. Wyrzeźbił ją drwal z Człuchowa. Ten sam drwal przed laty pomagał zdejmować starą. Wiernie odtworzyć jej się nie dało. W muzeum zostały tylko strzępy płaszcza i komża, czyli biała szata księdza. „Tworzyłem więc postać tak jak czułem”, powiedział. Zapowiadał, że następny święty stanie nad jeziorem Szczytno. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) Czy stanął, nie wiemy.
+
 ### Raz z wiatrem, raz bez
 
 Pod koniec lata 2002 roku na jeziorze Szczytno odbyły się mistrzostwa Polski w żeglarskiej klasie 420. To łódka dla dwóch osób. Do Rzewnicy nad jeziorem przyjechało 25 załóg, między innymi z Warszawy, Łodzi, Poznania i Pucka. Wiatr był zmienny. Prawie czterdzieści procent załóg stanowiły kobiety. Gospodarzy było dwóch, bo jezioro należało do gminy Przechlewo, a ląd do gminy Rzeczenica. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
@@ -589,6 +595,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1985** — Uczniowie ze Szczytna idą w pochodzie pierwszomajowym. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3388)
 
 **VII 2001** — Victoria Szczytno wygrywa turniej wójta. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
+
+**VIII 2002** — Gazeta pisze o nowej figurze świętego w Płaszczycy. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409)
 
 **VIII–IX 2002** — Mistrzostwa Polski w klasie 420 na jeziorze Szczytno. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67416)
 
@@ -1160,6 +1168,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VIII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82256) · PL  
    S. 7: „Wspólnymi siłami można więcej”, o nowych boiskach w Szczytnie. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VIII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67409) · PL  
+   S. 2: „Drewno co ma duszę”, rozmowa z rzeźbiarzem z Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
