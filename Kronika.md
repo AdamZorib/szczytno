@@ -242,7 +242,7 @@ Szczytno z folwarkiem miało 1256 hektarów. Jezior było 269 hektarów, więce
 
 Początek ogłoszenia o dobrowolnej licytacji majątku, berlińska gazeta z 7 lipca 1891 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P5FM5GGJFBFFD4S3Z3UMIN5D7NK4RCBG?issuepage=4)
 
-Czy ktoś kupił, nie wiemy. W 1878 roku majątek nabył Leonhardt, a w 1903 roku właścicielem był August Leonhardt. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) Możliwe więc, że dobra zostały w rodzinie.
+Czy ktoś kupił, nie wiemy. W 1878 roku majątek nabył Leonhardt. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) W 1887 roku wykaz szkół wymienia już spadkobierców Leonhardta. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W 1903 roku właścicielem był August Leonhardt, a w 1909 roku ogłoszenie dworu podpisał doktor Leonhardt. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n183/mode/1up) [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16) Dobra najpewniej więc zostały w rodzinie.
 
 ### Święto po marszu
 
@@ -318,6 +318,18 @@ Z pierwszej wojny światowej znamy jedno nazwisko. Pod koniec 1915 roku podofi
 
 20 lipca 1907 roku brzegi Brdy oglądał Fritz Römer, nauczyciel z Połczyna, który spisywał rośliny powiatu. Były bardzo strome. Porastały je sosny, a między nimi buki, brzozy, dęby, jarzębiny i osiki. Na stromym, sosnowym stoku nad jeziorem Szczytno Wielkie znalazł rozchodnik, którego w tych stronach jeszcze nie widział. Nad Brdą okazał się częsty. [79](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
+### Ziemniak Bohun
+
+W lutym 1909 roku dwór w Szczytnie sprzedawał przez gazetę z Berlina ziemniaki do sadzenia. Były trzy odmiany: Bohun, Industrie i Präsident Krüger. Bohun był czerwony. Ogłoszenie nazywa go nową odmianą, którą wyhodował Dolkowski. W 1907 roku dał tu 139 cetnarów z morga, czyli około 27 ton z hektara. Cetnar ziemniaków kosztował od 2,50 do 3,50 marki. Dostawę do Przechlewa zapowiedziano na marzec i kwiecień. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16)
+
+![Ziemniaki z dworu](assets/u_bohun1909r.webp)
+
+Ogłoszenie doktora Leonhardta z lutego 1909 roku. Na pierwszym miejscu jest Bohun. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16)
+
+Skąd takie imię? Podpowiada to inna lista, ze stycznia 1915 roku. Są na niej ziemniaki Dolkowskiego: Bohun, Danusia i Ursus. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RVKYKCC2IKQDJXLBYELBVIBQ3WRDKGQB?issuepage=8) To imiona postaci z powieści Henryka Sienkiewicza. [123](https://pl.wikipedia.org/wiki/Jurko_Bohun) Kozak Bohun jest w „Ogniem i mieczem”, Danusia w „Krzyżakach”, a siłacz Ursus w „Quo vadis”. Hodowca najpewniej lubił te książki.
+
+Ogłoszenie podpisał doktor Leonhardt z majątku Szczytno. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16) W lipcu 1906 roku szukał przez tę samą gazetę zarządcy na zastępstwo. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/66JAYFASCYAUMUOZHDG3ZG6WZQCYJRPS?issuepage=4) Czy to August Leonhardt, który w 1903 roku był właścicielem i mieszkał w Poznańskiem, nie wiemy.
+
 ### Dzwony zostają
 
 Po kościele zostały ślady fundamentów na cmentarzu. Zachowała się dzwonnica, a w niej trzy stare dzwony. Pewnego razu z Przechlewa przyszła po nie procesja. „Ludność szczycieńska nie dopuściła do ich zabrania”, zapisał Kościński. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -327,6 +339,12 @@ Po kościele zostały ślady fundamentów na cmentarzu. Zachowała się dzwonnic
 Strona o kościele i dzwonach z książki Konstantego Kościńskiego. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 W Przechlewie jest jednak dzwon ze Szczytna, odlany w 1500 roku. Tak pisała gazeta w 1972 roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Kiedy i jak tam trafił, nie wiemy.
+
+### Narzeczona z Berlina
+
+5 lutego 1911 roku Otto George ogłosił zaręczyny z Verą Knauer z Berlina. Był już wtedy właścicielem Szczytna. Ojciec Very, Gustav Knauer, miał tytuł królewskiego spedytora, czyli przewoził rzeczy dla dworu. Był też sędzią w sprawach kupców. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPS3XGRLA45HIZYVC6M4GHAOT6HU42TT?issuepage=5) Ślub odbył się 2 września. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/APHXSKQVVTQUAN5KFW7ILW2OMXRRGNSM?issuepage=5)
+
+Kiedy George przejął majątek, nie wiemy dokładnie. Jeszcze w lutym 1909 roku ogłoszenie dworu podpisał doktor Leonhardt. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16) O Verze więcej w rozdziale Pani Vera.
 
 ### Osiemnaście metrów w dół
 
@@ -366,7 +384,7 @@ Odezwa najpewniej mówiła o tym napadzie. Skąd wziął się w niej powiat cz
 
 ### Dwór George’a
 
-W 1912 i 1922 roku majątek należał do Ottona George’a. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) W 1927 roku mieszkało tu trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy drugiej wojny światowej znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
+W 1927 roku na majątku George’a mieszkało trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Cztery lata później Szczytno miało wspólny związek szkolny z Lisewem. [127](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) W kalendarzu powiatowym na 1932 rok nie jest już osobnym majątkiem, tylko częścią gminy Lisewo. [128](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/148/) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Z ostatniej zimy drugiej wojny światowej znamy tylko jedno nazwisko. Richard Batzer był owczarzem ze Szczytna i miał 35 lat. Służył w Volkssturmie, czyli w oddziałach z cywilów powołanych pod koniec wojny. Ślad po nim urywa się w lutym 1945 roku w Lęborku albo w jego okolicy. [75](https://archive.org/details/vc-vermiss/page/n3) O wyjeździe dawnych mieszkańców nie znaleźliśmy żadnej relacji.
 
 ![Dwór między wodami](assets/wies1935.webp)
 
@@ -526,9 +544,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 VII 1907** — Fritz Römer ogląda brzegi Brdy. [79](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
+**II 1909** — Dwór sprzedaje ziemniaki odmiany Bohun. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16)
+
 **1909** — Kościński opisuje dzwony, których wieś nie oddała. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-**1912** — Majątek ma Otto George. [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+**5 II 1911** — Nowy właściciel, Otto George, ogłasza zaręczyny. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPS3XGRLA45HIZYVC6M4GHAOT6HU42TT?issuepage=5)
+
+**2 IX 1911** — Ślub Ottona George’a i Very Knauer. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/APHXSKQVVTQUAN5KFW7ILW2OMXRRGNSM?issuepage=5)
 
 **VII 1914** — Robotnik Klodetzki ginie w studni. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_158_168707/page/n5)
 
@@ -576,6 +598,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1818 | 130 | 17 domów. [16](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=355) |
 | 1858 | 154 | Rok wydania książki. [21](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) |
+| 1867 | 345 | Podano przy spisie z 1871 roku. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1871 | 228 | 19 domów. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 300 | 20 domów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
 | 1890 | 315 | 174 ewangelików i 141 katolików. [42](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
@@ -634,7 +657,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Konstanty Kościński** — historyk, był tu w 1901 roku
 
-**Otto George** — właściciel majątku, 1912 i 1922 rok
+**Otto George i Vera George z domu Knauer** — właściciele majątku, najpóźniej od 1911 roku
 
 ### Gdzie szukać śladów rodziny?
 
@@ -730,7 +753,7 @@ Cmentarz ewangelicki z początku dwudziestego wieku. W 1992 roku naliczono dz
 
 Szczytno, bis 1945 Ziethen, war im 13. Jahrhundert Sitz einer Kastellanei. Die Burg stand auf einer kleinen Insel im See, dem „Schloßwerder“. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) 1362 verlieh Hochmeister Winrich von Kniprode das Gut drei Brüdern und einem vierten Mann, Otforsicht. Sie mussten vier Kähne mit ihren Bauern für seine Jagden bereithalten. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-1862 suchte das Stadtgericht Berlin den Besitzer, Baron Hermann von Estorff, durch die Zeitung. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711) 1863 wurde das Gut zur Versteigerung ausgeschrieben. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) Seit 1878 gehörte es der Familie Leonhardt, 1912 und 1922 Otto George. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) [49](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html)
+1862 suchte das Stadtgericht Berlin den Besitzer, Baron Hermann von Estorff, durch die Zeitung. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711) 1863 wurde das Gut zur Versteigerung ausgeschrieben. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) Seit 1878 gehörte es der Familie Leonhardt, spätestens ab 1911 Otto George. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPS3XGRLA45HIZYVC6M4GHAOT6HU42TT?issuepage=5)
 
 Einwohner: 228 im Jahr 1871, 300 im Jahr 1885, 324 im Jahr 1905, 272 im Jahr 1910. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
@@ -1099,6 +1122,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Düsseldorfer Zeitung, 15 VIII 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/I7A5DEDNN5CX645YVXK4Y44YNX7FAUYZ?issuepage=2) · DE  
    S. 2: list gończy i wcześniejsze starania barona o urząd w Berlinie. — Odczyt ze skanu · XII 2026
+
+121. [Deutsche Tageszeitung (Berlin), 7 VII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/66JAYFASCYAUMUOZHDG3ZG6WZQCYJRPS?issuepage=4) · DE  
+   S. 4: doktor Leonhardt z majątku Ziethen szuka zastępcy na stanowisko zarządcy — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Deutsche Tageszeitung (Berlin), 13 I 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RVKYKCC2IKQDJXLBYELBVIBQ3WRDKGQB?issuepage=8) · DE  
+   S. 8: lista odmian ziemniaków z nazwiskami hodowców. Przy odmianach Danusia, Bohun i Ursus stoi Dolkowski — Odczyt ze skanu · XII 2026
+
+123. [Wikipedia: Jurko Bohun, Danusia Jurandówna, Ursus](https://pl.wikipedia.org/wiki/Jurko_Bohun) · PL  
+   Postacie z powieści Henryka Sienkiewicza — Strona internetowa · XII 2026
+
+124. [Deutsche Tageszeitung (Berlin), 16 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DI55CDOYZGA3H7E3PNB74KMNN2XKDTEP?issuepage=16) · DE  
+   S. 16: „Saatkartoffeln”, dwór Ziethen sprzedaje ziemniaki do sadzenia, podpisał doktor Leonhardt — Odczyt ze skanu · XII 2026
+
+125. [Deutsche Tageszeitung (Berlin), 7 II 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPS3XGRLA45HIZYVC6M4GHAOT6HU42TT?issuepage=5) · DE  
+   S. 5: zaręczyny Ottona George’a z majątku Ziethen i Very Knauer — Odczyt ze skanu · XII 2026
+
+126. [Deutsche Tageszeitung (Berlin), 29 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/APHXSKQVVTQUAN5KFW7ILW2OMXRRGNSM?issuepage=5) · DE  
+   S. 5: ogłoszenie o ślubie Ottona i Very George 2 września — Odczyt ze skanu · XII 2026
+
+127. [Heimat- und Kreiskalender für den Kreis Schlochau, 1931](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) · DE  
+   Obraz 171, nr 37: gmina Lissau, związek szkolny „Lissau-Ziethen” — Odczyt ze skanu · XII 2026
+
+128. [Heimat- und Kreiskalender für den Kreis Schlochau, 1932](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/148/) · DE  
+   Obraz 148: wykaz osad, Ziethen w gminie Lissau — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
