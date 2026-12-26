@@ -258,7 +258,7 @@ Po polsku: utonął w studni. Gazeta pisze „Ziehten”, chodzi o Ziethen, cz
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 53 wpisy z miejscem Ziethen w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Ziethe. To 40 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 9 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [85](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Paul Affeldt. Z 1915 roku: Paul Flatau, Reinhold Voß II. Z 1916 roku: Eduard Voß, Albert Schmadlowski, Karl August Drews, Otto Warnke. Z 1918 roku: Friedrich Jandt, Karl Schulz. [85](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: Paul Affeldt. Z 1915 roku: Paul Flatau, Reinhold Voß II. Z 1916 roku: Eduard Voß, Albert Schmadlowski, Karl August Drews, Otto Warnke. Z 1918 roku: Friedrich Jandt, Karl Schulz. [85](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Albert Schmadlowski był na listach trzy razy. W kwietniu i w sierpniu 1915 roku był ranny. W kwietniu 1916 roku podano, że nie żyje. [85](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -827,7 +827,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Przechlewa z 6 lipca: wypadek w studni w Szczytnie — Odczyt ze skanu · XII 2026
 
 85. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 53 wpisy z miejscem Ziethen, Kreis Schlochau, 40 różnych nazwisk z imieniem, 9 ze słowem „tot”. Także z przekręconą nazwą, na przykład Ziethe. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 53 wpisy z miejscem Ziethen, Kreis Schlochau, 40 różnych nazwisk z imieniem, 9 ze słowem „tot”. Także z przekręconą nazwą, na przykład Ziethe. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
