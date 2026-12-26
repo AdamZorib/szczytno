@@ -346,13 +346,13 @@ Mapa 1∶25 000. Po prawej dwór Ziethen, po lewej, za Brdą, dwór Zawada. [48
 
 Po wojnie z majątku powstał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W kwietniu 1966 roku szukał przez gazetę dwunastu pracowników, najchętniej po dwóch z jednej rodziny. Zachęcał: „szkoła podstawowa i kino stałe na miejscu”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126) Pięć lat później kusił mieszkaniem „w nowym budownictwie”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71401)
 
-### Trzy jałówki
-
-W czerwcu 1968 roku dyrekcja ogłosiła w gazecie, że zginęły jej trzy dwuletnie jałówki, czarno-białe, z kolczykami w obu uszach. Kto je zobaczy, niech zawiadomi PGR albo milicję. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859)
-
 ### Kormorany i krab
 
 W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już tylko na Mazurach i na Pomorzu Zachodnim, między innymi nad jeziorem Szczytno. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) Ptaki miały tu swój rezerwat, w starym lesie między [Pakotulskiem](https://adamzorib.github.io/pakotulsko/) a Zawadą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Cztery lata później w jeziorze trafił się krab wełnistoręki. To gatunek z wybrzeży Chin, a rozmnaża się tylko w morzu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511)
+
+### Trzy jałówki
+
+W czerwcu 1968 roku dyrekcja ogłosiła w gazecie, że zginęły jej trzy dwuletnie jałówki, czarno-białe, z kolczykami w obu uszach. Kto je zobaczy, niech zawiadomi PGR albo milicję. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859)
 
 ### Baszta w parku
 
