@@ -170,7 +170,7 @@ Folwark nad jeziorem sąd wystawił na licytację osobno. Już w 1859 roku naz
 
 ### Fabryka szkła
 
-Jesienią 1859 roku w berlińskiej gazecie ukazało się ogłoszenie z Człuchowa. Panowie Jacobi i Exiner zbudowali hutę białego szkła w taflach. Stanęła na folwarku Sorge, który należał do dóbr Szczytno. Nazwali ją Ottilienhütte. Do Człuchowa było półtorej mili, czyli około jedenastu kilometrów, a szosa biegła blisko huty. Wszystko było gotowe i czekali na zamówienia. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8) Kim była Ottilie, ogłoszenie nie mówi.
+Jesienią 1859 roku w berlińskiej gazecie ukazało się ogłoszenie z Człuchowa. Panowie Jacobi i Exiner zbudowali hutę białego szkła w taflach. Stanęła na folwarku Sorge, który należał do dóbr Szczytno. Nazwali ją Ottilienhütte. Do Człuchowa było półtorej mili, czyli około jedenastu kilometrów, a szosa biegła blisko huty. Wszystko było gotowe i czekali na zamówienia. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W44CCHV6S2RVMM2YPPWSSMBX3HR65VUU?issuepage=8) Kim była Ottilie, ogłoszenie nie mówi. Pod koniec 1868 roku człuchowska firma „Jacobi & Exiner” [zbankrutowała](https://adamzorib.github.io/czluchow/#bankruci1869). To najpewniej ta sama firma. Jacobi, który był jej wspólnikiem, już wtedy nie żył. Czy huta wciąż do niej należała, nie wiemy.
 
 ![Nowa huta szkła](assets/u_huta1859.webp)
 
