@@ -645,7 +645,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Heinrich Kulebabe** — młynarz, 1374 rok
 
-**Nitzche** — oddał zakonowi łąki, 1391 rok
+**Nitzche** — oddał zakonowi łąki, dokument z 1391 roku
 
 **Wirseband** — dostał młyn w 1434 roku
 
