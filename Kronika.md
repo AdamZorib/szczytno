@@ -42,6 +42,8 @@ Szczytno pomylono kiedyś ze Szczecinkiem. Dawny kronikarz Kantzow znalazł w d
 
 22 listopada 1362 roku wielki mistrz Winrich von Kniprode oddał Szczytno trzem braciom: Gotslawowi, Wenczlowowi i Retzlowowi, oraz czwartemu panu, Otforsichtowi. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Bracia nosili najpewniej słowiańskie imiona. Kościński czytał je jako Godzisław, Wacław i Racław. [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-80)
+
 Nowi panowie mieli stawać zbrojnie na wyprawy oraz dawać pieniądze i wosk. Dostali jeszcze jeden obowiązek: trzymać na jeziorze cztery łodzie ze swoimi chłopami, „gdy będziemy polowali”. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [14](https://www.digitale-sammlungen.de/de/view/bsb11523041?page=885)
 
 ![„Gut Cziten”, dobra Szczytno](assets/przywilej1362.webp)
@@ -52,13 +54,23 @@ Początek przywileju wielkiego mistrza Winricha von Kniprode. [9](https://polona
 
 Młyn zakon zostawił sobie. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1374 roku dostał go Heinrich Kulebabe. Mógł łowić ryby w Brdzie na własny stół i brać drewno na naprawy z lasów zakonu. Płacił sześć [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie, w czterech ratach. Żeby łatwiej mu było zapłacić, komtur kazał chłopom z Przechlewa mleć u niego „i nigdzie indziej”. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-101)
+
 ### Obietnica bez papieru
 
-Nitzche ze Szczytna zamienił się z zakonem. Oddał łąki koło Przechlewa, a dostał trzynaście [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w innym miejscu. Pole mu wymierzono, ale nikt nie dał mu dokumentu. Nitzche poszedł z tym do wielkiego mistrza. Ten kazał rzecz spisać, lecz tylko ustnie. Dokument wystawił dopiero następny komtur, 8 maja 1391 roku. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Nitzche ze Szczytna zamienił się z zakonem. Oddał łąki koło Przechlewa, a dostał trzynaście [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) w okolicy zwanej Coprsifnitz. Według wydawcy powstała tam później Pokrzywnica koło [Pakotulska](https://adamzorib.github.io/pakotulsko/). Pole mu wymierzono, ale nikt nie dał mu dokumentu. Nitzche poszedł z tym do wielkiego mistrza. Ten kazał rzecz spisać, lecz tylko ustnie. Dokument wystawił dopiero komtur Johan von Schonefelt, 8 maja 1391 roku. Mistrz już wtedy nie żył, a od zamiany minęło co najmniej blisko trzynaście lat. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-149)
+
+Jest też list bez roku, w którym komtur pisze do wielkiego mistrza o sporze z „Nytcze von Czyten”. Poszło o tartak przy granicy księcia, najpewniej pomorskiego. [133](https://www.deutsche-digitale-bibliothek.de/item/7YFVMGTFSZU7TU3IH4WA5WCU6V2VOZWW) Może to ten sam Nitzche, ale pewności nie mamy. List znamy tylko z [opisu w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-28046).
 
 ### Kobieta, która sprzedała młyn
 
 W 1434 roku młyn dostał Wirseband ze Szczytna, w nagrodę za wierną służbę. Komtur kupił go wcześniej od pewnej kobiety, ale zapłacić miał jej Wirseband: 51 grzywien. Dziesięć na początek, a resztę w trzy kolejne Wielkanoce. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Imienia tej kobiety nikt nie zapisał.
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-175)
+
+Komtur mógł kiedyś odebrać młyn za zwrotem tych samych pieniędzy. Najpierw musiałby jednak oddać Wirsebandowi dwieście grzywien, które ten miał na młynie zapisane. Skąd wziął się tak duży dług, dokument nie mówi. [12](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![Młyn dla Wirsebanda](assets/mlyn1434.webp)
 
@@ -412,7 +424,7 @@ Po wojnie z majątku powstał [PGR](https://adamzorib.github.io/czarne/slownik.
 
 ### Kormorany, krab i bobry
 
-W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już tylko na Mazurach i na Pomorzu Zachodnim, między innymi nad jeziorem Szczytno. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) Ptaki miały tu swój rezerwat, w starym lesie między [Pakotulskiem](https://adamzorib.github.io/pakotulsko/) a Zawadą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Cztery lata później w jeziorze trafił się krab wełnistoręki. To gatunek z wybrzeży Chin, a rozmnaża się tylko w morzu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511) W sierpniu 2001 roku gazeta pisała, że nad Brdą co krok widać drzewa podcięte przez bobry. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+W czerwcu 1966 roku gazeta pisała, że duże stada kormoranów żyją już tylko na Mazurach i na Pomorzu Zachodnim, między innymi nad jeziorem Szczytno. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66279) Ptaki miały tu swój rezerwat, w starym lesie między Pakotulskiem a Zawadą. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Cztery lata później w jeziorze trafił się krab wełnistoręki. To gatunek z wybrzeży Chin, a rozmnaża się tylko w morzu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70511) W sierpniu 2001 roku gazeta pisała, że nad Brdą co krok widać drzewa podcięte przez bobry. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
 ### Trzy jałówki
 
@@ -464,9 +476,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1275** — Kasztelan Racław wytycza granicę dla zakonników. [4](https://archive.org/details/pommerellisches00gescgoog/page/n267/mode/1up)
 
-**13 IX 1284** — Kasztelan Mikołaj. [5](https://archive.org/details/pommerellisches00gescgoog/page/n375/mode/1up)
+**13 IX 1284** — Kasztelanem Szczytna jest Mikołaj. [5](https://archive.org/details/pommerellisches00gescgoog/page/n375/mode/1up)
 
-**1291** — Kasztelan Myślibor i podstoli Arnold. [6](https://archive.org/details/pommerellisches00gescgoog/page/n467/mode/1up)
+**1291** — Kasztelanem Szczytna jest Myślibor, a podstolim Arnold. [6](https://archive.org/details/pommerellisches00gescgoog/page/n467/mode/1up)
 
 **24 VI 1299** — Łokietek oddaje kasztelanię wojewodzie Mikołajowi. [7](https://archive.org/details/pommerellisches00gescgoog/page/n554/mode/1up)
 
@@ -1175,6 +1187,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 132. [„Garten-Zeitung”, Berlin, nr 48, 3 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11660831?page=817) · DE  
    Ogłoszenie: „Dominium Ziethen bei Schlochau” szuka ogrodnika. — Odczyt ze skanu · XII 2026
 
+133. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 28046](https://www.deutsche-digitale-bibliothek.de/item/7YFVMGTFSZU7TU3IH4WA5WCU6V2VOZWW) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, środa wielkanocna, bez roku: spór z „Nytcze von Czyten” o tartak przy granicy księcia. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1918–1965 wiemy bardzo mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część starszych czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1918–1965 wiemy bardzo mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Szczytna, w: Ziemia Czarne, https://adamzorib.github.io/szczytno/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
