@@ -4,15 +4,15 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1312 · Gród na wyspie
 
-Szczytno leży nad Brdą, między jeziorami, około czterech kilometrów od Przechlewa. Do 1945 roku nazywało się Ziethen. W trzynastym wieku był tu gród, z którego rządzono całą okolicą. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+Szczytno leży nad Brdą, między jeziorami, około czterech kilometrów od Przechlewa. Do 1945 roku nazywało się Ziethen. W trzynastym wieku był tu gród, z którego rządzono całą okolicą. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg) [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
 ### Wyspa
 
-W południowej części jeziora leży mała wyspa. Niemiecka mapa podpisuje ją „Schloßwerder”, czyli wyspa zamkowa. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) W 1901 roku był tu historyk Konstanty Kościński. Usłyszał, że kilkadziesiąt lat wcześniej ludzie opowiadali o śladach fundamentów na wyspie. On sam widział już tylko zagłębienia w ziemi. Wyspa miała, jak zapisał, od trzech czwartych do jednej [morgi](https://adamzorib.github.io/czarne/slownik.html#morga). [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+W południowej części jeziora leży mała wyspa. Niemiecka mapa podpisuje ją „Schloßwerder”, czyli wyspa zamkowa. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg) W 1901 roku był tu historyk Konstanty Kościński. Usłyszał, że kilkadziesiąt lat wcześniej ludzie opowiadali o śladach fundamentów na wyspie. On sam widział już tylko zagłębienia w ziemi. Wyspa miała, jak zapisał, od trzech czwartych do jednej [morgi](https://adamzorib.github.io/czarne/slownik.html#morga). [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ![„Schloßwerder”, wyspa zamkowa](assets/wyspa1935.webp)
 
-Mapa 1∶25 000. Obok wyspy napis „Burgwall”, czyli wał grodowy. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Mapa 1∶25 000. Obok wyspy napis „Burgwall”, czyli wał grodowy. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg)
 
 ### Tu jeszcze nikt porządnie nie kopał
 
@@ -386,11 +386,11 @@ W 1920 roku Vera George była w zarządzie powiatowego związku hodowców kon
 
 ### Dwór George’a
 
-W 1927 roku na majątku George’a mieszkało trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Cztery lata później Szczytno miało wspólny związek szkolny z Lisewem. [127](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) W kalendarzu powiatowym na 1932 rok nie jest już osobnym majątkiem, tylko częścią gminy Lisewo. [128](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/148/) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+W 1927 roku na majątku George’a mieszkało trzysta osób, a do szkoły chodziło 49 dzieci. [47](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n86/mode/1up) Cztery lata później Szczytno miało wspólny związek szkolny z Lisewem. [127](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/171/) W kalendarzu powiatowym na 1932 rok nie jest już osobnym majątkiem, tylko częścią gminy Lisewo. [128](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1932/148/) Mapa z 1935 roku pokazuje dwór z ogrodem, a nad jeziorem kąpielisko. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg)
 
 ![Dwór między wodami](assets/wies1935.webp)
 
-Mapa 1∶25 000. Po prawej dwór Ziethen, po lewej, za Brdą, dwór Zawada. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Mapa 1∶25 000. Po prawej dwór Ziethen, po lewej, za Brdą, dwór Zawada. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg)
 
 ### Linia przez wieś
 
@@ -705,7 +705,7 @@ Dotknij punktu na mapie, aby poznać jego związek ze Szczytnem. Możesz przeł�
 
 ### Szczytno (Ziethen)
 
-W trzynastym wieku stolica okolicy, potem majątek między wodami. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+W trzynastym wieku stolica okolicy, potem majątek między wodami. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg)
 
 ### Wyspa (Schloßwerder)
 
@@ -737,7 +737,7 @@ Na półwyspie pod tą wsią archeolodzy odkopali w latach 1969–1971 inny gr�
 
 ### Pakotulsko (Pagdanzig)
 
-Tu Brda wpływa do jeziora. W pobliżu był rezerwat kormoranów. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+Tu Brda wpływa do jeziora. W pobliżu był rezerwat kormoranów. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 ### Rudniki (Eisenhammer)
 
@@ -755,11 +755,11 @@ W tym lasku były głębokie doły. Właściciel mówił, że to pułapki na wi
 
 ### Kąpielisko (Badeanstalt)
 
-W 1935 roku było tu miejsce do kąpieli. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+W 1935 roku było tu miejsce do kąpieli. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg)
 
 ### Dwór (Gut)
 
-Budynki majątku wokół podwórza i ogród. W 1901 roku między starymi lipami trafiano na stare fundamenty. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Budynki majątku wokół podwórza i ogród. W 1901 roku między starymi lipami trafiano na stare fundamenty. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg) [1](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ### Pagórek (Hügel)
 
@@ -779,7 +779,7 @@ Cmentarz ewangelicki z początku dwudziestego wieku. W 1992 roku naliczono dz
 
 ## Ziethen im Kreis Schlochau
 
-Szczytno, bis 1945 Ziethen, war im 13. Jahrhundert Sitz einer Kastellanei. Die Burg stand auf einer kleinen Insel im See, dem „Schloßwerder“. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) 1362 verlieh Hochmeister Winrich von Kniprode das Gut drei Brüdern und einem vierten Mann, Otforsicht. Sie mussten vier Kähne mit ihren Bauern für seine Jagden bereithalten. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Szczytno, bis 1945 Ziethen, war im 13. Jahrhundert Sitz einer Kastellanei. Die Burg stand auf einer kleinen Insel im See, dem „Schloßwerder“. [8](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg) 1362 verlieh Hochmeister Winrich von Kniprode das Gut drei Brüdern und einem vierten Mann, Otforsicht. Sie mussten vier Kähne mit ihren Bauern für seine Jagden bereithalten. [9](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 1862 suchte das Stadtgericht Berlin den Besitzer, Baron Hermann von Estorff, durch die Zeitung. [24](https://www.digitale-sammlungen.de/de/view/bsb10486481?page=711) 1863 wurde das Gut zur Versteigerung ausgeschrieben. [27](https://archive.org/details/pbc.gda.pl.Nr_44_1) Seit 1878 gehörte es der Familie Leonhardt, spätestens ab 1911 Otto George. [30](https://archive.org/details/kpbc.umk.pl.Czasopisma_262_EOD_004_01_1878_nr_025_260290) [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KPS3XGRLA45HIZYVC6M4GHAOT6HU42TT?issuepage=5)
 
@@ -854,7 +854,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 21. [Opis powiatu człuchowskiego, 1858](https://www.digitale-sammlungen.de/de/view/bsb10014359?page=956) · DE  
    „war damals eine Stadt”; prawo targowe; 154 mieszkańców — Tekst rozpoznany maszynowo · XII 2026
 
-22. [L. v. Ledebur, Adelslexicon, t. 3](https://www.digitale-sammlungen.de/de/view/bsb10428748?page=223) · DE  
+22. [L. v. Ledebur, Adelslexicon, t. 1, 1855](https://www.digitale-sammlungen.de/de/view/bsb10428748?page=223) · DE  
    Von Estorff: Lisowo, Zawada i Szczytno, 1854 — Tekst rozpoznany maszynowo · XII 2026
 
 23. [Haus der Abgeordneten, 1859](https://www.digitale-sammlungen.de/de/view/bsb10799169?page=454) · DE  
@@ -932,13 +932,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 47. [Heimat- und Kreiskalender für den Kreis Schlochau, 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/140/) · DE  
    Obraz 140, nr 55: obszar dworski Ziethen, 300 osób, naczelnik George, własny okręg szkolny; obraz 157 (OCR): posterunek Prechlau I, „Ziethen m. Waldkater” — Odczyt ze skanu · XII 2026
 
-48. [Meßtischblatt 1:25 000, ark. 2269 (880) Förstenau, zdjęcie 1921, wydanie 1926, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
+48. [Meßtischblatt 1:25 000, ark. 2269 (880) Förstenau, zdjęcie 1921, wydanie 1926, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935_McM86844.jpg) · MAPA  
    Dwory Ziethen i Zawadda, park Schönbruch, wyspa „Schloßwerder” z podpisem „N.D. Burgwall”, wzgórze „Galgen B.” 140,8 m — Odczyt ze skanu · XII 2026
 
 49. [Po ewangelicku, przewodnik: Szczytno, cmentarz](https://poewangelicku.pl/przewodnik/dziedzictwo/szczytno-cmentarz.html) · PL  
    Dzieje wsi i cmentarza ewangelickiego; karta z 1992 r. — Opracowanie wtórne · odczyt XII 2026
 
-50. [Głos Koszaliński, 1 IV 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126) · PL  
+50. [Głos Koszaliński, 4 IV 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66126) · PL  
    PGR Szczytno przyjmie 12 pracowników; szkoła i kino na miejscu — Tekst rozpoznany maszynowo · XII 2026
 
 51. [Głos Koszaliński, 14 VI 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68859) · PL  
@@ -956,7 +956,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 55. [Głos Koszaliński, 29 VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
    Dwór, zaniedbany park, grobowiec i murowana baszta — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Głos Słupski, 17 XI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71401) · PL  
+56. [Głos Słupski, 22 XI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71401) · PL  
    PGR zatrudni dwie rodziny do obory i jedną do pola — Tekst rozpoznany maszynowo · XII 2026
 
 57. [Głos Słupski, 4 IX 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) · PL  
